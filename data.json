@@ -502,7 +502,7 @@
      "lcp_primaire_resultats"
     ],
     [
-     "Olivier Faure, arrivé deuxième, a dit souhaiter « sa victoire à la présidence de la République » et promis les moyens du PS pour sa campagne.",
+     "Olivier Faure, battu à la primaire, a dit souhaiter « sa victoire à la présidence de la République ».",
      "yahoo_faure_glucksmann"
     ]
    ],
@@ -519,6 +519,7 @@
      "Député européen depuis 2019, Raphaël Glucksmann a fondé le mouvement Place publique en novembre 2018.",
      [
       "bio_glucksmann_pp",
+      "ps_place_publique_2018",
       "bio_glucksmann_lcp"
      ]
     ],
@@ -545,14 +546,14 @@
        ],
        [
         "Il a fondé le mouvement Place publique en novembre 2018.",
-        "bio_glucksmann_pp"
+        "ps_place_publique_2018"
        ],
        [
         "Tête de liste de Place publique et du Parti socialiste aux élections européennes de 2019, il a été élu député européen.",
         "bio_glucksmann_sud"
        ],
        [
-        "Selon le dossier de presse de Place publique de juin 2025, il co-préside le mouvement avec Aurore Lalucq.",
+        "Selon un communiqué de Place publique d'avril 2025, il co-préside le mouvement avec Aurore Lalucq.",
         "bio_glucksmann_pp"
        ]
       ]
@@ -725,7 +726,7 @@
      [
       "Son programme complet n'est pas encore publié. Elle a présenté son plan budgétaire le 6 octobre 2026 et ses mesures sur le logement le 13 septembre.",
       "ps_lepen_budget",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ]
     ],
     "phares": {
@@ -5478,7 +5479,7 @@
    "t": "Les logements sociaux et les APL en priorité aux Français",
    "d": "Donner aux Français la priorité d'accès au logement social, leur réserver les aides au logement (APL) et vendre des HLM à des Français.",
    "s": [
-    "sudradio_lepen_logement",
+    "batiweb_lepen_logement",
     "ps_jacobelli",
     "bs_lepen"
    ],
@@ -5489,7 +5490,7 @@
     "detail": [
      [
       "Elle veut « donner la priorité d'accès au logement social aux Français » et « réserver » les APL aux Français.",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ],
      [
       "À dossier équivalent, une famille française passerait avant une famille étrangère ; le RN juge que ce n'est « pas anticonstitutionnel » car ce serait « une condition supplémentaire sur la nationalité ».",
@@ -5497,13 +5498,7 @@
      ],
      [
       "Elle prévoit aussi la vente « d'un certain nombre de HLM aux Français » et « l'expulsion des familles délinquantes » des logements sociaux.",
-      "sudradio_lepen_logement"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "« Nous allons garantir à tous les Français, comme cela se pratique dans tous les pays du monde, un droit naturel et juste. »",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ]
     ],
     "auj": [
@@ -5520,9 +5515,9 @@
    "c": "le-pen",
    "th": "logement",
    "t": "Alléger les normes pour construire plus de logements",
-   "d": "Abroger la loi SRU, supprimer le ZAN, alléger les normes de construction, mettre gratuitement des terrains publics à disposition des constructeurs en échange de logements à loyer modéré, rendre le prêt immobilier transférable et transformer des bureaux vides en logements.",
+   "d": "Abroger la loi SRU, supprimer le ZAN, alléger les normes de construction, mettre gratuitement des terrains publics à disposition des constructeurs en échange de logements à loyer modéré, rendre le prêt immobilier transférable et transformer des bureaux en logements.",
    "s": [
-    "sudradio_lepen_logement",
+    "batiweb_lepen_logement",
     "ps_jacobelli"
    ],
    "aj": "2026-10-01",
@@ -5532,11 +5527,11 @@
     "detail": [
      [
       "Elle veut « abroger » la loi SRU et supprimer le ZAN, qu'elle qualifie de « norme idéologique ».",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ],
      [
-      "Les terrains publics « seront mis gratuitement à disposition des constructeurs », en échange de logements à loyer modéré.",
-      "sudradio_lepen_logement"
+      "Elle propose de mettre gratuitement des terrains publics à disposition des constructeurs, qui devront construire « des milliers d'appartements » à loyer modéré.",
+      "batiweb_lepen_logement"
      ],
      [
       "Le RN veut rendre le taux du prêt immobilier transférable d'un logement à l'autre, et modifier la fiscalité pour transformer des bureaux en logements.",
@@ -5546,7 +5541,7 @@
     "objectif": [
      [
       "« Libérer la construction, valoriser le parc existant, encourager et protéger la propriété ».",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ]
     ],
     "auj": [
@@ -9674,8 +9669,7 @@
    "t": "Supprimer l'objectif « zéro artificialisation nette » (ZAN)",
    "d": "Supprimer l'objectif de zéro artificialisation nette des sols (ZAN), qu'elle qualifie de « norme idéologique ».",
    "s": [
-    "batiweb_lepen_logement",
-    "sudradio_lepen_logement"
+    "batiweb_lepen_logement"
    ],
    "aj": "2026-10-12",
    "fin": "s",
@@ -9684,7 +9678,6 @@
     "detail": [
      [
       "Elle veut supprimer le ZAN, qu'elle qualifie de « norme idéologique ».",
-      "sudradio_lepen_logement",
       "batiweb_lepen_logement"
      ]
     ],
@@ -15262,18 +15255,18 @@
    "t": "Un prêt à taux zéro « 100 % rénov » à la place de MaPrimeRénov'",
    "d": "Remplacer MaPrimeRénov' par un dispositif « 100 % rénov » fondé sur un prêt à taux zéro, et mettre fin à la « politique absurde » des diagnostics de performance énergétique.",
    "s": [
-    "sudradio_lepen_logement"
+    "batiweb_lepen_logement"
    ],
    "fin": "n",
    "plus": {
     "detail": [
      [
       "Elle veut remplacer MaPrimeRénov' par un dispositif « 100% rénov » fondé sur « un prêt à taux zéro ».",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ],
      [
       "Elle veut faire « cesser (la) politique absurde » des diagnostics de performance énergétique.",
-      "sudradio_lepen_logement"
+      "batiweb_lepen_logement"
      ]
     ],
     "maj": "2026-10-19"
@@ -18129,10 +18122,10 @@
  "sources": {
   "sudradio_lepen": {
    "t": "Marine Le Pen et la délicate opération séduction du monde économique",
-   "p": "Sud Radio",
+   "p": "La Gazette France (dépêche AFP)",
    "d": "2026-08-28",
    "type": "presse",
-   "u": "https://www.sudradio.fr/societe/marine-le-pen-et-la-delicate-operation-seduction-du-monde-economique"
+   "u": "https://www.lagazettefrance.fr/article/marine-le-pen-et-la-delicate-operation-seduction-du-monde-economique"
   },
   "ps_jacobelli": {
    "t": "« La première mesure sociale sera de garantir à tous les Français d'être prioritaires chez eux », défend Laurent Jacobelli",
@@ -18212,11 +18205,11 @@
    "u": "https://x.com/GabrielAttal/status/2049241746932916332"
   },
   "ifrap": {
-   "t": "Comparateur de programmes Présidentielles 2027",
+   "t": "Comparateur de programmes Présidentielle 2027",
    "p": "Fondation iFRAP (think tank libéral)",
    "d": "2026-10-01",
    "type": "analyse",
-   "u": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+   "u": "https://www.ifrap.org/comparateurs/presidentielle-2027"
   },
   "jdd_retailleau": {
    "t": "Suppression du droit du sol, peines minimales : Bruno Retailleau dévoile ses ambitions sur CNews",
@@ -18744,11 +18737,11 @@
    "u": "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares"
   },
   "bio_glucksmann_pp": {
-   "t": "20250623 PP dossier de presse",
-   "p": "Place publique",
-   "d": "2025-06",
+   "t": "Nominations - Place publique renouvelle ses instances dirigeantes en vue des prochains rendez-vous électoraux",
+   "p": "Place publique (communiqué de presse)",
+   "d": "2025-04-02",
    "type": "officiel",
-   "u": "https://place-publique.eu/wp-content/uploads/2025/06/20250623_PP_dossier-de-presse.pdf"
+   "u": "https://place-publique.eu/wp-content/uploads/2025/04/20250402_CP_Place-publique_Nouvelle-Commission-Politique.pdf"
   },
   "bio_dupont-aignan_jdy": {
    "t": "Journal des Yerrois n° 42 (juillet-août 2026)",
@@ -21432,11 +21425,11 @@
    "u": "https://actu.orange.fr/politique/primaire-a-la-veille-du-premier-tour-glucksmann-favori-sans-convaincre-completement-CNT000002sq1U8.html"
   },
   "yahoo_melenchon_havre": {
-   "t": "Présidentielle 2027 : Jean-Luc Mélenchon annonce un meeting au Havre, sur les terres d'Édouard Philippe",
-   "p": "20 Minutes (AFP), sur Yahoo Actualités",
+   "t": "Présidentielle: Mélenchon en meeting au Havre le 5 décembre",
+   "p": "La Gazette France (dépêche AFP)",
    "d": "2026-10-08",
    "type": "presse",
-   "u": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-084216133.html"
+   "u": "https://www.lagazettefrance.fr/article/presidentielle-melenchon-en-meeting-au-havre-le-5-decembre"
   },
   "ps_baroin": {
    "t": "Présidentielle 2027 : François Baroin assure que Bruno Retailleau a « toutes les qualités pour créer les conditions de la surprise du premier tour »",
@@ -21887,11 +21880,11 @@
    "u": "https://lcp.fr/actualites/presidentielle-le-programme-remanie-de-la-nouvelle-france-de-jean-luc-melenchon-sera"
   },
   "afp_pouvoir_achat": {
-   "t": "Salaires, carburants, mobilisations : le pouvoir d'achat s'impose dans la campagne",
-   "p": "Sud Radio (dépêche AFP)",
+   "t": "Salaires, carburants, mobilisations... le pouvoir d'achat s'impose dans la campagne",
+   "p": "La Gazette France (dépêche AFP)",
    "d": "2026-09-15",
    "type": "presse",
-   "u": "https://www.sudradio.fr/societe/salaires-carburants-mobilisations-le-pouvoir-dachat-simpose-dans-la-campagne"
+   "u": "https://www.lagazettefrance.fr/article/salaires-carburants-mobilisations-le-pouvoir-d-achat-s-impose-dans-la-campagne"
   },
   "orange_melenchon_jeunes": {
    "t": "Présidentielle 2027 : suppression de Parcoursup, droit de vote à 16 ans… Jean-Luc Mélenchon multiplie les propositions pour les jeunes",
@@ -22593,13 +22586,6 @@
    "type": "presse",
    "u": "https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/"
   },
-  "sudradio_lepen_logement": {
-   "t": "Le Pen veut mettre la priorité nationale au centre d'un grand chantier sur le logement",
-   "p": "Sud Radio (dépêche AFP)",
-   "d": "2026-09-13",
-   "type": "presse",
-   "u": "https://www.sudradio.fr/societe/le-pen-veut-mettre-la-priorite-nationale-au-centre-dun-grand-chantier-sur-le-logement"
-  },
   "ne_immigration": {
    "t": "Programme : immigration",
    "p": "Nouvelle Énergie (son parti)",
@@ -22881,11 +22867,11 @@
    "u": "https://actu.orange.fr/politique/presidentielle-2027-marine-tondelier-evoque-la-possibilite-de-retirer-sa-candidature-l-express-via-6medias-CNT000002tosYK.html"
   },
   "yahoo_faure_glucksmann": {
-   "t": "« À présent, il faut avancer » : Olivier Faure souhaite « la victoire » de Raphaël Glucksmann à la présidentielle",
-   "p": "20 Minutes, repris par Yahoo Actualités",
-   "d": "2026-10-18",
+   "t": "Présidentielle : Olivier Faure souhaite « la victoire » de Raphaël Glucksmann",
+   "p": "La Gazette France (dépêche AFP)",
+   "d": "2026-10-17",
    "type": "presse",
-   "u": "https://fr.news.yahoo.com/sport/%C3%A0-pr%C3%A9sent-faut-avancer-olivier-083110839.html"
+   "u": "https://www.lagazettefrance.fr/article/presidentielle-olivier-faure-souhaite-la-victoire-de-raphael-glucksmann"
   },
   "lcp_attal_primaire": {
    "t": "« C'est inéluctable » : Gabriel Attal s'accroche à sa primaire, malgré le refus d'Édouard Philippe",
@@ -23320,6 +23306,13 @@
    "d": "2026-11-16",
    "type": "presse",
    "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-candidats-horaires-themes-ce-qu-il-faut-savoir-sur-le-debat-du-16-novembre-sur-tf1-et-lci/"
+  },
+  "ps_place_publique_2018": {
+   "t": "Place publique, un nouveau parti dans un paysage déjà très émietté à gauche",
+   "p": "Public Sénat",
+   "d": "2018-11-06",
+   "type": "presse",
+   "u": "https://www.publicsenat.fr/actualites/non-classe/place-publique-un-nouveau-parti-dans-un-paysage-deja-tres-emiette-a-gauche-135149"
   }
  },
  "presse": [
@@ -23863,13 +23856,13 @@
    "txt": "La Cour de cassation examinera le 16 décembre les questions de constitutionnalité posées par la défense de Marine Le Pen ; une décision sur le fond pourrait suivre fin mars ou début avril 2027"
   },
   {
-   "d": "2026-10-18",
+   "d": "2026-10-17",
    "s": "yahoo_faure_glucksmann",
    "k": "campagne",
    "c": [
     "glucksmann"
    ],
-   "txt": "Olivier Faure, battu à la primaire, souhaite « la victoire » de Raphaël Glucksmann et promet les moyens du PS pour sa campagne"
+   "txt": "Olivier Faure, battu à la primaire, souhaite « la victoire » de Raphaël Glucksmann"
   },
   {
    "d": "2026-10-22",
