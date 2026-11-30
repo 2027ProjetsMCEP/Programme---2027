@@ -1137,7 +1137,7 @@
      "lcp_retailleau_designation"
     ],
     [
-     "Le 10 novembre 2026, il a proposé à Édouard Philippe, Gabriel Attal et David Lisnard une primaire les dimanches 31 janvier et 7 février 2027 : « le temps joue contre nous ».",
+     "Le 10 novembre 2026, il a proposé à Édouard Philippe, Gabriel Attal et David Lisnard une primaire les 31 janvier et 7 février 2027 : « le temps joue contre nous ».",
      "yahoo_retailleau_dates"
     ]
    ],
@@ -1488,7 +1488,7 @@
    "oeil": {
     "etat": [
      [
-      "Il n'a pas de programme complet : il publie des cahiers de campagne thématiques sur son site, le premier consacré au travail.",
+      "Il publie son programme sous forme de cahiers de campagne thématiques sur son site, le premier consacré aux « travailleurs essentiels ».",
       "ruffin_travail",
       "ruffin_travaillisme"
      ]
@@ -7076,7 +7076,7 @@
   {
    "c": "ruffin",
    "th": "travail",
-   "t": "Un statut protecteur pour 7 millions de « travailleurs essentiels »",
+   "t": "Un « statut des travailleurs essentiels »",
    "s": [
     "ruffin_travail"
    ],
@@ -7086,12 +7086,8 @@
    "plus": {
     "detail": [
      [
-      "Créer un statut des « travailleurs essentiels », pour environ 7 millions de personnes.",
+      "Construire un « statut des travailleurs essentiels ».",
       "ruffin_travail"
-     ],
-     [
-      "Nous n'avons pas trouvé la liste précise des métiers concernés ni les droits attachés à ce statut.",
-      null
      ]
     ],
     "maj": "2026-10-19"
@@ -18254,11 +18250,11 @@
    "u": "https://actu.orange.fr/france/presidentielle-2027-francois-ruffin-lance-sa-campagne-en-se-posant-en-defenseur-des-travailleurs-essentiels-magic-CNT000002oTqjw.html"
   },
   "ruffin_travail": {
-   "t": "Pour le travail (cahier de campagne)",
-   "p": "Ruffin 2027",
-   "d": "2026-07-02",
+   "t": "Notre programme (cahiers de campagne)",
+   "p": "Ruffin 2027, Nous Président !",
+   "d": "2026-10-12",
    "type": "officiel",
-   "u": "https://nouspresident.fr/pour-le-travail/"
+   "u": "https://nouspresident.fr/notre-programme/"
   },
   "pcf_pacte": {
    "t": "Un pacte national pour l'avenir de la France",
@@ -23238,11 +23234,11 @@
    "u": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-larcher-veut-reunir-les-candidats-de-la-droite-et-du-centre-la-pression-monte-sur-philippe-c0a73dc48120a2eb7fcbc3a048411956"
   },
   "yahoo_retailleau_dates": {
-   "t": "Présidentielle 2027 : Retailleau soumet à Philippe, Attal et Lisnard des dates pour une primaire",
-   "p": "20 Minutes (avec l'AFP), repris par Yahoo Actualités",
-   "d": "2026-11-11",
+   "t": "Présidentielle: Bruno Retailleau propose une primaire les 31 janvier et 7 février",
+   "p": "LCP (avec l'AFP)",
+   "d": "2026-11-12",
    "type": "presse",
-   "u": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-retailleau-soumet-%C3%A0-023425436.html"
+   "u": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-propose-une-primaire-les-31-janvier-et-7-fevrier-445008"
   },
   "21news_primaire_1117": {
    "t": "Primaire de la droite et du centre : les équipes d'Attal, Retailleau et Lisnard vont se rencontrer le 17 novembre pour fixer une date de scrutin",
