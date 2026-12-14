@@ -4716,11 +4716,10 @@
    "c": "attal",
    "th": "etat",
    "t": "Supprimer 100 000 postes de fonctionnaires",
-   "d": "Par le non-remplacement de certains départs à la retraite et un plan de départs volontaires indemnisés, en préservant l'Éducation nationale, les Armées, la Justice et l'Intérieur ; la fonction publique territoriale pourrait aussi être concernée.",
+   "d": "Par le non-remplacement de certains départs à la retraite et un plan de départs volontaires, en préservant l'Éducation nationale, les Armées, la Justice et l'Intérieur.",
    "s": [
     "ps_attal_fonctionnaires",
-    "acteurspublics_attal",
-    "capital_attal_fp"
+    "acteurspublics_attal"
    ],
    "aj": "2026-10-01",
    "a": {
@@ -4749,10 +4748,6 @@
       "Il l'a annoncé dans un entretien au Parisien, en juillet 2026.",
       "ps_attal_fonctionnaires",
       "acteurspublics_attal"
-     ],
-     [
-      "En novembre 2026, il précise sur franceinfo que les suppressions « ne se limiteraient pas seulement à l'État » et que le montant de l'indemnité de départ « sera déterminé avec du dialogue social ».",
-      "capital_attal_fp"
      ]
     ],
     "pourquoi": [
@@ -4773,7 +4768,7 @@
       "ps_attal_fonctionnaires"
      ]
     ],
-    "maj": "2026-11-16"
+    "maj": "2026-12-14"
    },
    "q": "fonctionnaires"
   },
@@ -17432,33 +17427,6 @@
   },
   {
    "c": "zemmour",
-   "th": "retraites",
-   "t": "La retraite à 64 ans",
-   "d": "Sa proposition de 2022, que son parti défend toujours ; il n'a pas encore présenté de plan pour 2027.",
-   "s": [
-    "capital_retraites"
-   ],
-   "aj": "2026-11-05",
-   "fin": "n",
-   "id": "p376",
-   "k": "retraite64",
-   "plus": {
-    "detail": [
-     [
-      "En 2022, il proposait de reculer progressivement l'âge légal à 64 ans d'ici 2030, avec une année de cotisation en plus, des départs anticipés pour les carrières longues et pénibles, et un bonus-malus pour dissuader les licenciements de seniors.",
-      "capital_retraites"
-     ],
-     [
-      "Selon Capital, Reconquête défend toujours les 64 ans ; aucun chiffrage pour 2027 n'est publié.",
-      "capital_retraites"
-     ]
-    ],
-    "maj": "2026-11-05"
-   },
-   "q": "age_retraite"
-  },
-  {
-   "c": "zemmour",
    "th": "numerique",
    "t": "Faire de la France le troisième pays de l'IA",
    "d": "Derrière les États-Unis et la Chine, en mobilisant l'épargne des Français et des Européens et en supprimant des réglementations.",
@@ -19969,7 +19937,7 @@
    "p": "Info Retraite (GIP Union Retraite)",
    "d": "s.d.",
    "type": "donnees",
-   "u": "https://www.info-retraite.fr/portail-info/sites/PortailInformationnel/home/mes-droits-a-la-retraite/ma-vie-personnelle-1/etudes/etudes-en-alternance.html"
+   "u": "https://www.info-retraite.fr/portail-info/sites/PortailInformationnel/home/carriere-scolarite/droits-formation/alternance.html"
   },
   "sujet_retraites_an_fiche54": {
    "t": "Fiche n°54 L'examen parlementaire des projets de loi de financement de la sécurité sociale",
@@ -23002,13 +22970,6 @@
    "type": "presse",
    "u": "https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-appelle-a-un-vote-du-sursaut-lors-de-son-discours-de-rentree-1075178"
   },
-  "capital_retraites": {
-   "t": "Présidentielle 2027, ce que proposent les candidats pour votre retraite",
-   "p": "Capital, repris par Yahoo Finance",
-   "d": "2026-09-24",
-   "type": "presse",
-   "u": "https://fr.finance.yahoo.com/actualites/presidentielle-2027-proposent-candidats-retraite-120000835.html"
-  },
   "pp_lettre_glucksmann": {
    "t": "Raphaël Glucksmann - Sa lettre aux Français",
    "p": "Place publique",
@@ -23183,13 +23144,6 @@
    "d": "2026-11-15",
    "type": "presse",
    "u": "https://fr.qz.com/edouard-philippe-propose-construire-4-millions-logements-dix-ans-111526"
-  },
-  "capital_attal_fp": {
-   "t": "Une indemnité pour quitter la fonction publique : Gabriel Attal propose 100 000 départs volontaires",
-   "p": "Capital, repris par Yahoo Finance",
-   "d": "2026-11-12",
-   "type": "presse",
-   "u": "https://fr.finance.yahoo.com/actualites/indemnit%C3%A9-quitter-fonction-publique-gabriel-220438244.html"
   },
   "agra_attal": {
    "t": "Présidentielle : Attal propose des prix plancher et des contrats pluriannuels obligatoires",
@@ -24048,15 +24002,6 @@
    "txt": "Gabriel Attal propose des prix plancher et des contrats pluriannuels obligatoires pour les agriculteurs"
   },
   {
-   "d": "2026-11-12",
-   "s": "capital_attal_fp",
-   "k": "programme",
-   "c": [
-    "attal"
-   ],
-   "txt": "Gabriel Attal précise son plan de 100 000 départs volontaires dans la fonction publique, avec une indemnité fixée par le dialogue social"
-  },
-  {
    "d": "2026-11-14",
    "s": "afp_larcher",
    "k": "campagne",
@@ -24595,11 +24540,6 @@
       "c": "roussel",
       "v": 60,
       "s": "pcf_pacte"
-     },
-     {
-      "c": "zemmour",
-      "v": 64,
-      "s": "capital_retraites"
      }
     ],
     "note": "Sans âge fixe : Gabriel Attal (selon les années de travail), Raphaël Glucksmann et François Ruffin (selon la pénibilité)."
@@ -25349,12 +25289,6 @@
        ]
       },
       {
-       "big": "64 ans",
-       "c": [
-        "zemmour"
-       ]
-      },
-      {
        "big": "65 ans",
        "c": [
         "philippe"
@@ -25380,7 +25314,6 @@
       "p294",
       "p334",
       "p341",
-      "p376",
       "p384",
       "p388"
      ]
