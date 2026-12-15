@@ -1957,11 +1957,11 @@ function screenVoter() {
 /* ---------- Ce qui a changé ---------- */
 function screenChangements() {
   const fresh = jFresh(), all = JOURNAL(), base = fresh.length ? all.filter(e => e.aj > ui.since) : all;
-  const F = [["tout", "Tout"], ["nouv", "Nouvelles propositions"], ["modif", "Propositions modifiées"], ["chif", "Chiffrages"], ["cand", "Candidatures"]].filter(([k]) => k === "tout" || base.some(e => jIn(e, k)));
+  const F = [["tout", "Tout"], ["nouv", "Nouvelles propositions"], ["modif", "Modifications"], ["chif", "Chiffrages"], ["cand", "Candidatures"]].filter(([k]) => k === "tout" || base.some(e => jIn(e, k)));
   if (!F.some(([k]) => k === ui.jF)) ui.jF = "tout";
   const list = jGroup(base.filter(e => jIn(e, ui.jF)));
   const n = k => base.filter(e => jIn(e, k)).length;
-  const parts = [[n("nouv"), "proposition ajoutée", "propositions ajoutées"], [n("modif"), "proposition modifiée ou corrigée", "propositions modifiées ou corrigées"], [n("cand"), "changement de candidature ou de programme", "changements de candidature ou de programme"]].filter(x => x[0]).map(x => pl(...x));
+  const parts = [[n("nouv"), "proposition ajoutée", "propositions ajoutées"], [n("modif"), "proposition modifiée, corrigée ou retirée", "propositions modifiées, corrigées ou retirées"], [n("cand"), "changement de candidature ou de programme", "changements de candidature ou de programme"]].filter(x => x[0]).map(x => pl(...x));
   const debut = DATA.journalDebut;
   const intro = fresh.length ? `Depuis ta dernière visite : ${andList(parts)}.`
     : `${ui.since ? "Rien de nouveau depuis ta dernière visite. " : ""}${debut ? `Depuis le ${esc(fmtDMY.format(dt(debut)))}` : "Depuis le début du suivi"} : ${andList(parts)}.`;
