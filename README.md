@@ -2,13 +2,15 @@
 
 Une appli web, gratuite et sans compte, pour savoir ce que proposent les candidats à l'élection présidentielle de 2027, avec les sources.
 
-- **Actu** : les articles de presse sur la campagne.
-- **Candidats** : une fiche par candidat déclaré, ses propositions résumées en une phrase et reliées à leur source.
-- **Vidéos** : une proposition par écran, dans un ordre tiré au hasard.
-- **Comparer** : deux candidats côte à côte, ou tous les candidats sur un même sujet.
+- **Accueil** : trois portes d'entrée (découvrir par sujet, comparer 2 ou 3 candidats, ce qui a changé), et d'où viennent les infos.
+- **Sujets** : pour chaque sujet, la situation aujourd'hui avec des sources officielles, puis les questions clés et la réponse de chaque candidat. Recherche dans toute l'appli, et fil des propositions.
+- **Comparer** : 2 ou 3 candidats côte à côte, question par question, sans étiquette qui dirait si leurs positions se ressemblent.
+- **Candidats** : une fiche par candidat déclaré, ses propositions résumées en une phrase et reliées à leur source, et ce qui a changé.
 - **Sondages** : en dernier onglet, expliqués avant les chiffres.
+- **Ce qui a changé** : chaque proposition ajoutée, modifiée ou retirée, datée et sourcée, avec l'ancienne version à côté de la nouvelle.
+- **Voter en 2027** : les dates du vote et les fiches pratiques (inscription, procuration…).
 
-Chaque proposition porte un statut de financement : chiffrée et financée, chiffrée sans financement trouvé, aucun chiffrage trouvé, ou sans dépense directe.
+Chaque proposition porte un statut de chiffrage : coût et financement annoncés, chiffrée, aucun chiffrage trouvé, ou sans dépense directe.
 
 ## Principes
 
@@ -27,7 +29,7 @@ Chaque mise à jour est relue avant publication. Les textes des propositions son
 
 ## Signaler une erreur
 
-Dans l'appli, chaque fiche se termine par un lien « Signalez-la » qui ouvre un e-mail déjà rempli (proposition concernée, lien), adressé à signaler.programmes2027@gmail.com. Vous pouvez aussi ouvrir une « issue » sur ce dépôt en indiquant la proposition et, si possible, la source qui la corrige.
+Dans l'appli, chaque fiche se termine par un lien « Signale-la » qui ouvre un e-mail déjà rempli (proposition concernée, lien), adressé à signaler.programmes2027@gmail.com. Vous pouvez aussi ouvrir une « issue » sur ce dépôt en indiquant la proposition et, si possible, la source qui la corrige.
 
 ## Vérification des sources
 
@@ -36,6 +38,7 @@ Chaque lundi matin, une action GitHub (`.github/workflows/verif-sources.yml`) te
 ## Mettre à jour
 
 1. Modifier `data.json` (ou `outils/app_template.html` pour l'interface).
-2. `node outils/build.js` reconstruit `index.html`.
-3. `python3 -m http.server 8790 &` puis `node outils/test_app.js` : aucune erreur, aucun débordement à 320 et 390 px.
-4. Changer le numéro de cache dans `sw.js` pour que les téléphones récupèrent la nouvelle version.
+2. `python3 outils/journal.py` : ajoute à l'historique (« Ce qui a changé ») les propositions nouvelles ou modifiées par rapport à la version publiée. Il signale ce qu'il faut écrire à la main (candidature, retrait, proposition supprimée, avec la raison et la source). Une correction de notre part se déclare avec `--corr <id> "raison"`, pour ne pas la présenter comme un changement de position du candidat.
+3. `node outils/build.js` reconstruit `index.html`.
+4. `python3 -m http.server 8790 &` puis `node outils/test_app.js` : aucune erreur, aucun débordement à 320 et 390 px.
+5. Changer le numéro de cache dans `sw.js` pour que les téléphones récupèrent la nouvelle version.

@@ -24,7 +24,7 @@
 </script>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}</style>
 <title>Programmes 2027</title>
-<meta name="description" content="Les programmes des candidats à la présidentielle 2027, l'actu de la campagne et les sondages, en clair et avec les sources.">
+<meta name="description" content="Comprendre les propositions, comparer les candidats, te faire ton propre avis : les programmes de la présidentielle 2027, sujet par sujet, avec leurs sources.">
 
 <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -405,8 +405,7 @@ main.full { padding: 0; display: block; }
 /* Statut de financement */
 .fin { justify-self: start; display: inline-flex; align-items: center; gap: 6px; font-size: 0.76rem; font-weight: 600; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
 .fin::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex: none; }
-.fin-f { color: var(--ok); background: var(--ok-soft); }
-.fin-c { color: var(--warn); background: var(--warn-soft); }
+.fin-f, .fin-c { color: var(--ink-2); background: var(--mute-soft); }
 .fin-n { color: var(--mute); background: transparent; border: 1px dashed var(--line); }
 .fin-s { color: var(--ink-2); background: var(--mute-soft); }
 .fin-s::before { background: transparent; border: 2px solid currentColor; width: 5px; height: 5px; }
@@ -763,6 +762,108 @@ details.srcs.card { padding: 14px 16px; }
 .chat-f button svg { width: 20px; height: 20px; }
 .chat-f .note { font-size: 0.72rem; line-height: 1.35; color: var(--ink-3); text-align: center; }
 @media (prefers-reduced-motion: no-preference) { .chat-bg { animation: fade .18s ease-out; } .chat { animation: up .26s cubic-bezier(.2, .8, .2, 1); } .chat-log .msg { animation: rise .24s ease-out both; } }
+
+/* ---------- Refonte (décembre 2026) ---------- */
+.home-hero { padding: 16px 2px 6px; display: grid; gap: 12px; }
+.kick-h { font-size: 0.78rem; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.05em; }
+.home-hero h1 { font-size: 1.9rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; display: grid; gap: 4px; }
+.home-hero h1 .b { color: var(--bleu); }
+.stat-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.stat-chips span { font-size: 0.82rem; font-weight: 600; background: var(--chip); padding: 6px 10px; border-radius: 8px; }
+.door { display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 16px; text-decoration: none; color: inherit; min-width: 0; }
+.door:hover { border-color: var(--bleu-2); }
+.door .ic { width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--bleu-soft); color: var(--bleu); display: grid; place-items: center; }
+.door .ic svg { width: 22px; height: 22px; }
+.door .t { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.door small { font-size: 0.82rem; font-weight: 600; color: var(--ink-3); display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.door b { font-family: var(--f-display); font-size: 1.2rem; line-height: 1.2; }
+.door .d { font-size: 0.95rem; line-height: 1.45; color: var(--ink-2); }
+.door em { font-style: normal; font-weight: 700; color: var(--bleu); font-size: 0.95rem; margin-top: 4px; display: inline-flex; align-items: center; gap: 4px; }
+.badge-new { font-size: 0.74rem; font-weight: 700; color: var(--rouge); background: var(--rouge-soft); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.hr-k { font-size: 0.72rem !important; font-weight: 700; color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.03em; }
+.trust { background: #0D1B52; color: #FFFFFF; border-radius: 18px; padding: 20px 18px; display: grid; gap: 12px; }
+:root[data-theme="dark"] .trust { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+.trust h2 { font-size: 1.2rem; }
+.trust .ck { display: flex; gap: 10px; align-items: flex-start; font-size: 0.95rem; line-height: 1.45; }
+.trust .ck svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: #9FB0FF; }
+.trust .lnk { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 2px; }
+.trust .lnk a { color: inherit; font-weight: 700; }
+.row-card { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: inherit; min-width: 0; }
+.row-card .txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.row-card .txt b { font-weight: 700; line-height: 1.3; }
+.row-card .txt span { font-size: 0.86rem; color: var(--ink-3); }
+.row-card:hover .txt b { color: var(--bleu); }
+.vstack { display: grid; gap: 12px; }
+.cta { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; width: 100%; border: 0; border-radius: 14px; padding: 10px 16px; background: var(--bleu); color: #FFFFFF; font-weight: 700; font-size: 1rem; text-align: center; text-decoration: none; cursor: pointer; }
+.cta svg { width: 20px; height: 20px; flex: none; }
+:root[data-theme="dark"] .cta { color: #0B1238; }
+.cta[aria-disabled="true"], .cta:disabled { background: var(--chip); color: var(--ink-3); cursor: default; }
+.cta.out { background: var(--card); color: var(--bleu); border: 1px solid var(--line); }
+button.link { border: 0; background: none; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; justify-self: start; }
+a.chip { text-decoration: none; }
+a.chip[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--card); }
+.pick-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.pick-chips button { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-weight: 600; font-size: 0.95rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.pick-chips button svg { width: 15px; height: 15px; }
+.pick-chips button[aria-pressed="true"] { border: 2px solid var(--bleu); background: var(--bleu-soft); color: var(--bleu); padding: 0 13px; }
+.pick-chips button:disabled { opacity: 0.45; cursor: default; }
+.now { gap: 10px; }
+.kick-now { font-size: 0.78rem; font-weight: 700; color: var(--ok); text-transform: uppercase; letter-spacing: 0.05em; }
+.play { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); cursor: pointer; }
+.play .pi { width: 38px; height: 38px; flex: none; border-radius: 50%; background: var(--bleu); color: #FFFFFF; display: grid; place-items: center; }
+.play .pi svg { width: 16px; height: 16px; fill: currentColor; }
+.play .txt { display: grid; gap: 1px; }
+.play .txt span { font-size: 0.84rem; color: var(--ink-3); }
+.qlist .row .txt b { font-size: 1rem; }
+.more-d > summary { cursor: pointer; font-family: var(--f-display); font-weight: 700; font-size: 1.05rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.more-d > summary::-webkit-details-marker { display: none; }
+.more-d[open] > summary .chev { transform: rotate(90deg); }
+.sres { gap: 6px; }
+.sres .hit { border: 1px solid var(--line); cursor: pointer; text-align: left; font: inherit; }
+.tag { display: inline-flex; font-size: 0.74rem; font-weight: 700; color: var(--ink-2); background: var(--chip); padding: 2px 8px; border-radius: 6px; }
+.tag.b { color: var(--bleu); background: var(--bleu-soft); }
+.jr { gap: 8px; }
+.jr-h { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.jr-d { font-size: 0.78rem; font-weight: 700; color: var(--ink-3); margin-right: 2px; }
+.jr-who { font-size: 0.84rem; font-weight: 700; color: var(--ink-3); }
+.jr-who a { color: inherit; text-decoration: none; }
+.jr-who a:hover { color: var(--bleu); }
+.jr-t { font-weight: 600; font-size: 1rem; line-height: 1.35; }
+.jr-x { font-size: 0.93rem; line-height: 1.45; color: var(--ink-2); }
+.jr-ab { display: grid; gap: 6px; background: var(--chip); border-radius: 10px; padding: 10px 12px; font-size: 0.92rem; line-height: 1.4; }
+.jr-ab p:first-child { color: var(--ink-3); font-size: 0.86rem; }
+.jr-l { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.jr-l button { display: inline; border: 0; background: none; padding: 0; text-align: left; font: inherit; font-weight: 600; color: inherit; cursor: pointer; line-height: 1.35; }
+.jr-l button:hover { color: var(--bleu); }
+.jr .s, .cq .s { font-size: 0.76rem; color: var(--ink-3); }
+.jr .s a { color: var(--ink-2); }
+.pick-list { display: grid; gap: 8px; }
+.pick { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); text-align: left; cursor: pointer; }
+.pick .txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.pick .txt b { font-weight: 700; }
+.pick .txt span { font-size: 0.84rem; color: var(--ink-3); }
+.pick .ck { width: 26px; height: 26px; flex: none; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; }
+.pick .ck svg { width: 15px; height: 15px; }
+.pick[aria-pressed="true"] { border: 2px solid var(--bleu); background: var(--bleu-soft); padding: 7px 13px; }
+.pick[aria-pressed="true"] .txt span { color: var(--bleu); }
+.pick[aria-pressed="true"] .ck { background: var(--bleu); border-color: var(--bleu); color: #FFFFFF; }
+:root[data-theme="dark"] .pick[aria-pressed="true"] .ck { color: #0B1238; }
+.pick:disabled { opacity: 0.5; cursor: default; }
+.cmp-go { position: sticky; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 10px); z-index: 6; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px; display: grid; gap: 8px; box-shadow: 0 6px 20px rgba(13, 27, 82, 0.14); }
+.cmp-go > span { font-size: 0.9rem; color: var(--ink-2); }
+.note { display: flex; gap: 10px; align-items: flex-start; font-size: 0.9rem; color: var(--ink-2); line-height: 1.5; }
+.note svg { width: 18px; height: 18px; flex: none; margin-top: 2px; color: var(--bleu); }
+.cq { gap: 10px; }
+.cq .kick { color: var(--ink-3); }
+.cq h3 { font-size: 1.15rem; line-height: 1.25; }
+.cq-c { border-top: 1px solid var(--line); padding-top: 10px; display: grid; gap: 8px; min-width: 0; }
+.cq-n { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; font-weight: 700; color: var(--ink-2); text-decoration: none; }
+.cq-p { display: grid; gap: 4px; min-width: 0; }
+.cq-p b { font-weight: 600; line-height: 1.38; }
+.cq-p .cf { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; font-size: 0.78rem; color: var(--ink-3); }
+.cq .none { font-size: 0.9rem; font-style: italic; color: var(--ink-3); }
+.profile .cta { margin-top: 2px; }
+main.still > * { animation: none !important; }
 </style>
 </head>
 <body>
@@ -779,14 +880,12 @@ details.srcs.card { padding: 14px 16px; }
   <main id="app"></main>
 </div>
 <nav class="nav" aria-label="Onglets">
-  <a href="#actu" data-v="actu"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg>Accueil</a>
+  <a href="#accueil" data-v="accueil"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg>Accueil</a>
+  <a href="#sujets" data-v="sujets"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Sujets</a>
+  <a href="#comparer" data-v="comparer"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3.5" y="4" width="7" height="16" rx="2"/><rect x="13.5" y="4" width="7" height="16" rx="2"/></svg>Comparer</a>
   <a href="#candidats" data-v="candidats"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.4-3.8 4.3-5.8 7.5-5.8s6.1 2 7.5 5.8"/></svg>Candidats</a>
-  <a href="#videos" data-v="videos"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="9" stroke-dasharray="7.5 3.8" transform="rotate(-90 12 12)"/><path d="M10.3 9.2v5.6l4.6-2.8z"/></svg>En bref</a>
-  <a href="#comparer" data-v="comparer"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3.5" y="4" width="7" height="7" rx="1.5"/><rect x="13.5" y="4" width="7" height="7" rx="1.5"/><rect x="3.5" y="14" width="7" height="7" rx="1.5"/><rect x="13.5" y="14" width="7" height="7" rx="1.5"/></svg>Propositions</a>
   <a href="#sondages" data-v="sondages"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M5 20v-7M10 20V5M15 20v-10M20 20v-4"/></svg>Sondages</a>
 </nav>
-<button class="ask" id="ask" type="button" aria-label="Une question ? Chercher dans l'appli" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round"><path d="M4 12a8 8 0 1 1 3.2 6.4L4 19.5l1.1-3.2A7.9 7.9 0 0 1 4 12z"/><path d="M10 9.6a2.1 2.1 0 1 1 3 1.9c-.6.3-1 .8-1 1.5v.3M12 15.6v.1"/></svg></button>
-
 <script type="application/json" id="seed">__SEED__</script>
 <script>
 "use strict";
@@ -892,11 +991,11 @@ function srcLine(ids) {
 }
 const FIN_HELP = {
   f: "Le candidat donne le coût et dit comment il le finance.",
-  c: "Un montant est annoncé, mais nous n'avons pas trouvé comment il serait financé.",
+  c: "Un montant est donné pour cette mesure. Comment le candidat finance l'ensemble de son programme : voir « Le financement d'ensemble » sur sa page.",
   n: "Nous n'avons trouvé aucun chiffrage de cette proposition à ce jour.",
   s: "Changement de règle ou d'institution, sans dépense ni recette nouvelle annoncée. Ses effets indirects peuvent coûter ou rapporter."
 };
-function finLabel(p) { if (p.fin === "c" && p.a && p.a.nature === "economie") return "Économie chiffrée"; if (p.fin === "c" && p.a && p.a.nature === "recette") return "Recette chiffrée"; return { f: "Chiffrée et financée", c: "Chiffrée, financement non trouvé", n: "Aucun chiffrage trouvé", s: "Sans dépense directe" }[p.fin] || ""; }
+function finLabel(p) { if (p.fin === "c" && p.a && p.a.nature === "economie") return "Économie chiffrée"; if (p.fin === "c" && p.a && p.a.nature === "recette") return "Recette chiffrée"; return { f: "Coût et financement annoncés", c: "Chiffrée", n: "Aucun chiffrage trouvé", s: "Sans dépense directe" }[p.fin] || ""; }
 const finHelp = p => p.a && p.a.nature === "recette" ? "Le candidat annonce ce que la mesure rapporterait." : FIN_HELP[p.fin] || "";
 /* Une proposition peut répondre à une ou deux questions clés de son thème */
 const hasQ = (p, q) => Array.isArray(p.q) ? p.q.includes(q) : p.q === q;
@@ -934,7 +1033,7 @@ function axis(cfg) {
 }
 
 /* ---------- écrans ---------- */
-const ui = { actuC: "tous", cmpMode: "tous", cmpA: null, cmpB: null, cmpTh: "tous", rubTh: "tous", rubView: "q", feed: null, feedTh: "tous", srcG: "tous" };
+const ui = { rubView: "q", feed: null, feedTh: "tous", srcG: "tous" };
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const dayFmt = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long" });
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -964,41 +1063,15 @@ const kico = (k, sz = 20) => `<svg viewBox="0 0 24 24" aria-hidden="true" style=
 const STACK_COL = ["#7D98FF", "#4CD0C9", "#F2C063", "#FF5C70", "#B79CFF", "#5FD39A", "#AAB3CC", "#8EA6FF", "#3a9e99", "#c9a04f"];
 
 const short = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(" ", n)) + "…";
-/* Accueil : la boîte à outils, les grands sujets, puis l'actu. Le budget est dans le sujet « Budget de l'État ». */
-function screenAccueil() {
-  const kit = DATA.kit || [];
-  const nTh = k => new Set(DATA.propositions.filter(p => p.th === k).map(p => p.c)).size;
-  return `
-  ${kit.length ? `<div class="sec-h"><h2>Avant de voter</h2></div>
-  <div class="tools" role="list">${kit.map(f => `<a class="tool" role="listitem" href="#kit-${f.id}"><span class="ic">${kico(f.id)}</span><b>${esc(f.titre)}</b><span>${esc(f.sous || "")}</span></a>`).join("")}</div>` : ""}
-  ${DATA.rubriques ? `<div class="sec-h"><h2>Comprendre les grands thèmes</h2></div>
-  <div class="tiles">${DATA.rubriques.map(([r, l]) => { const subs = rubSujetsAll(r), one = subs.length === 1 ? subs[0][0] : null, S = one && DATA.sujets[one], f = S && S.chiffres && S.chiffres[S.tuile || 0];
-    return `<a class="tile" href="${one ? "#comprendre-" + one : "#comprendre-r-" + r}"><span class="ic">${svg("r_" + r)}</span><span class="tt"><b>${esc(l)}</b><span>${one ? (f ? esc(short(`${f.v} ${f.l.split(/[;(]/)[0].trim()}`, 58)) : "Fiche en préparation") : esc(`${subs.length} sujets : ${subs.map(x => x[1]).join(", ")}`)}</span></span></a>`; }).join("")}</div>` : `<div class="sec-h"><h2>Comprendre les grands sujets</h2></div>
-  <div class="tiles">${DATA.themes.map(([k, l]) => { const S = DATA.sujets && DATA.sujets[k], f = S && S.chiffres && S.chiffres[S.tuile || 0]; return `<a class="tile" href="#comprendre-${k}"><span class="ic">${svg(k)}</span><span class="tt"><b>${esc(l)}</b><span>${f ? esc(short(`${f.v} ${f.l.split(/[;(]/)[0].trim()}`, 58)) : k === "budget" && DATA.budget ? "Le budget en une image" : "Fiche en préparation"}</span></span></a>`; }).join("")}</div>`}
-  ${screenActu(true)}`;
-}
 
 /* Actu : seulement la presse, sans les articles sur les sondages. Le même jour, le dernier article ajouté passe en premier. */
 const byNewest = (a, b) => b.d.localeCompare(a.d) || DATA.presse.indexOf(b) - DATA.presse.indexOf(a);
-function screenActu(inHome) {
-  const all = DATA.presse.filter(p => p.k !== "sondage");
-  const cands = candSorted().filter(c => all.some(p => p.c.includes(c.id)));
-  if (ui.actuC !== "tous" && !cands.some(c => c.id === ui.actuC)) ui.actuC = "tous";
-  const list = all.filter(p => ui.actuC === "tous" || p.c.includes(ui.actuC)).sort(byNewest);
-  const days = [];
-  list.forEach(p => { const last = days[days.length - 1]; if (last && last.d === p.d) last.items.push(p); else days.push({ d: p.d, items: [p] }); });
-  return `
-  <div class="${inHome ? "sec-h col" : "page-h"}"><${inHome ? "h2" : "h1"}>L'actu de la campagne</${inHome ? "h2" : "h1"}><p class="lead">Les articles de presse sur les candidats et la campagne, du plus récent au plus ancien. Le résumé de la dernière mise à jour est dans <a href="#videos">En bref</a>, rubrique « Cette semaine ».</p></div>
-  <div class="chips" role="group" aria-label="Filtrer par candidat">${[["tous", "Tous"]].concat(cands.map(c => [c.id, c.nom])).map(([k, l]) => `<button class="chip" type="button" data-actu="${k}" aria-pressed="${ui.actuC === k}">${esc(l)}</button>`).join("")}</div>
-  ${days.map(g => `<section class="card"><h2 class="day">${esc(cap(dayFmt.format(dt(g.d))))}${g.d.slice(0, 4) !== String(new Date().getFullYear()) ? " " + g.d.slice(0, 4) : ""}</h2><div class="rows news">${g.items.map(newsRow).join("")}</div></section>`).join("")}
-  <div class="foot-links"><a href="#methode">Comment l'appli est faite</a><a href="#sources">Les sources</a></div>`;
-}
 
 function screenKit(id) {
-  const kit = DATA.kit || [], f = kit.find(x => x.id === id); if (!f) return screenAccueil();
+  const kit = DATA.kit || [], f = kit.find(x => x.id === id); if (!f) return screenVoter();
   const R = refBox();
   return `
-  <div class="page-h"><span class="kick">${kico(f.id, 16)} Avant de voter</span><h1>${esc(f.titre)}</h1><p class="lead">${esc(f.en_bref)}</p></div>
+  <div class="page-h"><span class="kick">${kico(f.id, 16)} Voter en 2027</span><h1>${esc(f.titre)}</h1><p class="lead">${esc(f.en_bref)}</p></div>
   <section class="card kit">${f.blocs.map(b => `<div class="blk"><h3>${esc(b.h)}</h3><p>${esc(b.txt)}${R.ref(b.src)}</p></div>`).join("")}
     ${f.lien ? `<a class="more-btn as-link" href="${esc(f.lien.u)}" target="_blank" rel="noopener">${esc(f.lien.label)}${ARW}</a>` : ""}
     <div class="blk"><h3>Sources</h3>${R.list()}</div></section>
@@ -1006,14 +1079,14 @@ function screenKit(id) {
 }
 
 function screenBudget() {
-  const B = DATA.budget, R = DATA.reperes; if (!B) return screenAccueil();
+  const B = DATA.budget, R = DATA.reperes; if (!B) return screenHome();
   const D = B.dep, E = B.rec, X = refBox();
   const md1 = v => nf1.format(v) + " Md€";
   const hab = Math.round(R.depenses.v * 1e9 / (R.population * 1e6) / 100) * 100;
   const maxD = Math.max(...D.postes.map(x => x.pct));
   const maxE = Math.max(...E.blocs.map(x => x[1]));
   return `
-  <div class="page-h"><span class="kick">${kico("euro", 16)} Comprendre</span><h1>Le budget en une image</h1><p class="lead">Toutes les dépenses publiques : l'État, la Sécurité sociale et les collectivités locales (communes, départements, régions).</p></div>
+  <div class="page-h"><span class="kick">${kico("euro", 16)} Budget de l'État</span><h1>Le budget en une image</h1><p class="lead">Toutes les dépenses publiques : l'État, la Sécurité sociale et les collectivités locales (communes, départements, régions).</p></div>
   <section class="card">
     <div class="big-n"><b>${nf0.format(R.depenses.v)} Md€</b><span>dépensés ${esc(R.depenses.quand)}, soit environ ${nf0.format(hab)} € par habitant${X.ref(R.depenses.s)}</span></div>
     <div class="figs"><div><b>${md1(E.total)}</b><span>de recettes en ${esc(E.annee)} : impôts, cotisations…${X.ref(E.src[0])}</span></div><div><b>${md1(R.deficit.v)}</b><span>de déficit ${esc(R.deficit.quand)}, ${esc(R.deficit.pct)}${X.ref(R.deficit.s)}</span></div></div>
@@ -1044,8 +1117,7 @@ function screenCandidats() {
   <p class="small" id="cnone" style="padding-inline:4px" hidden>Aucun candidat ne correspond.</p>
   <p class="small" style="padding-inline:4px">« Programme en cours » : le candidat a annoncé des mesures mais n'a pas encore publié de programme complet.</p>
   ${np && notes.primaire ? `<p class="small" style="padding-inline:4px">${esc(notes.primaire)}</p>` : ""}
-  ${retiresHtml()}
-  <section class="card"><h2>Les dates clés</h2><div class="agenda">${DATA.agenda.map(([d, t]) => `<div class="it">${leaf(d)}<span>${esc(t)}</span></div>`).join("")}</div></section>`;
+  ${retiresHtml()}`;
 }
 
 /* Les personnes qui ne sont plus candidates : seulement dans l'onglet Candidats, repliées, avec la date et la raison */
@@ -1120,6 +1192,12 @@ function rubSection(c, ps, k, l) {
     : (top.length ? top : all).map(propItem).join("");
   return `<section class="card rub-sec" id="r-${k}"><h2 class="th-h">${svg("r_" + k)}${esc(l)}<span class="cnt">${all.length}</span></h2><div class="props">${body}</div></section>`;
 }
+/* Ce qui a changé pour ce candidat : les trois derniers changements, datés */
+function candJournal(id) {
+  const list = jGroup(JOURNAL().filter(e => e.c === id)).slice(0, 3);
+  if (!list.length) return "";
+  return `<section class="card"><h2>Ce qui a changé <a href="#changements">Tout voir</a></h2><div class="rows">${list.map(e => `<div class="row"><span class="txt"><span class="hr-k">${esc(fmtJ(e.d))} · ${esc(jTags(e)[0])}</span><b>${frTypo(jLine(e, false))}</b></span></div>`).join("")}</div></section>`;
+}
 function screenCandidat(id) {
   const c = CAND[id]; if (!c) return screenCandidats();
   const ps = propsOf(id);
@@ -1136,9 +1214,11 @@ function screenCandidat(id) {
     ${statut(c)}
     <p class="lead">${esc(c.statutTxt)}.</p>
     <div class="stats"><div><b>${ps.length}</b><span>propositions</span></div><div><b>${ps.filter(p => p.fin === "f" || p.fin === "c").length}</b><span>chiffrées</span></div>${R ? `<div><b>${rubs.length}<small>/${R.length}</small></b><span>thèmes</span></div>` : `<div><b>${themes.length}<small>/${DATA.themes.length}</small></b><span>sujets</span></div>`}</div>
+    <button type="button" class="cta" data-cmpwith="${c.id}">${uico("cols")}Comparer avec…</button>
     ${pc ? `<button class="jump" type="button" data-jump="parcours">Lire son parcours</button>` : ""}
     <p class="credit">${photoCredit(c)}</p>
   </section>
+  ${candJournal(id)}
   ${R ? `${rubNav(c, ps)}${rubs.map(([k, l]) => rubSection(c, ps, k, l)).join("")}${finEnsemble(c)}${progDocs(c)}`
   : `${themes.map(([k, l]) => `<section class="card"><h2 class="th-h">${svg(k)}${esc(l)}</h2><div class="props">${ps.filter(p => p.th === k).map(propItem).join("")}</div></section>`).join("")}
   ${silent.length ? `<p class="silent" style="padding-inline:4px">Aucune proposition relevée pour l'instant sur : ${silent.map(esc).join(", ")}.</p>` : ""}`}
@@ -1209,7 +1289,7 @@ const SEM_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;st
 const PAUSE_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>';
 const PLAY_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><path d="M8 5.5v13l10.5-6.5z"/></svg>';
 const X_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-const HINT = "Touchez à droite pour avancer, restez appuyé pour faire pause";
+const HINT = "Touche à droite pour avancer, reste appuyé pour faire pause";
 const D = ms => ` style="--d:${ms}ms"`;
 const byTri = (a, b) => (CAND[a] ? CAND[a].tri : a).localeCompare(CAND[b] ? CAND[b].tri : b, "fr");
 const plural = (n, w) => `${n} ${w}${n > 1 ? "s" : ""}`;
@@ -1274,7 +1354,7 @@ function storyTheme(k) {
     const pick = shuffle(who.slice()).slice(0, 4).map(c => { const mine = ps.filter(p => p.c === c.id); return { c, p: mine[Math.floor(Math.random() * mine.length)] }; });
     screens.push(`<span class="st-k in">Ce que proposent les candidats</span><b class="st-t in"${D(150)}>${who.length > 1 ? `${who.length} candidats ont fait des propositions` : "1 candidat a fait une proposition"}</b><div class="st-list">${pick.map((x, j) => `<div class="st-li in"${D(700 + j * 700)}><b>${esc(x.p.t)}</b><span>${esc(x.c.nom)}</span></div>`).join("")}</div>${ps.length > pick.length ? `<p class="st-p in"${D(700 + pick.length * 700)}>Et ${ps.length - pick.length} autre${ps.length - pick.length > 1 ? "s" : ""} proposition${ps.length - pick.length > 1 ? "s" : ""}. Les exemples sont tirés au hasard à chaque fois.</p>` : ""}${propSrc}`);
   }
-  screens.push(`<span class="st-k in">Pour aller plus loin</span>${ps.length ? `${stNum(String(ps.length), 150)}<span class="st-u in"${D(300)}>proposition${ps.length > 1 ? "s" : ""} de ${plural(who.length, "candidat")} sur ce sujet</span>` : `<b class="st-t in"${D(150)}>${esc(THEME_NAME[k])}</b>`}<div class="st-btns in"${D(700)}>${ps.length ? `<a class="st-btn main" href="#t-${k}">Voir toutes les propositions</a>` : ""}<a class="st-btn" href="#comprendre-${k}">Comprendre le sujet en détail</a></div><button type="button" class="st-again" data-st-again>Revoir le résumé</button><span class="st-src">Tous les chiffres de ce résumé viennent de la fiche « Comprendre le sujet » et des propositions de l'appli.</span>`);
+  screens.push(`<span class="st-k in">Pour aller plus loin</span>${ps.length ? `${stNum(String(ps.length), 150)}<span class="st-u in"${D(300)}>proposition${ps.length > 1 ? "s" : ""} de ${plural(who.length, "candidat")} sur ce sujet</span>` : `<b class="st-t in"${D(150)}>${esc(THEME_NAME[k])}</b>`}<div class="st-btns in"${D(700)}>${ps.length ? `<a class="st-btn main" href="#s-${k}">Voir les propositions</a>` : ""}</div><button type="button" class="st-again" data-st-again>Revoir le résumé</button><span class="st-src">Tous les chiffres de ce résumé viennent de la fiche « Comprendre le sujet » et des propositions de l'appli.</span>`);
   return { title: THEME_NAME[k], sub: `Résumé en ${screens.length} écrans`, icon: svg(k), screens };
 }
 /* Story d'un thème : la story du sujet s'il est seul ; sinon l'essentiel de chaque sujet, puis les propositions du thème */
@@ -1290,7 +1370,7 @@ function storyRub(k) {
     const pick = shuffle(who.slice()).slice(0, 4).map(c => { const mine = ps.filter(p => p.c === c.id); return { c, p: mine[Math.floor(Math.random() * mine.length)] }; });
     screens.push(`<span class="st-k in">Ce que proposent les candidats</span><b class="st-t in"${D(150)}>${who.length > 1 ? `${who.length} candidats ont fait des propositions` : "1 candidat a fait une proposition"}</b><div class="st-list">${pick.map((x, j) => `<div class="st-li in"${D(700 + j * 700)}><b>${esc(x.p.t)}</b><span>${esc(x.c.nom)}</span></div>`).join("")}</div>${ps.length > pick.length ? `<p class="st-p in"${D(700 + pick.length * 700)}>Et ${ps.length - pick.length} autre${ps.length - pick.length > 1 ? "s" : ""} proposition${ps.length - pick.length > 1 ? "s" : ""}. Les exemples sont tirés au hasard à chaque fois.</p>` : ""}${propSrc}`);
   }
-  screens.push(`<span class="st-k in">Pour aller plus loin</span>${ps.length ? `${stNum(String(ps.length), 150)}<span class="st-u in"${D(300)}>proposition${ps.length > 1 ? "s" : ""} de ${plural(who.length, "candidat")} dans ce thème</span>` : `<b class="st-t in"${D(150)}>${esc(RN[k])}</b>`}<div class="st-btns in"${D(700)}>${ps.length ? `<a class="st-btn main" href="#p-${k}">Voir toutes les propositions</a>` : ""}<a class="st-btn" href="#comprendre-r-${k}">Comprendre le thème en détail</a></div><button type="button" class="st-again" data-st-again>Revoir le résumé</button><span class="st-src">Tous les chiffres de ce résumé viennent des fiches « Comprendre » et des propositions de l'appli.</span>`);
+  screens.push(`<span class="st-k in">Pour aller plus loin</span>${ps.length ? `${stNum(String(ps.length), 150)}<span class="st-u in"${D(300)}>proposition${ps.length > 1 ? "s" : ""} de ${plural(who.length, "candidat")} dans ce thème</span>` : `<b class="st-t in"${D(150)}>${esc(RN[k])}</b>`}<div class="st-btns in"${D(700)}>${ps.length ? `<a class="st-btn main" href="#sujets">Voir les sujets</a>` : ""}</div><button type="button" class="st-again" data-st-again>Revoir le résumé</button><span class="st-src">Tous les chiffres de ce résumé viennent des fiches « Comprendre » et des propositions de l'appli.</span>`);
   return { title: RN[k], sub: `Résumé en ${screens.length} écrans`, icon: svg("r_" + k), screens };
 }
 /* Semaine : les écrans rédigés de la mise à jour, puis les propositions ajoutées et l'agenda, calculés à partir des données */
@@ -1322,7 +1402,7 @@ function storySemaine() {
   });
   if (added.length) screens.push(`<span class="st-k in">Ajoutées cette semaine</span><div class="st-row in"${D(150)}>${stNum(String(added.length), 150, "st-hero", false)}<span class="st-u">proposition${added.length > 1 ? "s" : ""}, dans ${plural(byTh.length, DATA.rubriques ? "thème" : "sujet")}</span></div><div class="st-chips">${byTh.map(([l, n], j) => `<span class="st-chip pop"${D(800 + j * 110)}>${esc(l)} · ${n}</span>`).join("")}</div><p class="st-p in"${D(900 + byTh.length * 110)}>Chacune avec l'article ou le document qui l'annonce, dans l'onglet Propositions.</p>`);
   const t0 = todayIso(), next = DATA.agenda.filter(([d]) => (d.length === 7 ? d + "-31" : d) >= t0).slice(0, 4);
-  screens.push(`<span class="st-k in">À venir</span>${stTimeline(next.map(([d, t]) => ({ d: fmtAg(d), txt: t })), 400)}<div class="st-foot in"${D(600 + next.length * 800)}><a class="st-btn main" href="#actu">Lire toute l'actu</a><button type="button" class="st-again" data-st-again>Revoir le résumé</button></div>`);
+  screens.push(`<span class="st-k in">À venir</span>${stTimeline(next.map(([d, t]) => ({ d: fmtAg(d), txt: t })), 400)}<div class="st-foot in"${D(600 + next.length * 800)}><a class="st-btn main" href="#changements">Voir ce qui a changé</a><button type="button" class="st-again" data-st-again>Revoir le résumé</button></div>`);
   return { title: "Cette semaine", sub: `Mise à jour du ${fmtDM.format(dt(W.d))}`, icon: SEM_ICO, screens };
 }
 
@@ -1447,6 +1527,7 @@ function askIndex() {
   const docs = [];
   DATA.propositions.forEach(p => { const c = CAND[p.c]; if (c) docs.push({ k: "p", p, c, w: qWords(`${p.t} ${p.d || ""} ${c.nom} ${c.parti} ${THEME_NAME[p.th] || ""}`) }); });
   DATA.themes.forEach(([k, l]) => { const S = DATA.sujets && DATA.sujets[k]; docs.push({ k: "t", th: k, l, lw: qWords(l), w: qWords(`${l} ${S ? S.trente.txt : ""}`) }); });
+  DATA.themes.forEach(([k]) => themeQs(k).forEach(([q, l]) => docs.push({ k: "q", th: k, q, l, w: qWords(`${l} ${THEME_NAME[k]}`) })));
   (DATA.kit || []).forEach(f => docs.push({ k: "k", f, w: qWords(`${f.titre} ${f.sous || ""} ${f.en_bref || ""}`) }));
   DATA.agenda.forEach(([d, t]) => docs.push({ k: "d", d, t, w: qWords(`${fmtAg(d)} ${t}`) }));
   return (askIdx = { data: DATA, docs, cands: DATA.candidats.map(c => ({ c, w: qWords(`${c.nom} ${c.parti}`) })) });
@@ -1464,80 +1545,11 @@ function askSearch(q) {
   const cs = I.cands.map(x => ({ c: x.c, n: toks.filter(k => k.length >= 3 && qHit(x.w, k)).length })), cmax = Math.max(0, ...cs.map(x => x.n));
   const cands = cs.filter(x => x.n && x.n === cmax).map(x => x.c).sort((a, b) => a.tri.localeCompare(b.tri, "fr"));
   const props = sc.filter(x => x.d.k === "p" && keep(x)).sort((a, b) => b.s - a.s || a.d.c.tri.localeCompare(b.d.c.tri, "fr")).map(x => x.d);
-  return { toks, learn, dates, cands, props };
+  const ques = sc.filter(x => x.d.k === "q" && keep(x)).sort((a, b) => b.s - a.s).map(x => x.d);
+  return { toks, learn, dates, cands, props, ques };
 }
 const qMark = (t, toks) => (String(t).match(/\S+\s*/g) || [String(t)]).map(w => { const core = w.trimEnd(); return qWords(core).some(x => toks.some(k => qMatch(x, k))) ? `<mark>${esc(core)}</mark>${esc(w.slice(core.length))}` : esc(w); }).join("");
-function askAnswer(q, i) {
-  const r = askSearch(q);
-  if (!r) return `<div class="msg bot"><span>Écrivez quelques mots : un sujet, le nom d'un candidat ou une mesure.</span></div>`;
-  const total = r.learn.length + r.dates.length + r.cands.length + r.props.length;
-  if (!total) return `<div class="msg bot"><span>Je n'ai rien trouvé dans l'appli pour « ${esc(q)} ». Essayez avec un mot plus simple : un sujet (retraite, logement…), le nom d'un candidat ou une mesure (Smic, Parcoursup…).</span></div>`;
-  const props = ui.chatAll[i] ? r.props : r.props.slice(0, 4), rest = r.props.length - props.length;
-  return `<div class="msg bot"><span>Voici ce que j'ai trouvé dans l'appli${total > 1 ? ` (${total} résultats)` : ""} :</span>${r.learn.map(d => d.k === "t"
-    ? `<a class="hit" href="#comprendre-${d.th}"><span class="ic">${svg(d.th)}</span><span class="tx"><span class="k">Comprendre le sujet</span><b>${esc(d.l)}</b></span></a>`
-    : `<a class="hit" href="#kit-${esc(d.f.id)}"><span class="ic">${kico(d.f.id, 18)}</span><span class="tx"><span class="k">Avant de voter</span><b>${esc(d.f.titre)}</b></span></a>`).join("")}${r.dates.map(d => `<a class="hit" href="#candidats"><span class="ic">${SEM_ICO}</span><span class="tx"><span class="k date">Date clé · ${esc(fmtAg(d.d))}</span><b>${esc(d.t)}</b></span></a>`).join("")}${r.cands.map(c => `<a class="hit" href="#c-${c.id}">${mono(c.id, "s")}<span class="tx"><b>${esc(c.nom)}</b><span class="s">${esc(c.parti)} · ${plural(propsOf(c.id).length, "proposition")}</span></span></a>`).join("")}${props.map(d => `<button type="button" class="hit" data-more="${d.p.id}"><span class="tx"><b>${qMark(d.p.t, r.toks)}</b><span class="s">${esc(d.c.nom)} · ${esc(THEME_NAME[d.p.th] || "")}</span></span></button>`).join("")}${rest ? `<button type="button" class="chat-more" data-chat-more="${i}">${rest > 1 ? `Voir les ${rest} autres propositions` : "Voir l'autre proposition"}</button>` : ""}</div>`;
-}
-let chatEl = null, chatFrom = null;
-ui.chat = []; ui.chatAll = {};
-function chatLog() {
-  const m = [`<div class="msg bot hi"><span>Bonjour ! Posez votre question sur la présidentielle. Je vous montre où trouver la réponse dans l'appli, avec les sources.</span><span class="sug">${ASK_SUGG.map(t => `<button type="button" data-ask="${esc(t)}">${esc(t)}</button>`).join("")}</span></div>`];
-  ui.chat.forEach((q, i) => { m.push(`<div class="msg me">${esc(q)}</div>`, askAnswer(q, i)); });
-  return m.reverse().join("");
-}
-function askSync() { const b = $("#ask"); if (b) b.hidden = !!chatEl || location.hash === "#fil"; }
-function openChat() {
-  if (chatEl) return;
-  chatFrom = document.activeElement;
-  chatEl = document.createElement("div"); chatEl.className = "chat-bg";
-  chatEl.innerHTML = `<section class="chat" role="dialog" aria-modal="true" aria-labelledby="chat-t" tabindex="-1"><span class="grab" aria-hidden="true"></span>
-  <div class="chat-h"><span class="av" aria-hidden="true">${ASK_ICO}</span><span class="tt"><b id="chat-t">Une question ?</b><span>Je cherche dans les fiches vérifiées de l'appli</span></span><button type="button" class="x" data-chat-close aria-label="Fermer">${X_ICO}</button></div>
-  <div class="chat-log" aria-live="polite">${chatLog()}</div>
-  <form class="chat-f"><div class="row1"><label class="sr" for="chat-q">Votre question</label><input id="chat-q" type="text" placeholder="Écrivez votre question" autocomplete="off" enterkeyhint="send" maxlength="200"><button type="submit" aria-label="Envoyer">${SEND_ICO}</button></div><span class="note">Ce n'est pas une IA : je montre les fiches vérifiées de l'appli. Rien n'est envoyé ni gardé.</span></form></section>`;
-  document.body.appendChild(chatEl); document.body.classList.add("locked");
-  history.pushState({ chat: true }, "");
-  askSync();
-  if (window.matchMedia && matchMedia("(pointer: fine)").matches) chatEl.querySelector("#chat-q").focus({ preventScroll: true });
-  else chatEl.querySelector(".chat").focus({ preventScroll: true });
-}
-function closeChat(silent) {
-  if (!chatEl) return;
-  chatEl.remove(); chatEl = null;
-  if (!sheetEl && !story) document.body.classList.remove("locked");
-  if (!silent && history.state && history.state.chat) history.back();
-  askSync();
-  if (chatFrom && document.contains(chatFrom)) chatFrom.focus({ preventScroll: true });
-}
-function chatRender() { if (!chatEl) return; const l = chatEl.querySelector(".chat-log"); l.innerHTML = chatLog(); l.scrollTop = 0; }
-function chatSend(q) {
-  q = String(q || "").replace(/\s+/g, " ").trim().slice(0, 200); if (!q) return;
-  ui.chat.push(q);
-  if (ui.chat.length > 20) { ui.chat.shift(); ui.chatAll = {}; }
-  chatRender();
-}
-document.addEventListener("click", e => {
-  if (e.target.closest("#ask")) { openChat(); return; }
-  if (!chatEl || !chatEl.contains(e.target)) return;
-  if (e.target === chatEl || e.target.closest("[data-chat-close]")) { closeChat(); return; }
-  const a = e.target.closest("[data-ask]"); if (a) { chatSend(a.dataset.ask); return; }
-  const more = e.target.closest("[data-chat-more]"); if (more) { ui.chatAll[+more.dataset.chatMore] = true; const l = chatEl.querySelector(".chat-log"), y = l.scrollTop; l.innerHTML = chatLog(); l.scrollTop = y; return; }
-});
-document.addEventListener("submit", e => {
-  const f = e.target.closest(".chat-f"); if (!f) return;
-  e.preventDefault(); const inp = f.querySelector("input"); chatSend(inp.value); inp.value = "";
-});
-document.addEventListener("keydown", e => { if (e.key === "Escape" && chatEl && !sheetEl && !story) { e.stopPropagation(); closeChat(); } }, true);
-window.addEventListener("popstate", () => { if (chatEl && !(history.state && (history.state.chat || history.state.sheet))) closeChat(true); });
 
-function screenVideos() {
-  const w = weekWindow(), RB = DATA.rubriques, themes = RB ? RB.filter(([k]) => rubSujetsAll(k).length) : DATA.themes.filter(([k]) => DATA.sujets && DATA.sujets[k]);
-  const sem = w ? storySemaine() : null;
-  const since = w ? fmtDL.format(new Date(dt(w.from).getTime() + 86400000)) : "";
-  return `<div class="page-h"><h1>En bref</h1><p class="lead">Le résumé de chaque thème en quelques écrans, environ 35 secondes, et le fil des propositions. Tout vient des fiches vérifiées de l'appli, avec leurs sources.</p></div>
-  ${sem ? `<button type="button" class="wk" data-story="semaine"><span class="ring"><span>${SEM_ICO}</span></span><span class="tx"><span class="k">Cette semaine · ${esc(fmtDM.format(dt(w.W.d)))}</span><b>${esc(w.W.titre.map(l => l.replace("{n}", w.added.length)).join(" "))}</b><span class="m">${sem.screens.length} écrans · environ ${sem.screens.length * STORY_DUR / 1000} secondes</span></span></button>` : ""}
-  <div class="sec-h col"><h2>Résumés par thème</h2>${w ? `<p class="small">Le nombre sur un cercle : les propositions ajoutées depuis le ${esc(since)}.</p>` : ""}</div>
-  <div class="circles">${themes.map(([k, l]) => { const n = w ? w.added.filter(p => (RB ? rubOf(p) : p.th) === k).length : 0; return `<button type="button" class="sc" data-story="${RB ? "rb" : "th"}:${k}" aria-label="Story : ${esc(l)}${n ? `, ${plural(n, "proposition")} ajoutée${n > 1 ? "s" : ""}` : ""}"><span class="ring${n ? " new" : ""}"><span>${svg(RB ? "r_" + k : k)}</span>${n ? `<span class="nb" aria-hidden="true">+${n}</span>` : ""}</span><span class="lb">${esc(l)}</span></button>`; }).join("")}</div>
-  <section class="card"><h2>Le fil des propositions</h2><p class="small">Toutes les propositions des candidats, une par écran. L'ordre est tiré au hasard, et chaque candidat passe une fois avant que l'on recommence.</p><a class="more-btn as-link" href="#fil">Lancer le fil${ARW}</a></section>`;
-}
 
 /* Le fil des propositions (plein écran) */
 function screenFil() {
@@ -1552,158 +1564,27 @@ function screenFil() {
       <div class="reel-media"><div class="poster">
         <span class="soon">${one ? (DATA.rubriques ? svg("r_" + ui.feedTh) + esc(Object.fromEntries(DATA.rubriques)[ui.feedTh]) : svg(ui.feedTh) + esc(THEME_NAME[ui.feedTh])) : "Les candidats en une minute"}</span>
         <span class="big">${one ? `Ce que proposent ${nc} candidat${nc > 1 ? "s" : ""} ${DATA.rubriques ? "dans ce thème" : "sur ce sujet"}` : "Une proposition par écran"}</span>
-        <span class="later">${one ? `${ui.feed.length} proposition${ui.feed.length > 1 ? "s" : ""}, une par écran.` : `${n ? `${n} vidéo${n > 1 ? "s" : ""} de candidats.` : "Pas encore de vidéo de candidat."} En attendant, chaque carte présente une proposition, avec sa source.`} L'ordre est tiré au hasard à chaque visite : chaque candidat passe une fois avant que l'on recommence. Choisissez un sujet en haut pour voir tous les candidats sur un même thème.</span>
-        <span class="swipe">Faites glisser vers le haut</span>
+        <span class="later">${one ? `${ui.feed.length} proposition${ui.feed.length > 1 ? "s" : ""}, une par écran.` : `${n ? `${n} vidéo${n > 1 ? "s" : ""} de candidats.` : "Pas encore de vidéo de candidat."} En attendant, chaque carte présente une proposition, avec sa source.`} L'ordre est tiré au hasard à chaque visite : chaque candidat passe une fois avant que l'on recommence. Choisis un sujet en haut pour voir tous les candidats sur un même thème.</span>
+        <span class="swipe">Fais glisser vers le haut</span>
       </div></div>
     </article>
     ${ui.feed.map(reel).join("")}
-    <article class="reel intro"><div class="reel-media"><div class="poster"><span class="big">Vous avez tout vu</span><span class="later">${ui.feed.length} proposition${ui.feed.length > 1 ? "s" : ""} de ${nc} candidat${nc > 1 ? "s" : ""}${one ? " sur ce sujet" : ""}.</span><button class="more-btn" type="button" data-act="refeed">Recommencer dans un autre ordre</button></div></div></article>
+    <article class="reel intro"><div class="reel-media"><div class="poster"><span class="big">Tu as tout vu</span><span class="later">${ui.feed.length} proposition${ui.feed.length > 1 ? "s" : ""} de ${nc} candidat${nc > 1 ? "s" : ""}${one ? " sur ce sujet" : ""}.</span><button class="more-btn" type="button" data-act="refeed">Recommencer dans un autre ordre</button></div></div></article>
   </div>
   </div>`;
 }
 
-/* Comparer : deux candidats côte à côte, ou tous les candidats sur un sujet */
-function screenComparer() {
-  const seg = `<div class="seg" role="group" aria-label="Mode"><button type="button" data-mode="tous" aria-pressed="${ui.cmpMode === "tous"}">${DATA.rubriques ? "Par thème" : "Par sujet"}</button><button type="button" data-mode="deux" aria-pressed="${ui.cmpMode === "deux"}">Deux candidats</button></div>`;
-  const chipsFor = list => `<div class="chips" role="group" aria-label="Sujet">${list.map(([k, l]) => `<button class="chip" type="button" data-th="${k}" aria-pressed="${ui.cmpTh === k}">${esc(l)}</button>`).join("")}</div>`;
-  if (ui.cmpMode === "tous") {
-    const nTh = k => new Set(DATA.propositions.filter(p => p.th === k).map(p => p.c)).size;
-    if (DATA.rubriques) return `<div class="page-h"><h1>Les propositions</h1><p class="lead">Ce que propose chaque candidat, thème par thème. Pour comprendre la situation actuelle, voir l'onglet Accueil.</p></div>${seg}
-    <div class="tiles">${DATA.rubriques.map(([k, l]) => { const ps = DATA.propositions.filter(p => rubOf(p) === k), n = new Set(ps.map(p => p.c)).size; return `<a class="tile" href="#p-${k}"><span class="ic">${svg("r_" + k)}</span><span class="tt"><b>${esc(l)}</b><span>${n ? `${n} candidat${n > 1 ? "s" : ""}, ${ps.length} proposition${ps.length > 1 ? "s" : ""}` : "Aucune proposition relevée"}</span></span></a>`; }).join("")}</div>`;
-    return `<div class="page-h"><h1>Les propositions</h1><p class="lead">Ce que propose chaque candidat, sujet par sujet. Pour comprendre la situation actuelle, voir l'onglet Accueil.</p></div>${seg}
-    <div class="tiles">${DATA.themes.map(([k, l]) => { const n = nTh(k), ok = DATA.sujets && DATA.sujets[k]; const np = DATA.propositions.filter(p => p.th === k).length; return `<a class="tile" href="#t-${k}"><span class="ic">${svg(k)}</span><span class="tt"><b>${esc(l)}</b><span>${n} candidat${n > 1 ? "s" : ""} · ${np} proposition${np > 1 ? "s" : ""}</span></span></a>`; }).join("")}</div>`;
-  }
-  if (!ui.cmpA || !CAND[ui.cmpA] || !ui.cmpB || !CAND[ui.cmpB] || ui.cmpA === ui.cmpB) {
-    const pool = shuffle(DATA.candidats.map(c => c.id).filter(id => id !== ui.cmpA && id !== ui.cmpB));
-    if (!ui.cmpA || !CAND[ui.cmpA]) ui.cmpA = pool.pop();
-    if (!ui.cmpB || !CAND[ui.cmpB] || ui.cmpB === ui.cmpA) ui.cmpB = pool.find(x => x !== ui.cmpA);
-  }
-  const opts = sel => candSorted().map(c => `<option value="${c.id}"${c.id === sel ? " selected" : ""}>${esc(c.nom)}</option>`).join("");
-  const A = ui.cmpA, B = ui.cmpB;
-  const RB = DATA.rubriques, NAMES = RB ? Object.fromEntries(RB) : THEME_NAME, LIST = RB || DATA.themes, ic = k => RB ? "r_" + k : k;
-  const themes = ui.cmpTh === "tous" || !NAMES[ui.cmpTh] ? LIST : LIST.filter(([k]) => k === ui.cmpTh);
-  /* Une ligne par question clé : la réponse de chacun en face, ou « Pas de position trouvée ». Le reste, replié, en dessous. */
-  const item = p => `<div class="ci"><b>${esc(p.t)}</b>${p.d ? `<span class="cd">${esc(p.d)}</span>` : ""}${finCard(p) || tbc(p) ? `<span class="badges">${finCard(p)}${tbc(p)}</span>` : ""}${p.a ? amount(p.a) : ""}<span class="cf">${ext(SRC[p.s[0]].u, "Source : " + esc(SRC[p.s[0]].p))}<button class="more-lnk" type="button" data-more="${p.id}">Aller plus loin</button></span></div>`;
-  const colOf = ps => `<div class="cmp-col">${ps.length ? ps.map(item).join("") : `<span class="none">Pas de position trouvée</span>`}</div>`;
-  const block = k => {
-    const of = id => DATA.propositions.filter(p => p.c === id && (RB ? rubOf(p) : p.th) === k);
-    const pa = of(A), pb = of(B);
-    if (!pa.length && !pb.length) return `<div class="cmp-grid"><div class="cmp-col"><span class="none">Rien de public pour l'instant</span></div><div class="cmp-col"><span class="none">Rien de public pour l'instant</span></div></div>`;
-    const qs = ((DATA.questions || {})[k] || []).filter(([q]) => pa.some(p => hasQ(p, q)) || pb.some(p => hasQ(p, q)));
-    const rows = qs.map(([q, l]) => `<div class="q-row"><h3 class="q-t">${esc(l)}</h3><div class="cmp-grid">${colOf(pa.filter(p => hasQ(p, q)))}${colOf(pb.filter(p => hasQ(p, q)))}</div></div>`).join("");
-    const ra = pa.filter(p => !p.q), rb = pb.filter(p => !p.q), n = ra.length + rb.length;
-    const rest = n ? `<details class="q-rest"${qs.length ? "" : " open"}><summary>Autres mesures, sans équivalent chez l'autre <span class="n">${n}</span></summary><div class="cmp-grid">${ra.length ? colOf(ra) : `<div class="cmp-col"><span class="none">Aucune autre mesure</span></div>`}${rb.length ? colOf(rb) : `<div class="cmp-col"><span class="none">Aucune autre mesure</span></div>`}</div></details>` : "";
-    return rows + rest;
-  };
-  return `
-  <div class="page-h"><h1>Les propositions</h1><p class="lead">Deux candidats côte à côte, question par question : sur chaque ligne, ce que chacun propose sur le même sujet. Les mesures sans équivalent sont regroupées en dessous.</p></div>
-  ${seg}
-  <section class="card">
-    <div class="pick">
-      <select id="cmpA" aria-label="Premier candidat">${opts(A)}</select>
-      <button class="swap" type="button" data-act="swap" aria-label="Inverser les deux candidats"><svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M8 4v15l-3-3M16 20V5l3 3"/></svg></button>
-      <select id="cmpB" aria-label="Second candidat">${opts(B)}</select>
-    </div>
-  </section>
-  ${chipsFor([["tous", RB ? "Tous les thèmes" : "Tous les sujets"]].concat(LIST))}
-  <div class="cmp-head"><div>${mono(A, "s")}<span>${esc(nom(A))}</span></div><div>${mono(B, "s")}<span>${esc(nom(B))}</span></div></div>
-  ${themes.map(([k, l]) => `<section class="card cmp-card"><h2 class="th-h">${svg(ic(k))}${esc(l)}</h2>${block(k)}</section>`).join("")}`;
-}
 /* La carte qui ouvre « Le budget en une image » (sujet Budget de l'État) */
 function budgetCard() {
   const B = DATA.budget, R = DATA.reperes;
   return `<a class="budget-card" href="#budget"><span class="k">${kico("euro", 16)} Le budget en une image</span><b>${nf0.format(R.depenses.v)} milliards d'euros</b><span class="p">de dépenses publiques ${esc(R.depenses.quand)}. Où va l'argent, d'où il vient, et ce que pèse chaque promesse.</span><span class="stack" aria-hidden="true">${B.dep.postes.map((x, i) => `<i style="width:${x.pct}%;background:${STACK_COL[i % STACK_COL.length]}"></i>`).join("")}</span></a>`;
 }
 
-/* « Comprendre » d'un thème à plusieurs sujets : une fiche par sujet */
-function screenComprendreRub(k) {
-  const RN = Object.fromEntries(DATA.rubriques); if (!RN[k]) return screenAccueil();
-  const subs = rubSujetsAll(k), n = new Set(DATA.propositions.filter(p => rubOf(p) === k).map(p => p.c)).size;
-  return `
-  <div class="page-h"><span class="kick">${svg("r_" + k)} Comprendre le thème</span><h1>${esc(RN[k])}</h1><p class="lead">Ce thème regroupe ${subs.length} sujets. Chaque fiche donne la situation aujourd'hui, avec des chiffres officiels.</p></div>
-  <div class="tiles">${subs.map(([t, l]) => { const S = DATA.sujets[t], f = S.chiffres && S.chiffres[S.tuile || 0]; return `<a class="tile" href="#comprendre-${t}"><span class="ic">${svg(t)}</span><span class="tt"><b>${esc(l)}</b><span>${f ? esc(short(`${f.v} ${f.l.split(/[;(]/)[0].trim()}`, 58)) : ""}</span></span></a>`; }).join("")}</div>
-  ${n ? `<a class="more-btn as-link" href="#p-${k}">${n > 1 ? `Ce que proposent les ${n} candidats sur ce thème` : "Ce que propose le candidat sur ce thème"}${ARW}</a>` : ""}`;
-}
-/* « Comprendre le sujet » (onglet Accueil) : la situation aujourd'hui, même plan pour tous les sujets, sans les candidats */
-function screenComprendre(k) {
-  if (!THEME_NAME[k]) return screenAccueil();
-  const S = DATA.sujets && DATA.sujets[k], X = refBox();
-  const list = (items, cls = "") => `<ul class="plist ${cls}">${items.map(x => `<li>${esc(x.txt)}${X.ref(x.src)}</li>`).join("")}</ul>`;
-  const n = new Set(DATA.propositions.filter(p => p.th === k).map(p => p.c)).size;
-  return `
-  <div class="page-h"><span class="kick">${svg(k)} Comprendre le sujet</span><h1>${esc(THEME_NAME[k])}</h1>${S ? `<p class="lead">La situation aujourd'hui, avec des chiffres officiels.</p>` : ""}</div>
-  ${k === "budget" && DATA.budget ? budgetCard() : ""}
-  ${S ? `
-  <section class="card"><h2>En 30 secondes</h2><p class="lead">${esc(S.trente.txt)}${S.trente.src.map(X.ref).join("")}</p></section>
-  ${S.chiffres && S.chiffres.length ? `<section class="card"><h2>Les chiffres clés</h2><div class="figs">${S.chiffres.map(f => `<div><b>${esc(f.v)}</b><span>${esc(f.l)}${X.ref(f.src)}</span></div>`).join("")}</div></section>` : ""}
-  ${S.recent && S.recent.length ? `<section class="card"><h2>Ce qui a changé récemment</h2><div class="tl">${S.recent.slice().sort((a, b) => String(b.iso || b.date).localeCompare(String(a.iso || a.date))).map(r => `<div><b>${esc(r.date)}</b><span>${esc(r.txt)}${X.ref(r.src)}</span></div>`).join("")}</div></section>` : ""}
-  ${S.decide && S.decide.length ? `<section class="card"><h2>Qui décide ?</h2>${list(S.decide)}<a class="link" href="#kit-promesse">Lire une promesse de campagne${ARW}</a></section>` : ""}
-  ${S.jeunes && S.jeunes.length ? `<section class="card"><h2>Pour les 18-30 ans</h2>${list(S.jeunes)}</section>` : ""}
-  ${S.questions && S.questions.length ? `<section class="card"><h2>Les grandes questions du débat</h2><p class="small">Les questions que posent les rapports officiels sur ce sujet. Les propositions des candidats, plus bas, y répondent chacune à sa façon.</p>${list(S.questions, "q")}</section>` : ""}
-  ${S.lire && S.lire.length ? `<section class="card"><h2>Pour aller plus loin</h2><div class="rows">${S.lire.filter(id => SRC[id]).map(id => `<a class="row" href="${esc(SRC[id].u)}" target="_blank" rel="noopener"><span class="txt"><b>${esc(SRC[id].t)}</b><span>${esc(SRC[id].p)} · ${esc(fmtDate(SRC[id].d))}</span></span>${EXT}</a>`).join("")}</div></section>` : ""}
-  <details class="srcs card"><summary>Les sources de cette fiche</summary>${X.list()}</details>` : `<section class="card"><p class="lead">La fiche « Comprendre le sujet », avec la situation actuelle en chiffres officiels, est en préparation pour ce thème.</p></section>`}
-  ${n ? `<a class="more-btn as-link" href="#t-${k}">${n > 1 ? `Ce que proposent les ${n} candidats sur ce sujet` : "Ce que propose le candidat sur ce sujet"}${ARW}</a>` : ""}
-  ${S ? reportP({ where: `Comprendre le sujet : ${THEME_NAME[k]}`, ref: k, h: "comprendre-" + k }) : ""}`;
-}
 
 /* Page d'un thème (onglet Propositions) : les candidats et leurs propositions, avec un filtre par sujet quand le thème en regroupe plusieurs */
 const rubSujetsAll = k => DATA.themes.filter(([t]) => DATA.themeRub[t] === k && DATA.sujets && DATA.sujets[t]);
 const rubSujets = k => DATA.themes.filter(([t]) => DATA.themeRub[t] === k && DATA.propositions.some(p => rubOf(p) === k && p.th === t));
-function screenRub(k, th) {
-  const RN = Object.fromEntries(DATA.rubriques); if (!RN[k]) return screenComparer();
-  ui.cmpTh = k;
-  const subs = rubSujets(k); if (th) ui.rubTh = th; if (!subs.some(([t]) => t === ui.rubTh)) ui.rubTh = "tous";
-  const f = ui.rubTh, ps = DATA.propositions.filter(p => rubOf(p) === k && (f === "tous" || p.th === f));
-  const who = candSorted().filter(c => ps.some(p => p.c === c.id)), silent = candSorted().filter(c => !ps.some(p => p.c === c.id));
-  const R = DATA.reperes, axs = (f === "tous" ? subs.map(([t]) => t) : [f]).map(t => R.axes[t]).filter(Boolean);
-  const showBudget = subs.some(([t]) => t === "budget") && (f === "tous" || f === "budget");
-  const comp = subs.filter(([t]) => DATA.sujets && DATA.sujets[t]);
-  const qsHere = ((DATA.questions || {})[k] || []).filter(([q]) => ps.some(p => hasQ(p, q))), view = qsHere.length ? ui.rubView : "c";
-  return `
-  <div class="page-h"><span class="kick">${svg("r_" + k)} Propositions</span><h1>${esc(RN[k])}</h1><p class="lead">Ce que propose chaque candidat sur ce thème.</p></div>
-  ${subs.length > 1 ? `<div class="chips" role="group" aria-label="Sujet">${[["tous", "Tout le thème"]].concat(subs).map(([t, l]) => `<button class="chip" type="button" data-rth="${t}" aria-pressed="${f === t}">${esc(l)}</button>`).join("")}</div>` : ""}
-  <p class="small" style="padding-inline:4px">${who.length ? `${who.length} candidat${who.length > 1 ? "s ont" : " a"} fait au moins une proposition ${f === "tous" ? "dans ce thème" : "sur ce sujet"}.` : "Aucune proposition relevée pour l'instant."}</p>
-  ${axs.map(ax => `<section class="card"><h2>${esc(ax.titre)}</h2>${axis(ax)}<p class="small">${esc(ax.note)}</p></section>`).join("")}
-  ${showBudget ? `<section class="card"><h2>Les comptes publics aujourd'hui</h2><div class="figs"><div><b>${nf0.format(R.dette.v)} Md€</b><span>de dette publique ${esc(R.dette.quand)}, ${esc(R.dette.pct)}</span></div><div><b>${nf1.format(R.deficit.v)} Md€</b><span>de déficit ${esc(R.deficit.quand)}, ${esc(R.deficit.pct)}</span></div></div><p class="small">Source : ${ext(SRC[R.dette.s].u, "Insee")}. Le déficit, c'est ce que l'État et les administrations dépensent en plus de ce qu'ils encaissent sur une année.</p>${DATA.budget ? `<a class="more-btn as-link" href="#budget">Le budget en une image${ARW}</a>` : ""}</section>` : ""}
-  ${who.length && qsHere.length ? `<div class="seg" role="group" aria-label="Affichage"><button type="button" data-rview="q" aria-pressed="${view === "q"}">Par question</button><button type="button" data-rview="c" aria-pressed="${view === "c"}">Par candidat</button></div>` : ""}
-  ${view === "q" ? rubByQuestion(qsHere, ps) : who.map(c => `<section class="card"><a class="cand-h" href="#c-${c.id}">${mono(c.id, "s")}<span class="nm"><b>${esc(c.nom)}</b><small>${esc(c.parti)}</small></span></a><div class="props">${ps.filter(p => p.c === c.id).map(propItem).join("")}</div></section>`).join("")}
-  ${silent.length && who.length ? `<p class="silent" style="padding-inline:4px">Aucune proposition relevée pour l'instant : ${silent.map(c => esc(c.nom)).join(", ")}.</p>` : ""}
-  <button class="more-btn" type="button" data-mode="deux" data-keepth="1">Comparer deux candidats sur ce thème</button>
-  ${comp.length ? `<section class="card"><h2>Comprendre le sujet</h2><p class="small">La situation aujourd'hui, avec des chiffres officiels.</p><div class="rows">${comp.map(([t, l]) => `<a class="row" href="#comprendre-${t}"><span class="ic-s">${svg(t)}</span><span class="txt"><b>${esc(l)}</b></span>${CHEV}</a>`).join("")}</div></section>` : ""}`;
-}
-/* Vue « Par question » d'un thème : pour chaque question clé, la réponse de chaque candidat qui en a une ; les autres mesures ensuite */
-function rubByQuestion(qs, ps) {
-  const byCand = list => candSorted().filter(c => list.some(p => p.c === c.id)).map(c => `<div class="q-cand"><a class="cand-h" href="#c-${c.id}">${mono(c.id, "s")}<span class="nm"><b>${esc(c.nom)}</b><small>${esc(c.parti)}</small></span></a><div class="props">${list.filter(p => p.c === c.id).map(propItem).join("")}</div></div>`).join("");
-  const rest = ps.filter(p => !p.q);
-  return qs.map(([q, l]) => { const list = ps.filter(p => hasQ(p, q)), n = new Set(list.map(p => p.c)).size; return `<section class="card q-card"><h2>${esc(l)}</h2><p class="small">${n} candidat${n > 1 ? "s ont" : " a"} une position sur cette question.</p>${byCand(list)}</section>`; }).join("")
-    + (rest.length ? `<section class="card q-card"><h2>Autres mesures</h2><p class="small">Les propositions qui ne répondent à aucune des questions ci-dessus.</p>${byCand(rest)}</section>` : "");
-}
-/* Page d'un sujet (onglet Propositions) : les candidats et leurs propositions */
-function screenTheme(k) {
-  if (!THEME_NAME[k]) return screenComparer();
-  ui.cmpTh = k;
-  const S = DATA.sujets && DATA.sujets[k];
-  return `
-  <div class="page-h"><span class="kick">${svg(k)} Propositions</span><h1>${esc(THEME_NAME[k])}</h1><p class="lead">Ce que propose chaque candidat sur ce sujet.</p></div>
-  ${themeAll(k)}
-  <button class="more-btn" type="button" data-mode="deux" data-keepth="1">Comparer deux candidats sur ce sujet</button>
-  ${S || (k === "budget" && DATA.budget) ? `<a class="link" href="${S ? "#comprendre-" + k : "#budget"}" style="padding-inline:4px">Comprendre le sujet : chiffres clés, contexte${ARW}</a>` : ""}`;
-}
 
-function themeAll(k) {
-  const ps = DATA.propositions.filter(p => p.th === k);
-  const who = candSorted().filter(c => ps.some(p => p.c === c.id));
-  const silent = candSorted().filter(c => !ps.some(p => p.c === c.id));
-  const ax = DATA.reperes.axes[k];
-  const R = DATA.reperes;
-  const budget = k === "budget" ? `<section class="card"><h2>Les comptes publics aujourd'hui</h2><div class="figs"><div><b>${nf0.format(R.dette.v)} Md€</b><span>de dette publique ${esc(R.dette.quand)}, ${esc(R.dette.pct)}</span></div><div><b>${nf1.format(R.deficit.v)} Md€</b><span>de déficit ${esc(R.deficit.quand)}, ${esc(R.deficit.pct)}</span></div></div><p class="small">Source : ${ext(SRC[R.dette.s].u, "Insee")}. Le déficit, c'est ce que l'État et les administrations dépensent en plus de ce qu'ils encaissent sur une année.</p>${DATA.budget ? `<a class="more-btn as-link" href="#budget">Le budget en une image${ARW}</a>` : ""}</section>` : "";
-  return `
-  <p class="small" style="padding-inline:4px">${who.length} candidat${who.length > 1 ? "s ont" : " a"} fait au moins une proposition sur ce sujet.</p>
-  ${ax ? `<section class="card"><h2>${esc(ax.titre)}</h2>${axis(ax)}<p class="small">${esc(ax.note)}</p></section>` : ""}
-  ${budget}
-  ${who.map(c => `<section class="card"><a class="cand-h" href="#c-${c.id}">${mono(c.id, "s")}<span class="nm"><b>${esc(c.nom)}</b><small>${esc(c.parti)}</small></span></a><div class="props">${ps.filter(p => p.c === c.id).map(propItem).join("")}</div></section>`).join("")}
-  ${silent.length ? `<p class="silent" style="padding-inline:4px">Aucune proposition relevée pour l'instant : ${silent.map(c => esc(c.nom)).join(", ")}.</p>` : ""}`;
-}
 
 /* Sondages : en dernier, et la façon de les lire avant les chiffres */
 /* Les autres hypothèses d'un même sondage, repliées, dans l'ordre de l'institut */
@@ -1756,31 +1637,32 @@ function screenMethode() {
   <section class="card prose">
     <p><b>Les candidats.</b> Toutes les personnes qui ont annoncé publiquement leur candidature, avec le même traitement pour chacune. Celles qui renoncent, ou qui perdent une primaire, sont retirées de la liste : elles restent mentionnées en bas de l'onglet Candidats, avec la date et la raison. À partir de mars 2027, l'appli suivra la liste officielle publiée par le Conseil constitutionnel.</p>
     <p><b>Les propositions.</b> Uniquement des propositions rendues publiques pour 2027. Chacune est résumée en une phrase, avec un lien vers le document ou l'article d'origine. Le texte complet reste chez le candidat ou le média cité. Quand la seule source trouvée est un comparateur, la proposition porte la mention « À confirmer » : elle doit encore être confirmée par un document du candidat ou un média.</p>
-    <p><b>Comparer.</b> Dans chaque thème, les propositions sont rangées sous des questions clés communes, formulées de la même façon pour tous (par exemple « À quel âge partir à la retraite ? »). Une proposition n'est rangée sous une question que si elle y répond directement ; les autres restent visibles à part. « Pas de position trouvée » veut dire que nous n'avons trouvé aucune proposition publique du candidat sur cette question, pas qu'il n'en a pas.</p>
+    <p><b>Comparer.</b> Dans chaque thème, les propositions sont rangées sous des questions clés communes, formulées de la même façon pour tous (par exemple « À quel âge partir à la retraite ? »). Une proposition n'est rangée sous une question que si elle y répond directement ; les autres restent visibles à part. « Pas de position trouvée » veut dire que nous n'avons trouvé aucune proposition publique du candidat sur cette question, pas qu'il n'en a pas. L'appli ne dit jamais si deux positions sont proches ou opposées : elle montre la réponse de chacun, avec sa source, et c'est toi qui compares. On peut comparer deux ou trois candidats à la fois.</p>
     <p><b>Aller plus loin.</b> Chaque proposition a sa fiche : le détail, le coût et le financement, et toutes les sources.${DATA.propositions.some(p => p.plus && p.plus.detail) ? " Quand elle est complète, la fiche donne aussi l'objectif affiché, les arguments du candidat cités tels quels, la situation actuelle avec un chiffre officiel daté, et les chiffrages du candidat comme ceux d'autres organismes." : ""}</p>
     <p><b>Les photos.</b> Uniquement des photos libres de droits publiées sur Wikimedia Commons, recadrées de la même façon pour tous, avec le nom de l'auteur, l'année et la licence. Quand aucune photo libre n'existe, les initiales s'affichent à la place.</p>
     ${DATA.candidats.some(c => c.parcours) ? `<p><b>Les parcours.</b> Pour chaque candidat, le même format : un résumé, puis ses origines, son parcours et ce qu'il fait aujourd'hui. Aucune étiquette politique ni appréciation. Chaque phrase porte un numéro qui renvoie à sa source, en priorité officielle (Assemblée nationale, Sénat, Parlement européen, site du Gouvernement). La phrase sur les sujets de ses propositions est calculée automatiquement, avec la même règle pour tous.</p>` : ""}
-    ${DATA.sujets ? `<p><b>Comprendre le sujet.</b> Pour chaque thème, le même plan : la situation en 30 secondes, les chiffres clés, ce qui a changé récemment, qui décide, ce qui concerne les 18-30 ans, et les grandes questions telles que les posent les rapports officiels. Uniquement des sources officielles, sans avis.</p>` : ""}
-    ${DATA.kit ? `<p><b>La boîte à outils et le budget.</b> Les fiches « Avant de voter » et la page « Le budget en une image » (dans le sujet Budget de l'État) s'appuient uniquement sur des sources officielles : service-public.fr, Conseil constitutionnel, ministère de l'Intérieur, Insee.</p>` : ""}
-    <p><b>« Une question ? »</b> Le petit bouton en bas à droite cherche uniquement dans les contenus de l'appli : propositions, fiches « Comprendre le sujet », fiches « Avant de voter » et dates clés. Ce n'est pas une IA : il ne rédige rien, il montre les fiches qui correspondent, avec leurs sources. La recherche se fait sur votre téléphone : vos questions ne sont ni envoyées ni gardées.</p>
-    <p><b>En bref.</b> Les résumés par thème ne contiennent rien de nouveau : ils reprennent les fiches « Comprendre le sujet » et les propositions déjà publiées dans l'appli, avec leurs sources. Il n'y a pas de résumé par candidat, pour garder la même place à chacun. Quand un résumé montre quelques propositions en exemple, elles sont tirées au hasard. Dans le fil des propositions, l'ordre est tiré au hasard, et chaque candidat passe une fois avant que l'on recommence.</p>
-    <p><b>Neutralité.</b> Même présentation pour tous, aucune couleur de parti, aucune note. Les sondages sont regroupés dans le dernier onglet, après une explication sur la façon de les lire.</p>
-    <p><b>Vos données.</b> L'appli ne demande aucun compte et ne collecte rien sur vous. Seul votre choix entre mode clair et mode sombre (bouton en haut à droite) est gardé, sur votre téléphone uniquement.</p>
+    ${DATA.sujets ? `<p><b>Les sujets.</b> Pour chaque sujet, le même plan : la situation en 30 secondes et les chiffres clés, les questions clés avec la réponse de chaque candidat, ce qui concerne les 18-30 ans, puis ce qui a changé récemment, qui décide et les grandes questions telles que les posent les rapports officiels. Pour la situation, uniquement des sources officielles, sans avis.</p>` : ""}
+    ${DATA.kit ? `<p><b>Voter en 2027 et le budget.</b> Les fiches pratiques de « Voter en 2027 » et la page « Le budget en une image » (dans le sujet Budget de l'État) s'appuient uniquement sur des sources officielles : service-public.fr, Conseil constitutionnel, ministère de l'Intérieur, Insee.</p>` : ""}
+    <p><b>La recherche.</b> La barre de recherche de l'onglet Sujets cherche uniquement dans les contenus de l'appli : questions clés, sujets, candidats, propositions, fiches pratiques et dates. Elle ne rédige rien : elle montre les fiches qui correspondent, avec leurs sources. La recherche se fait sur ton téléphone : rien n'est envoyé ni gardé.</p>
+    <p><b>Les résumés et le fil.</b> Les résumés de chaque sujet ne contiennent rien de nouveau : ils reprennent la page du sujet et les propositions déjà publiées dans l'appli, avec leurs sources. Il n'y a pas de résumé par candidat, pour garder la même place à chacun. Quand un résumé montre quelques propositions en exemple, elles sont tirées au hasard. Dans le fil des propositions, l'ordre est tiré au hasard, et chaque candidat passe une fois avant que l'on recommence.</p>
+    <p><b>Ce qui a changé.</b> Chaque nouvelle proposition, modification, correction ou retrait est enregistré avec sa date et sa source, et l'ancienne version reste visible à côté de la nouvelle. Quand c'est nous qui corrigeons une erreur, le changement porte la mention « Correction » : ce n'est pas un changement de position du candidat. Aucune étiquette ne qualifie un changement.</p>
+    <p><b>Neutralité.</b> Même présentation pour tous, aucune couleur de parti, aucune note, aucune étiquette qui dirait si des positions se ressemblent ou s'opposent. Les sondages sont regroupés dans le dernier onglet, après une explication sur la façon de les lire.</p>
+    <p><b>Tes données.</b> L'appli ne demande aucun compte et ne collecte rien sur toi. Seuls sont gardés, sur ton téléphone uniquement : le mode clair ou sombre, les sujets et les candidats que tu choisis, et la date de la dernière mise à jour que tu as vue (pour « Ce qui a changé »).</p>
   </section>
   <section class="card">
     <h2>Combien ça coûte, qui paie</h2>
     <p class="lead">Chaque proposition porte un statut, attribué selon la même règle pour tous. L'appli ne calcule jamais de coût elle-même : les montants sont ceux annoncés par les candidats ou rapportés par la source citée. Pour alléger les listes, le statut « Aucun chiffrage trouvé » n'apparaît que dans la fiche « Aller plus loin » de la proposition.</p>
     <div class="fin-key">
-      <div><span class="fin fin-f">Chiffrée et financée</span><span>${esc(FIN_HELP.f)} (${cnt("f")})</span></div>
-      <div><span class="fin fin-c">Chiffrée, financement non trouvé</span><span>${esc(FIN_HELP.c)} (${cnt("c")})</span></div>
+      <div><span class="fin fin-f">Coût et financement annoncés</span><span>${esc(FIN_HELP.f)} (${cnt("f")})</span></div>
+      <div><span class="fin fin-c">Chiffrée</span><span>${esc(FIN_HELP.c)} (${cnt("c")})</span></div>
       <div><span class="fin fin-n">Aucun chiffrage trouvé</span><span>${esc(FIN_HELP.n)} (${cnt("n")})</span></div>
       <div><span class="fin fin-s">Sans dépense directe</span><span>${esc(FIN_HELP.s)} (${cnt("s")})</span></div>
     </div>
     <p class="small">Un candidat qui a chiffré une proposition absente de nos sources peut nous le signaler : le statut est corrigé dès que le document est publié.</p>
   </section>
   <section class="card prose">
-    ${CONTACT ? `<p><b>Signaler une erreur.</b> Les fiches des propositions, les pages des candidats et les fiches « Comprendre » se terminent par un lien « Signalez-la », qui ouvre votre messagerie avec un message déjà rempli. L'appli n'enregistre rien : le message part de votre adresse, qui ne sert qu'à vous répondre. Une correction n'est faite qu'à partir d'une source vérifiable. <a href="${esc(mailtoErr({ where: "L'appli en général", ref: "méthode", h: "methode" }))}">Écrire à l'équipe</a>.</p>` : ""}
-    <p><b>Mises à jour.</b> Dernière mise à jour le ${esc(fmtDate(DATA.maj))} : ${DATA.candidats.length} candidats, ${n} propositions, ${DATA.presse.length} articles. Les ajouts récents portent la mention « Nouveau ».</p>
+    ${CONTACT ? `<p><b>Signaler une erreur.</b> Les fiches des propositions, les pages des candidats et les pages des sujets se terminent par un lien « Signale-la », qui ouvre ta messagerie avec un message déjà rempli. L'appli n'enregistre rien : le message part de ton adresse, qui ne sert qu'à te répondre. Une correction n'est faite qu'à partir d'une source vérifiable. <a href="${esc(mailtoErr({ where: "L'appli en général", ref: "méthode", h: "methode" }))}">Écrire à l'équipe</a>.</p>` : ""}
+    <p><b>Mises à jour.</b> Dernière mise à jour le ${esc(fmtDate(DATA.maj))} : ${DATA.candidats.length} candidats, ${n} propositions, ${DATA.presse.length} articles. Les ajouts récents portent la mention « Nouveau » ; le détail daté est dans <a href="#changements">Ce qui a changé</a>.</p>
   </section>
   ${sourcesTeaser()}`;
 }
@@ -1819,7 +1701,7 @@ function srcUsage() {
   Object.values(R.axes || {}).forEach(a => a.rows.forEach(r => add(r.s, "ctx")));
   return u;
 }
-const USE = { prop: ["proposition", "propositions"], bio: ["parcours", "parcours"], kit: ["fiche « Avant de voter »", "fiches « Avant de voter »"], sujet: ["fiche « Comprendre le sujet »", "fiches « Comprendre le sujet »"], fiche: ["fiche candidat", "fiches candidats"], art: ["article de l'actu", "articles de l'actu"], sond: ["sondage", "sondages"], ctx: ["chiffre de contexte", "chiffres de contexte"] };
+const USE = { prop: ["proposition", "propositions"], bio: ["parcours", "parcours"], kit: ["fiche « Voter en 2027 »", "fiches « Voter en 2027 »"], sujet: ["page de sujet", "pages de sujets"], fiche: ["fiche candidat", "fiches candidats"], art: ["article de presse", "articles de presse"], sond: ["sondage", "sondages"], ctx: ["chiffre de contexte", "chiffres de contexte"] };
 const useText = u => u ? "Citée pour : " + Object.entries(USE).filter(([k]) => u[k]).map(([k, [one, many]]) => `${u[k]} ${u[k] > 1 ? many : one}`).join(", ") : "Consultée pour vérifier les informations de l'appli";
 function srcItem(id, u) {
   const s = SRC[id], dom = host(s.u);
@@ -1874,7 +1756,7 @@ function mailtoErr(o) {
   const body = [`Où : ${o.where}`, `Référence : ${o.ref}`, `Lien : ${url}`, "", "Ce qui est faux ou dépassé :", "", "", "La bonne information, avec sa source si possible (lien) :", "", ""].join("\r\n");
   return `mailto:${CONTACT}?subject=${encodeURIComponent("Erreur à corriger : " + short(o.where, 90))}&body=${encodeURIComponent(body)}`;
 }
-const reportP = o => CONTACT ? `<p class="report">Une erreur ou une information dépassée ? <a href="${esc(mailtoErr(o))}">Signalez-la</a></p>` : "";
+const reportP = o => CONTACT ? `<p class="report">Une erreur ou une information dépassée ? <a href="${esc(mailtoErr(o))}">Signale-la</a></p>` : "";
 function moreHtml(p) {
   const c = CAND[p.c], x = p.plus || {}, rich = !!x.detail;
   const others = new Set(DATA.propositions.filter(q => q.th === p.th && q.c !== p.c).map(q => q.c)).size;
@@ -1914,7 +1796,7 @@ function moreHtml(p) {
     ${blk("Aujourd'hui", x.auj)}
     <section class="blk"><h3>Coût et financement</h3><div class="badges">${finBadge(p)}</div><p class="lede">${esc(finHelp(p))}</p>${amount(p.a)}${finText(p)}${finBlocks}${p.a && p.a.per === "an" ? `<p class="lede">Pour comparer : l'ensemble des dépenses publiques (État, Sécurité sociale, collectivités locales) s'élevait à ${nf0.format(DATA.reperes.depenses.v)} milliards d'euros ${esc(DATA.reperes.depenses.quand)}. Source : ${ext(SRC[DATA.reperes.depenses.s].u, "Insee")}.</p>` : ""}</section>
     ${sameQ}
-    ${others ? `<a class="more-btn as-link" href="#t-${p.th}">${others > 1 ? `Ce que proposent les ${others} autres candidats sur ce sujet` : "Ce que propose l'autre candidat sur ce sujet"}${ARW}</a>` : ""}
+    ${others ? `<a class="more-btn as-link" href="#s-${p.th}">${others > 1 ? `Ce que proposent les ${others} autres candidats sur ce sujet` : "Ce que propose l'autre candidat sur ce sujet"}${ARW}</a>` : ""}
     <section class="blk"><h3>Les sources</h3>${onlyAnalyse(p) ? `<p class="warn">Seule source trouvée pour l'instant : un comparateur. La proposition reste à confirmer par un document du candidat ou un média.</p>` : ""}<div class="src-list">${srcs.map(srcRow).join("")}</div>
       ${x.maj ? `<p class="lede">Fiche vérifiée le ${esc(fmtDate(x.maj))}.${x.note ? " " + nb(x.note[0]) : ""}</p>` : ""}
       ${reportP({ where: `${c.nom} : ${p.t}`, ref: p.id, h: "c-" + c.id })}
@@ -1934,7 +1816,7 @@ function openMore(id) {
 }
 function closeMore(silent) {
   if (!sheetEl) return;
-  sheetEl.remove(); sheetEl = null; if (!chatEl && !story) document.body.classList.remove("locked");
+  sheetEl.remove(); sheetEl = null; if (!story) document.body.classList.remove("locked");
   if (!silent && history.state && history.state.sheet) history.back();
   if (sheetFrom && document.contains(sheetFrom)) sheetFrom.focus({ preventScroll: true });
 }
@@ -1945,34 +1827,328 @@ document.addEventListener("click", e => {
 window.addEventListener("popstate", () => { if (sheetEl) closeMore(true); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && sheetEl) closeMore(); });
 
-/* ---------- navigation ---------- */
-const TAB_TITLE = { candidats: "Candidats", videos: "En bref", comparer: "Propositions", sondages: "Sondages" };
-const app = $("#app");
-function route() {
-  let h = (location.hash || "#actu").slice(1);
-  if (h === "programmes" || h === "propositions") h = "comparer";
-  const fresh = ui.lastH !== h; ui.lastH = h;
-  if (DATA.rubriques && (h.startsWith("p-") || (h.startsWith("t-") && THEME_NAME[h.slice(2)]))) {
-    const isT = h.startsWith("t-"), k = isT ? DATA.themeRub[h.slice(2)] : h.slice(2), RN = Object.fromEntries(DATA.rubriques);
-    if (RN[k]) { app.classList.remove("full"); app.innerHTML = screenRub(k, fresh ? (isT ? h.slice(2) : "tous") : null); $("#ttl").innerHTML = esc(RN[k]); const bk = $("#back"); bk.hidden = false; bk.dataset.to = "#comparer"; document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v === "comparer" ? "page" : "false")); return; }
+/* ---------- Refonte de décembre 2026 : accueil à trois portes, sujets, comparaison, « Ce qui a changé » ----------
+   L'appli garde sur le téléphone, et rien d'autre : les sujets choisis, les candidats à comparer, la dernière mise à jour vue.
+   Rien n'est envoyé. */
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+ui.mySuj = LS.get("p27-sujets", []); ui.cmpSel = LS.get("p27-comparer", []); ui.since = LS.get("p27-vu", null);
+ui.cmpStep = null; ui.cmpTh = null; ui.cmpAll = false; ui.jF = "tout"; ui.sq = ""; ui.seenNow = false;
+const MAX_SUJ = 5, MAX_CMP = 3;
+const mySuj = () => ui.mySuj.filter(k => THEME_NAME[k]);
+const cmpSel = () => ui.cmpSel.filter(id => CAND[id]);
+const pl = (n, one, many) => `${n} ${n > 1 ? many : one}`;
+const andList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " et " + a[a.length - 1] : a[0] || "";
+const UICO = {
+  compass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+  cols: '<rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/>',
+  pulse: '<path d="M4 12h4l3-8 4 16 3-8h2"/>',
+  check: '<path d="M5 12l5 5 9-10"/>',
+  play: '<path d="M8 5l11 7-11 7z"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  feed: '<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10.5 9l3.5 3-3.5 3z"/>'
+};
+const uico = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">${UICO[k]}</svg>`;
+function leafD(d) { const x = dt(d.length === 7 ? d + "-15" : d); return `<span class="leaf"><small>${esc(new Intl.DateTimeFormat("fr-FR", { month: "short" }).format(x).replace(".", ""))} ${x.getFullYear() % 100}</small><b>${d.length === 7 ? "–" : x.getDate()}</b></span>`; }
+
+/* Les questions clés d'un sujet : celles de son thème auxquelles répond au moins une proposition du sujet, avec le nombre de candidats */
+function themeQs(k) {
+  const ps = DATA.propositions.filter(p => p.th === k), r = (DATA.themeRub || {})[k];
+  return ((DATA.questions || {})[r] || []).map(([q, l]) => [q, l, new Set(ps.filter(p => hasQ(p, q)).map(p => p.c)).size]).filter(x => x[2]);
+}
+const rubName = k => (Object.fromEntries(DATA.rubriques || []))[(DATA.themeRub || {})[k]] || "";
+
+/* ---------- l'historique (« journal ») ---------- */
+const K_ORDER = { cand: 0, nouv: 1, modif: 2, corr: 2, suppr: 3 };
+const JOURNAL = () => (DATA.journal || []).slice().sort((a, b) => b.d.localeCompare(a.d) || byTri(a.c, b.c) || K_ORDER[a.k] - K_ORDER[b.k] || (a.id || "").localeCompare(b.id || ""));
+const jNom = id => CAND[id] ? CAND[id].nom : ((DATA.retires || []).find(r => r.id === id) || {}).nom || id;
+const fmtJ = d => isoDay(d) ? fmtDM.format(dt(d)) + (d.slice(0, 4) !== todayIso().slice(0, 4) ? " " + d.slice(0, 4) : "") : fmtDate(d);
+function jTags(e) {
+  if (e.g) return [pl(e.list.length, "nouvelle proposition", "nouvelles propositions")].concat(e.list.some(x => x.a1) ? ["Chiffrage ajouté"] : []);
+  if (e.k === "nouv") return ["Nouvelle proposition"].concat(e.a1 ? ["Chiffrage ajouté"] : []);
+  if (e.k === "modif") return ["Proposition modifiée"].concat(e.a1 ? [e.a0 ? "Chiffrage modifié" : "Chiffrage ajouté"] : []);
+  if (e.k === "corr") return ["Correction"];
+  if (e.k === "suppr") return ["Proposition retirée"];
+  return [e.lab || "Candidature"];
+}
+const jIn = (e, f) => f === "tout" || (f === "nouv" && e.k === "nouv") || (f === "modif" && ["modif", "corr", "suppr"].includes(e.k)) || (f === "chif" && !!e.a1) || (f === "cand" && e.k === "cand");
+/* Les nouvelles propositions d'un même candidat annoncées le même jour sont regroupées */
+function jGroup(list) {
+  const out = [];
+  list.forEach(e => {
+    const last = out[out.length - 1];
+    if (e.k === "nouv" && last && last.g && last.d === e.d && last.c === e.c) last.list.push(e);
+    else if (e.k === "nouv") out.push({ g: true, d: e.d, c: e.c, aj: e.aj, list: [e] });
+    else out.push(e);
+  });
+  return out.map(x => x.g && x.list.length === 1 ? x.list[0] : x);
+}
+/* Une ligne de résumé, pour l'accueil et la page candidat */
+function jLine(e, withName) {
+  const who = withName ? jNom(e.c) + " : " : "";
+  if (e.g) return `${who}${pl(e.list.length, "nouvelle proposition", "nouvelles propositions")}`;
+  if (e.k === "nouv") return who + e.t;
+  if (e.k === "modif" || e.k === "corr") return `${who}« ${e.apres} »`;
+  if (e.k === "suppr") return `${who}« ${e.t} », retirée de l'appli`;
+  return e.court || e.txt;
+}
+function jCard(e) {
+  const tags = jTags(e).map((t, i) => `<span class="tag${(e.g || e.k === "nouv") && i === 0 ? " b" : ""}">${esc(t)}</span>`).join("");
+  const who = CAND[e.c] ? `<a href="#c-${e.c}">${esc(jNom(e.c))}</a>` : esc(jNom(e.c));
+  if (e.g) {
+    const src = [...new Set(e.list.flatMap(x => x.s || []))].slice(0, 3);
+    return `<article class="card jr"><div class="jr-h"><span class="jr-d">${esc(fmtJ(e.d))}</span>${tags}</div><p class="jr-who">${who}</p>
+      <ul class="jr-l">${e.list.map(x => `<li><button type="button" data-more="${x.id}">${frTypo(x.t)}</button></li>`).join("")}</ul>${srcLineP(src)}</article>`;
   }
-  if (h.startsWith("t-") && THEME_NAME[h.slice(2)]) { app.classList.remove("full"); app.innerHTML = screenTheme(h.slice(2)); $("#ttl").innerHTML = esc(THEME_NAME[h.slice(2)]); const bk = $("#back"); bk.hidden = false; bk.dataset.to = "#comparer"; document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v === "comparer" ? "page" : "false")); return; }
-  let tab = "actu", html, title, back = null, full = false;
-  if (h === "fil") { tab = "videos"; html = screenFil(); title = "Le fil des propositions"; back = "#videos"; full = true; }
+  const p = e.id && DATA.propositions.find(x => x.id === e.id);
+  const th = p && THEME_NAME[p.th] ? " · " + esc(THEME_NAME[p.th]) : "";
+  let body;
+  if (e.k === "nouv") body = `<p class="jr-t">${frTypo(e.t)}</p>`;
+  else if (e.k === "modif" || e.k === "corr") body = `<div class="jr-ab"><p><b>Avant :</b> « ${frTypo(e.avant)} »</p><p><b>Maintenant :</b> « ${frTypo(e.apres)} »</p></div>${e.k === "corr" ? `<p class="jr-x">${frTypo(e.txt)}</p>` : ""}`;
+  else if (e.k === "suppr") body = `<p class="jr-t">« ${frTypo(e.t)} »</p><p class="jr-x">${frTypo(e.txt)}</p>`;
+  else body = `<p class="jr-x">${frTypo(e.txt)}</p>`;
+  const amt = e.a1 ? amount(e.a1) + (e.a0 ? `<p class="small">Chiffrage précédent : ${esc(md(e.a0.v))}${e.a0.per === "an" ? " par an" : ""}</p>` : "") : "";
+  const link = p ? `<button type="button" class="link" data-more="${p.id}">Voir la proposition${ARW}</button>` : e.k === "cand" && CAND[e.c] ? `<a class="link" href="#c-${e.c}">Sa fiche${ARW}</a>` : "";
+  return `<article class="card jr"><div class="jr-h"><span class="jr-d">${esc(fmtJ(e.d))}</span>${tags}</div><p class="jr-who">${who}${th}</p>${body}${amt}${srcLineP(e.s || [])}${link}</article>`;
+}
+/* Nouvelles propositions depuis la dernière visite (rien la première fois) */
+const jFresh = () => ui.since && !ui.seenNow ? (DATA.journal || []).filter(e => e.aj > ui.since) : [];
+
+/* ---------- Accueil ---------- */
+function screenHome() {
+  const fresh = jFresh(), nNew = fresh.filter(e => e.k === "nouv").length;
+  const last = jGroup(JOURNAL().filter(e => e.k !== "corr" && e.k !== "suppr")).slice(0, 3);
+  const door = (href, icon, who, title, txt, go, extra = "") => `<a class="door" href="${href}"><span class="ic">${uico(icon)}</span><span class="t"><small><span>${who}</span>${extra}</small><b>${title}</b><span class="d">${txt}</span><em>${go} ${ARW}</em></span></a>`;
+  return `
+  <section class="home-hero">
+    <span class="kick-h">Présidentielle · 18 avril et 2 mai 2027</span>
+    <h1><span>Comprendre les propositions.</span><span>Comparer les candidats.</span><span class="b">Te faire ton propre avis.</span></h1>
+    <p class="lead">Découvre ce que chaque candidat propose pour 2027, sujet par sujet, avec des explications claires et des sources vérifiables.</p>
+    <div class="stat-chips"><span>${pl(DATA.candidats.length, "candidat", "candidats")}</span><span>${pl(DATA.propositions.length, "proposition", "propositions")}</span><span>${pl(Object.keys(SRC).length, "source", "sources")}</span></div>
+  </section>
+  <div class="sec-h"><h2>Par où veux-tu commencer ?</h2></div>
+  ${door("#sujets", "compass", "Je ne sais pas par où commencer", "Découvrir par sujet", "Choisis tes sujets. Pour chaque question : la situation aujourd'hui, puis la réponse de chaque candidat.", "Choisir mes sujets")}
+  ${door("#comparer", "cols", "J'hésite entre plusieurs candidats", "Comparer 2 ou 3 candidats", "Leurs réponses côte à côte, sur les questions que tu choisis. C'est toi qui compares.", "Choisir mes candidats")}
+  ${door("#changements", "pulse", "Je suis la campagne", "Ce qui a changé", "Nouvelles propositions, propositions modifiées, chiffrages, candidatures : ce qui a bougé depuis ta dernière visite.", "Voir les nouveautés", nNew ? `<span class="badge-new">+${pl(nNew, "proposition", "propositions")}</span>` : "")}
+  ${last.length ? `<div class="sec-h"><h2>Dernières nouveautés</h2><a class="link" href="#changements">Tout voir</a></div>
+  <section class="card"><div class="rows">${last.map(e => `<a class="row" href="#changements"><span class="txt"><span class="hr-k">${esc(fmtJ(e.d))} · ${esc(jTags(e)[0])}</span><b>${frTypo(jLine(e, true))}</b></span></a>`).join("")}</div></section>` : ""}
+  <section class="trust">
+    <h2>D'où viennent les infos ?</h2>
+    <p class="ck">${uico("check")}<span>Des programmes officiels, des déclarations publiques et de la presse. Chaque phrase renvoie à sa source.</span></p>
+    <p class="ck">${uico("check")}<span>Même présentation pour tous les candidats, dans un ordre neutre. Aucun financement de partis ou de candidats.</span></p>
+    <p class="ck">${uico("check")}<span>Mis à jour le ${esc(fmtDate(DATA.maj))}. Une erreur ? On la corrige, avec la source.</span></p>
+    <div class="lnk"><a href="#methode">Lire la méthode</a>${CONTACT ? `<a href="${esc(mailtoErr({ where: "L'appli en général", ref: "accueil", h: "accueil" }))}">Signaler une erreur</a>` : ""}</div>
+  </section>
+  <a class="row-card" href="#voter"><span class="txt"><b>Voter en 2027</b><span>Inscription, procuration, dates du vote</span></span>${CHEV}</a>
+  <a class="row-card" href="#sondages"><span class="txt"><b>Les sondages</b><span>Expliqués avant les chiffres</span></span>${CHEV}</a>`;
+}
+
+/* ---------- Voter en 2027 : les dates du vote et les fiches pratiques ---------- */
+function screenVoter() {
+  const kit = DATA.kit || [], vote = DATA.agenda.filter(a => a[2] === "vote");
+  return `
+  <div class="page-h"><h1>Voter en 2027</h1><p class="lead">Les dates du vote et les fiches pratiques, avec leurs sources officielles.</p></div>
+  ${vote.length ? `<section class="card"><h2>Les dates du vote</h2><div class="agenda">${vote.map(([d, t]) => `<div class="it">${leafD(d)}<span>${esc(t)}</span></div>`).join("")}</div></section>` : ""}
+  ${kit.length ? `<section class="card"><h2>Les fiches pratiques</h2><div class="rows">${kit.map(f => `<a class="row" href="#kit-${f.id}"><span class="ic-s">${kico(f.id, 18)}</span><span class="txt"><b>${esc(f.titre)}</b><span>${esc(f.sous || "")}</span></span>${CHEV}</a>`).join("")}</div></section>` : ""}`;
+}
+
+/* ---------- Ce qui a changé ---------- */
+function screenChangements() {
+  const fresh = jFresh(), all = JOURNAL(), base = fresh.length ? all.filter(e => e.aj > ui.since) : all;
+  const F = [["tout", "Tout"], ["nouv", "Nouvelles propositions"], ["modif", "Propositions modifiées"], ["chif", "Chiffrages"], ["cand", "Candidatures"]].filter(([k]) => k === "tout" || base.some(e => jIn(e, k)));
+  if (!F.some(([k]) => k === ui.jF)) ui.jF = "tout";
+  const list = jGroup(base.filter(e => jIn(e, ui.jF)));
+  const n = k => base.filter(e => jIn(e, k)).length;
+  const parts = [[n("nouv"), "proposition ajoutée", "propositions ajoutées"], [n("modif"), "proposition modifiée ou corrigée", "propositions modifiées ou corrigées"], [n("cand"), "changement de candidature ou de programme", "changements de candidature ou de programme"]].filter(x => x[0]).map(x => pl(...x));
+  const debut = DATA.journalDebut;
+  const intro = fresh.length ? `Depuis ta dernière visite : ${andList(parts)}.`
+    : `${ui.since ? "Rien de nouveau depuis ta dernière visite. " : ""}${debut ? `Depuis le ${esc(fmtDMY.format(dt(debut)))}` : "Depuis le début du suivi"} : ${andList(parts)}.`;
+  const w = weekWindow(), sem = w ? storySemaine() : null;
+  const today = todayIso(), next = DATA.agenda.filter(a => !a[2] && (a[0].length === 7 ? a[0] >= today.slice(0, 7) : a[0] >= today));
+  return `
+  <div class="page-h"><h1>Ce qui a changé</h1><p class="lead">${intro}</p></div>
+  ${sem ? `<button type="button" class="wk" data-story="semaine"><span class="ring"><span>${SEM_ICO}</span></span><span class="tx"><span class="k">Cette semaine · ${esc(fmtDM.format(dt(w.W.d)))}</span><b>${esc(w.W.titre.map(l => l.replace("{n}", w.added.length)).join(" "))}</b><span class="m">${sem.screens.length} écrans · environ ${sem.screens.length * STORY_DUR / 1000} secondes</span></span></button>` : ""}
+  ${F.length > 2 ? `<div class="chips" role="group" aria-label="Filtrer les changements">${F.map(([k, l]) => `<button class="chip" type="button" data-jf="${k}" aria-pressed="${ui.jF === k}">${esc(l)}</button>`).join("")}</div>` : ""}
+  ${list.map(jCard).join("") || `<p class="small" style="padding-inline:4px">Aucun changement de ce type.</p>`}
+  ${next.length ? `<section class="card"><h2>À venir</h2><div class="agenda">${next.map(([d, t]) => `<div class="it">${leafD(d)}<span>${esc(t)}</span></div>`).join("")}</div><p class="small">Les dates du vote sont dans <a href="#voter">Voter en 2027</a>.</p></section>` : ""}
+  <section class="card"><h2>Ce que nous suivons</h2><p class="lead">Une proposition nouvelle, modifiée ou retirée ; un chiffrage ajouté ; une candidature annoncée ou retirée. Chaque changement est daté et relié à sa source. On ne qualifie pas les changements : l'ancienne et la nouvelle version restent visibles, côte à côte.</p>${debut ? `<p class="small">L'historique commence le ${esc(fmtDMY.format(dt(debut)))}. « Depuis ta dernière visite » est calculé sur ton téléphone : rien n'est envoyé.</p>` : ""}</section>`;
+}
+
+/* ---------- Sujets ---------- */
+function screenSujets() {
+  const mine = mySuj();
+  return `
+  <div class="page-h"><h1>Les sujets</h1><p class="lead">Pour chaque sujet : la situation aujourd'hui, les questions qui se posent, et la réponse de chaque candidat.</p></div>
+  <div class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" style="fill:none;stroke:currentColor;stroke-width:2"/><path d="M13 13l5 5" style="stroke:currentColor;stroke-width:2;stroke-linecap:round"/></svg><input id="qsuj" type="search" placeholder="Cherche : retraite, Parcoursup, loyers…" aria-label="Chercher une question, un sujet, un candidat ou une mesure" value="${esc(ui.sq)}" autocomplete="off"></div>
+  <div id="sres">${ui.sq.trim() ? sujResults(ui.sq) : ""}</div>
+  <div id="spick" class="vstack"${ui.sq.trim() ? " hidden" : ""}>
+  <section class="card">
+    <h2>Quels sujets comptent pour toi ?</h2>
+    <p class="small">Choisis-en jusqu'à ${MAX_SUJ}. Ce choix reste sur ton téléphone : il ne dit rien de tes opinions et n'est envoyé nulle part.</p>
+    <div class="pick-chips">${DATA.themes.map(([k, l]) => { const on = mine.includes(k); return `<button type="button" data-suj="${k}" aria-pressed="${on}"${!on && mine.length >= MAX_SUJ ? " disabled" : ""}>${on ? uico("check") : ""}${esc(l)}</button>`; }).join("")}</div>
+    ${mine.length ? `<a class="cta" href="#s-${mine[0]}">${mine.length > 1 ? `Voir mes ${mine.length} sujets` : `Voir le sujet : ${esc(THEME_NAME[mine[0]])}`}</a>` : `<span class="cta" aria-disabled="true">Choisis au moins un sujet</span>`}
+  </section>
+  <a class="row-card" href="#fil"><span class="ic-s">${uico("feed")}</span><span class="txt"><b>Le fil des propositions</b><span>Une proposition par écran, au hasard. Chaque candidat passe une fois avant que l'on recommence.</span></span>${CHEV}</a>
+  </div>`;
+}
+/* Résultats de la recherche : questions, sujets, candidats, propositions. Tout se passe sur le téléphone. */
+function sujResults(q) {
+  const r = askSearch(q);
+  if (!r) return "";
+  const n = r.ques.length + r.learn.length + r.cands.length + r.props.length + r.dates.length;
+  if (!n) return `<section class="card"><p class="lead">Rien trouvé dans l'appli pour « ${esc(q)} ». Essaie un mot plus simple : un sujet (retraite, logement…), le nom d'un candidat ou une mesure (Smic, Parcoursup…).</p></section>`;
+  const props = r.props.slice(0, 12);
+  return `<section class="card sres"><p class="small">${pl(n, "résultat", "résultats")} dans l'appli</p>
+    ${r.ques.map(d => `<a class="hit" href="#q-${d.th}-${d.q}"><span class="ic">${svg(d.th)}</span><span class="tx"><span class="k">Question · ${esc(THEME_NAME[d.th])}</span><b>${qMark(d.l, r.toks)}</b></span></a>`).join("")}
+    ${r.learn.map(d => d.k === "t"
+      ? `<a class="hit" href="#s-${d.th}"><span class="ic">${svg(d.th)}</span><span class="tx"><span class="k">Sujet</span><b>${esc(d.l)}</b></span></a>`
+      : `<a class="hit" href="#kit-${esc(d.f.id)}"><span class="ic">${kico(d.f.id, 18)}</span><span class="tx"><span class="k">Voter en 2027</span><b>${esc(d.f.titre)}</b></span></a>`).join("")}
+    ${r.cands.map(c => `<a class="hit" href="#c-${c.id}">${mono(c.id, "s")}<span class="tx"><span class="k">Candidat</span><b>${esc(c.nom)}</b><span class="s">${esc(c.parti)}</span></span></a>`).join("")}
+    ${r.dates.map(d => `<a class="hit" href="${d.d.length && DATA.agenda.some(a => a[0] === d.d && a[2] === "vote") ? "#voter" : "#changements"}"><span class="ic">${SEM_ICO}</span><span class="tx"><span class="k date">Date · ${esc(fmtAg(d.d))}</span><b>${esc(d.t)}</b></span></a>`).join("")}
+    ${props.map(d => `<button type="button" class="hit" data-more="${d.p.id}">${mono(d.c.id, "s")}<span class="tx"><span class="k">Proposition · ${esc(d.c.nom)}</span><b>${qMark(d.p.t, r.toks)}</b></span></button>`).join("")}
+    ${r.props.length > props.length ? `<p class="small">Et ${pl(r.props.length - props.length, "autre proposition", "autres propositions")} : précise ta recherche.</p>` : ""}
+  </section>`;
+}
+/* Les comptes publics, pour le sujet « Budget de l'État » */
+function budgetFigs() {
+  const R = DATA.reperes;
+  return `<section class="card"><h2>Les comptes publics aujourd'hui</h2><div class="figs"><div><b>${nf0.format(R.dette.v)} Md€</b><span>de dette publique ${esc(R.dette.quand)}, ${esc(R.dette.pct)}</span></div><div><b>${nf1.format(R.deficit.v)} Md€</b><span>de déficit ${esc(R.deficit.quand)}, ${esc(R.deficit.pct)}</span></div></div></section>`;
+}
+/* La page d'un sujet : la situation, les questions, puis le détail (tout ce qui était dans « Comprendre le sujet ») */
+function screenSujet(k) {
+  const S = DATA.sujets && DATA.sujets[k], X = refBox();
+  const ps = DATA.propositions.filter(p => p.th === k);
+  const who = candSorted().filter(c => ps.some(p => p.c === c.id)), silent = candSorted().filter(c => !ps.some(p => p.c === c.id));
+  const qs = themeQs(k), autres = ps.filter(p => !p.q), view = qs.length ? ui.rubView : "c";
+  const mine = mySuj(), chips = mine.includes(k) ? mine : [k].concat(mine);
+  const ax = DATA.reperes.axes[k];
+  const list = (items, cls = "") => `<ul class="plist ${cls}">${items.map(x => `<li>${esc(x.txt)}${X.ref(x.src)}</li>`).join("")}</ul>`;
+  const story = S && storyTheme(k);
+  const html = `
+  ${chips.length > 1 ? `<div class="chips" aria-label="Mes sujets">${chips.map(t => `<a class="chip" href="#s-${t}"${t === k ? ' aria-current="page"' : ""}>${esc(THEME_NAME[t])}</a>`).join("")}</div>` : ""}
+  <div class="page-h"><span class="kick">${svg(k)} Sujet${rubName(k) ? " · " + esc(rubName(k)) : ""}</span><h1>${esc(THEME_NAME[k])}</h1><p class="lead">${who.length > 1 ? `La situation aujourd'hui, puis ce que proposent les ${who.length} candidats qui ont fait au moins une proposition sur ce sujet.` : who.length ? "La situation aujourd'hui, puis ce que propose le seul candidat qui a fait une proposition sur ce sujet." : "La situation aujourd'hui. Nous n'avons trouvé aucune proposition des candidats sur ce sujet pour l'instant."}</p></div>
+  ${S ? `<section class="card now"><span class="kick-now">Aujourd'hui, en 30 secondes</span><p class="lead">${esc(S.trente.txt)}${S.trente.src.map(X.ref).join("")}</p>
+    ${S.chiffres && S.chiffres.length ? `<div class="figs">${S.chiffres.slice(0, 2).map(f => `<div><b>${esc(f.v)}</b><span>${esc(f.l)}${X.ref(f.src)}</span></div>`).join("")}</div>` : ""}</section>` : ""}
+  ${k === "budget" && DATA.budget ? budgetCard() + budgetFigs() : ""}
+  ${story && story.screens && story.screens.length ? `<button type="button" class="play" data-story="th:${k}"><span class="pi">${uico("play")}</span><span class="txt"><b>Le résumé en quelques écrans</b><span>Environ ${Math.round(story.screens.length * STORY_DUR / 1000)} secondes, tiré de cette page</span></span></button>` : ""}
+  ${who.length ? `<div class="sec-h"><h2>Ce que proposent les candidats</h2></div>
+  ${qs.length ? `<div class="seg" role="group" aria-label="Affichage"><button type="button" data-rview="q" aria-pressed="${view === "q"}">Par question</button><button type="button" data-rview="c" aria-pressed="${view === "c"}">Par candidat</button></div>` : ""}
+  ${view === "q" ? `${ax && !ax.q ? `<section class="card"><h2>${esc(ax.titre)}</h2>${axis(ax)}<p class="small">${esc(ax.note)}</p></section>` : ""}
+    <section class="card"><div class="rows qlist">${qs.map(([q, l, n]) => `<a class="row" href="#q-${k}-${q}"><span class="txt"><b>${esc(l)}</b><span>${pl(n, "candidat a", "candidats ont")} une position</span></span>${CHEV}</a>`).join("")}${autres.length ? `<a class="row" href="#q-${k}-autres"><span class="txt"><b>Autres mesures</b><span>${pl(autres.length, "proposition qui ne répond", "propositions qui ne répondent")} à aucune de ces questions</span></span>${CHEV}</a>` : ""}</div></section>`
+  : `${ax ? `<section class="card"><h2>${esc(ax.titre)}</h2>${axis(ax)}<p class="small">${esc(ax.note)}</p></section>` : ""}
+    ${who.map(c => `<section class="card"><a class="cand-h" href="#c-${c.id}">${mono(c.id, "s")}<span class="nm"><b>${esc(c.nom)}</b><small>${esc(c.parti)}</small></span></a><div class="props">${ps.filter(p => p.c === c.id).map(propItem).join("")}</div></section>`).join("")}
+    ${silent.length ? `<p class="silent" style="padding-inline:4px">Aucune proposition relevée pour l'instant : ${silent.map(c => esc(c.nom)).join(", ")}.</p>` : ""}`}
+  <button type="button" class="cta" data-cmpth="${k}">${uico("cols")}Comparer des candidats sur ce sujet</button>` : ""}
+  ${S && S.jeunes && S.jeunes.length ? `<section class="card"><h2>Pour les 18-30 ans</h2>${list(S.jeunes)}</section>` : ""}
+  ${S ? `<div class="sec-h"><h2>Pour aller plus loin</h2></div>
+  ${S.chiffres && S.chiffres.length > 2 ? `<details class="card more-d"><summary>Tous les chiffres clés${CHEV}</summary><div class="figs">${S.chiffres.map(f => `<div><b>${esc(f.v)}</b><span>${esc(f.l)}${X.ref(f.src)}</span></div>`).join("")}</div></details>` : ""}
+  ${S.recent && S.recent.length ? `<details class="card more-d"><summary>Ce qui a changé récemment${CHEV}</summary><div class="tl">${S.recent.slice().sort((a, b) => String(b.iso || b.date).localeCompare(String(a.iso || a.date))).map(r => `<div><b>${esc(r.date)}</b><span>${esc(r.txt)}${X.ref(r.src)}</span></div>`).join("")}</div></details>` : ""}
+  ${S.decide && S.decide.length ? `<details class="card more-d"><summary>Qui décide ?${CHEV}</summary>${list(S.decide)}<a class="link" href="#kit-promesse">Lire une promesse de campagne${ARW}</a></details>` : ""}
+  ${S.questions && S.questions.length ? `<details class="card more-d"><summary>Les questions des rapports officiels${CHEV}</summary><p class="small">Les questions que posent les rapports officiels sur ce sujet. Les propositions des candidats y répondent chacune à sa façon.</p>${list(S.questions, "q")}</details>` : ""}
+  ${S.lire && S.lire.length ? `<details class="card more-d"><summary>À lire${CHEV}</summary><div class="rows">${S.lire.filter(id => SRC[id]).map(id => `<a class="row" href="${esc(SRC[id].u)}" target="_blank" rel="noopener"><span class="txt"><b>${esc(SRC[id].t)}</b><span>${esc(SRC[id].p)} · ${esc(fmtDate(SRC[id].d))}</span></span>${EXT}</a>`).join("")}</div></details>` : ""}
+  ${k === "budget" && DATA.budget ? `<a class="row-card" href="#budget"><span class="txt"><b>Le budget en une image</b><span>Où va l'argent, d'où il vient</span></span>${CHEV}</a>` : ""}` : ""}`;
+  return html + (S ? `<details class="card more-d"><summary>Les sources de cette page${CHEV}</summary>${X.list()}</details>` : "") + reportP({ where: `Sujet : ${THEME_NAME[k]}`, ref: k, h: "s-" + k });
+}
+/* La page d'une question : la réponse de chaque candidat, par ordre alphabétique */
+function screenQuestion(k, q) {
+  const qs = themeQs(k), i = qs.findIndex(x => x[0] === q), isRest = q === "autres";
+  if (i < 0 && !isRest) return screenSujet(k);
+  const ps = DATA.propositions.filter(p => p.th === k && (isRest ? !p.q : hasQ(p, q)));
+  const who = candSorted().filter(c => ps.some(p => p.c === c.id)), silent = candSorted().filter(c => !ps.some(p => p.c === c.id));
+  const ax = DATA.reperes.axes[k], label = isRest ? "Autres mesures" : qs[i][1];
+  const nxt = isRest ? null : qs[i + 1];
+  return `
+  <div class="page-h"><span class="kick">${svg(k)} ${esc(THEME_NAME[k])}${isRest ? "" : ` · question ${i + 1} sur ${qs.length}`}</span><h1>${esc(label)}</h1>${isRest ? `<p class="lead">Les propositions de ce sujet qui ne répondent à aucune des questions clés.</p>` : ""}</div>
+  ${ax && ax.q === q ? `<section class="card"><h2>${esc(ax.titre)}</h2>${axis(ax)}<p class="small">${esc(ax.note)}</p></section>` : ""}
+  <div class="sec-h"><h2>${who.length > 1 ? `Les ${who.length} réponses` : "La réponse"}</h2><span class="small">Ordre alphabétique</span></div>
+  ${who.map(c => `<section class="card"><a class="cand-h" href="#c-${c.id}">${mono(c.id, "s")}<span class="nm"><b>${esc(c.nom)}</b><small>${esc(c.parti)}</small></span></a><div class="props">${ps.filter(p => p.c === c.id).map(propItem).join("")}</div></section>`).join("")}
+  ${!isRest && silent.length ? `<details class="card more-d"><summary>${pl(silent.length, "candidat", "candidats")} : pas de position trouvée${CHEV}</summary><p class="lead">${silent.map(c => esc(c.nom)).join(", ")}.</p><p class="small">« Pas de position trouvée » veut dire que nous n'avons trouvé aucune proposition publique du candidat sur cette question, pas qu'il n'en a pas.</p></details>` : ""}
+  <button type="button" class="cta" data-cmpth="${k}">${uico("cols")}Comparer des candidats sur ce sujet</button>
+  ${nxt ? `<a class="row-card" href="#q-${k}-${nxt[0]}"><span class="txt"><span>Question suivante</span><b>${esc(nxt[1])}</b></span>${CHEV}</a>` : ""}
+  <a class="row-card" href="#s-${k}"><span class="txt"><span>Retour au sujet</span><b>${esc(THEME_NAME[k])}</b></span>${CHEV}</a>`;
+}
+
+/* ---------- Comparer : 2 ou 3 candidats, question par question, sans étiquette qui qualifie les positions ---------- */
+function screenComparer() {
+  const sel = cmpSel();
+  if (sel.length < 2 || ui.cmpStep === "choix") return cmpChoix(sel);
+  return cmpVue(sel);
+}
+function cmpChoix(sel) {
+  const n = id => DATA.propositions.filter(p => p.c === id).length;
+  return `
+  <div class="page-h"><h1>Entre qui hésites-tu ?</h1><p class="lead">Choisis 2 ou 3 candidats. Ce choix reste sur ton téléphone.</p></div>
+  <div class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" style="fill:none;stroke:currentColor;stroke-width:2"/><path d="M13 13l5 5" style="stroke:currentColor;stroke-width:2;stroke-linecap:round"/></svg><input id="qcmp" type="search" placeholder="Nom du candidat" aria-label="Chercher un candidat" autocomplete="off"></div>
+  <div class="sec-h"><b>${pl(DATA.candidats.length, "candidat", "candidats")}</b><span class="small">Ordre alphabétique</span></div>
+  <p class="small" style="padding-inline:2px">« Programme en cours » : le candidat a annoncé des mesures mais n'a pas encore publié de programme complet.</p>
+  <div class="pick-list" id="plist">${candSorted().map(c => { const on = sel.includes(c.id), k = n(c.id); return `<button type="button" class="pick" data-pick="${c.id}" data-q="${esc((c.nom + " " + c.parti).toLowerCase())}" aria-pressed="${on}"${!on && sel.length >= MAX_CMP ? " disabled" : ""}><span class="txt"><b>${esc(c.nom)}</b><span>${esc(DATA.statuts[c.statut])} · ${pl(k, "proposition", "propositions")}</span></span><span class="ck">${on ? uico("check") : ""}</span></button>`; }).join("")}</div>
+  <div class="cmp-go"><span>${sel.length ? `<b>${pl(sel.length, "choisi", "choisis")} :</b> ${esc(andList(sel.map(nom)))}` : "Aucun candidat choisi"}</span><button type="button" class="cta" data-act="cmpgo"${sel.length < 2 ? " disabled" : ""}>${sel.length < 2 ? "Choisis au moins 2 candidats" : "Comparer"}</button></div>`;
+}
+function cmpVue(sel) {
+  const mine = mySuj();
+  if (ui.cmpTh == null || (ui.cmpTh === "mes" && !mine.length) || (ui.cmpTh !== "tous" && ui.cmpTh !== "mes" && !THEME_NAME[ui.cmpTh])) ui.cmpTh = mine.length ? "mes" : "tous";
+  const f = ui.cmpTh, themes = f === "tous" ? DATA.themes.map(x => x[0]) : f === "mes" ? DATA.themes.map(x => x[0]).filter(k => mine.includes(k)) : [f];
+  const has = (id, k) => DATA.propositions.some(p => p.c === id && p.th === k);
+  const opts = [["tous", "Tous les sujets"]].concat(mine.length ? [["mes", "Mes sujets"]] : []).concat(DATA.themes.filter(([k]) => sel.some(id => has(id, k))));
+  const rows = [];
+  themes.forEach(k => themeQs(k).forEach(([q, l]) => { if (sel.some(id => DATA.propositions.some(p => p.c === id && p.th === k && hasQ(p, q)))) rows.push([k, q, l]); }));
+  const shown = ui.cmpAll ? rows : rows.slice(0, 12);
+  const srcS = p => { const s = SRC[p.s.find(x => SRC[x])]; return s ? `${esc(s.p.split(" (")[0])}, ${esc(fmtDate(s.d, true))}` : ""; };
+  const item = p => `<div class="cq-p"><b>${frTypo(p.t)}</b>${finCard(p) || tbc(p) ? `<span class="badges">${finCard(p)}${tbc(p)}</span>` : ""}<span class="cf"><span>${srcS(p)}</span><button type="button" class="link" data-more="${p.id}">Détail${ARW}</button></span></div>`;
+  const rest = sel.map(id => [id, DATA.propositions.filter(p => p.c === id && themes.includes(p.th) && !p.q)]);
+  const nRest = rest.reduce((a, [, l]) => a + l.length, 0);
+  return `
+  <div class="page-h"><h1>${esc(andList(sel.map(nom)))}</h1><button type="button" class="link" data-act="cmpchoix">Changer de candidats${ARW}</button></div>
+  <div class="chips" role="group" aria-label="Sujets">${opts.map(([k, l]) => `<button class="chip" type="button" data-cth="${k}" aria-pressed="${f === k}">${esc(l)}</button>`).join("")}</div>
+  <p class="note card">${uico("info")}<span>${rows.length ? pl(rows.length, "question", "questions") + ". " : ""}Pour chacune, la réponse de chaque candidat résumée en une phrase, avec sa source. On ne dit pas si elles sont proches ou opposées : c'est toi qui compares.</span></p>
+  ${shown.map(([k, q, l]) => `<article class="card cq"><span class="kick">${svg(k)} ${esc(THEME_NAME[k])}</span><h3>${esc(l)}</h3>${sel.map(id => { const ps = DATA.propositions.filter(p => p.c === id && p.th === k && hasQ(p, q)); return `<div class="cq-c"><a class="cq-n" href="#c-${id}">${mono(id, "s")}${esc(nom(id))}</a>${ps.length ? ps.map(item).join("") : `<p class="none">Pas de position trouvée à ce jour sur cette question</p>`}</div>`; }).join("")}</article>`).join("")}
+  ${!rows.length ? `<p class="lead" style="padding-inline:4px">Aucune de leurs propositions ne répond à une question clé ${f === "tous" ? "pour l'instant" : "sur ces sujets"}.</p>` : ""}
+  ${rows.length > shown.length ? `<button type="button" class="cta out" data-act="cmpall">Voir les ${pl(rows.length - shown.length, "autre question", "autres questions")}</button>` : ""}
+  ${nRest ? `<details class="card more-d"><summary>Autres mesures, sans question commune (${nRest})${CHEV}</summary>${rest.filter(([, l]) => l.length).map(([id, l]) => `<div class="cq-c"><a class="cq-n" href="#c-${id}">${mono(id, "s")}${esc(nom(id))}</a>${l.map(item).join("")}</div>`).join("")}</details>` : ""}`;
+}
+
+/* ---------- navigation ---------- */
+const TAB_TITLE = { sujets: "Sujets", comparer: "Comparer", candidats: "Candidats", sondages: "Sondages" };
+const app = $("#app");
+/* Les anciennes adresses (onglets Actu, En bref, Propositions, fiches Comprendre) mènent aux nouvelles pages */
+function aliasHash(h) {
+  const A = { "": "accueil", actu: "accueil", videos: "sujets", bref: "sujets", programmes: "sujets", propositions: "sujets" };
+  if (A[h] != null) return A[h];
+  const firstOf = r => { const t = DATA.themes.find(([k]) => (DATA.themeRub || {})[k] === r); return t ? "s-" + t[0] : "sujets"; };
+  if (h.startsWith("comprendre-r-")) return firstOf(h.slice(13));
+  if (h.startsWith("p-")) return firstOf(h.slice(2));
+  if (h.startsWith("comprendre-")) return "s-" + h.slice(11);
+  if (h.startsWith("t-")) return "s-" + h.slice(2);
+  return h;
+}
+function route() {
+  const h = aliasHash((location.hash || "#accueil").slice(1));
+  if (ui.lastH !== h) { if (h === "comparer" && ui.lastH !== "comparer") ui.cmpAll = false; ui.lastH = h; }
+  let tab = "accueil", html, title = null, back = null, full = false;
+  if (h === "accueil") html = screenHome();
+  else if (h === "sujets") { tab = "sujets"; html = screenSujets(); title = "Sujets"; }
+  else if (h.startsWith("s-") && THEME_NAME[h.slice(2)]) { const k = h.slice(2); tab = "sujets"; html = screenSujet(k); title = THEME_NAME[k]; back = "#sujets"; }
+  else if (h.startsWith("q-") && THEME_NAME[h.slice(2).split("-")[0]]) { const k = h.slice(2).split("-")[0], q = h.slice(3 + k.length); tab = "sujets"; html = screenQuestion(k, q); title = THEME_NAME[k]; back = "#s-" + k; }
+  else if (h === "fil") { tab = "sujets"; html = screenFil(); title = "Le fil des propositions"; back = "#sujets"; full = true; }
+  else if (h === "comparer") { tab = "comparer"; html = screenComparer(); title = "Comparer"; }
   else if (h.startsWith("c-")) { tab = "candidats"; html = screenCandidat(h.slice(2)); title = nom(h.slice(2)); back = "#candidats"; }
-  else if (h === "methode") { html = screenMethode(); title = "Méthode"; back = "#actu"; }
+  else if (h === "changements") { html = screenChangements(); title = "Ce qui a changé"; back = "#accueil"; }
+  else if (h === "voter") { html = screenVoter(); title = "Voter en 2027"; back = "#accueil"; }
+  else if (h === "methode") { html = screenMethode(); title = "Méthode"; back = "#accueil"; }
   else if (h === "sources") { html = screenSources(); title = "Sources"; back = "#methode"; }
-  else if (h.startsWith("kit-")) { html = screenKit(h.slice(4)); title = "Avant de voter"; back = "#actu"; }
-  else if (h === "budget") { html = screenBudget(); title = "Le budget"; back = "#comprendre-budget"; }
-  else if (h.startsWith("comprendre-r-") && DATA.rubriques) { const k = h.slice(13); html = screenComprendreRub(k); title = (Object.fromEntries(DATA.rubriques))[k] || "Comprendre"; back = "#actu"; }
-  else if (h.startsWith("comprendre-")) { const k = h.slice(11), r = DATA.rubriques && DATA.themeRub[k]; html = screenComprendre(k); title = THEME_NAME[k] || "Comprendre"; back = r && rubSujetsAll(r).length > 1 ? "#comprendre-r-" + r : "#actu"; }
-  else if (TAB_TITLE[h]) { tab = h; html = { candidats: screenCandidats, videos: screenVideos, comparer: screenComparer, sondages: screenSondages }[h](); title = TAB_TITLE[h]; }
-  else { html = screenAccueil(); title = null; }
+  else if (h.startsWith("kit-")) { html = screenKit(h.slice(4)); title = "Voter en 2027"; back = "#voter"; }
+  else if (h === "budget") { tab = "sujets"; html = screenBudget(); title = "Le budget"; back = "#s-budget"; }
+  else if (TAB_TITLE[h]) { tab = h; html = { candidats: screenCandidats, sondages: screenSondages }[h](); title = TAB_TITLE[h]; }
+  else html = screenHome();
   app.classList.toggle("full", full);
   app.innerHTML = html;
   $("#ttl").innerHTML = title ? esc(title) : '<span class="wm">Programmes <em>2027</em></span>';
   const b = $("#back"); b.hidden = !back; b.dataset.to = back || "";
   document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.dataset.v === tab ? "page" : "false"));
+  /* « Ce qui a changé » vu : la pastille de l'accueil disparaît, et la prochaine visite part de cette mise à jour */
+  if (h === "changements") { LS.set("p27-vu", DATA.maj); ui.seenNow = true; }
 }
 /* Page candidat : une fois le sommaire passé, une barre de thèmes reste en haut et suit la lecture */
 let rbTick = false;
@@ -1993,10 +2169,11 @@ function rubBarSync() {
   });
 }
 window.addEventListener("scroll", () => { if (!rbTick) { rbTick = true; requestAnimationFrame(rubBarSync); } }, { passive: true });
-function rerender() { const y = window.scrollY; route(); window.scrollTo(0, y); }
-window.addEventListener("hashchange", () => { closeMore(true); closeStory(true); closeChat(true); route(); askSync(); window.scrollTo(0, 0); });
+/* Un choix sur la même page (sujet, candidat, filtre) ne rejoue pas l'animation d'entrée */
+function rerender() { const y = window.scrollY; app.classList.add("still"); route(); window.scrollTo(0, y); }
+window.addEventListener("hashchange", () => { closeMore(true); closeStory(true); app.classList.remove("still"); route(); window.scrollTo(0, 0); });
 window.addEventListener("scroll", () => $("#bar").classList.toggle("scrolled", window.scrollY > 4), { passive: true });
-$("#back").addEventListener("click", e => { location.hash = e.currentTarget.dataset.to || "#actu"; });
+$("#back").addEventListener("click", e => { location.hash = e.currentTarget.dataset.to || "#accueil"; });
 function setTheme(dark, save) {
   const r = document.documentElement;
   if (dark) r.setAttribute("data-theme", "dark"); else r.removeAttribute("data-theme");
@@ -2009,14 +2186,18 @@ function setTheme(dark, save) {
 setTheme(document.documentElement.getAttribute("data-theme") === "dark", false);
 $("#mode").addEventListener("click", () => setTheme(document.documentElement.getAttribute("data-theme") !== "dark", true));
 app.addEventListener("click", e => {
-  const t = e.target.closest("button"); if (!t) return;
-  if (t.dataset.actu) { ui.actuC = t.dataset.actu; rerender(); }
-  else if (t.dataset.cmpwith) { ui.cmpMode = "deux"; ui.cmpA = t.dataset.cmpwith; if (ui.cmpB === ui.cmpA) ui.cmpB = null; location.hash = "#comparer"; }
-  else if (t.dataset.act === "swap") { [ui.cmpA, ui.cmpB] = [ui.cmpB, ui.cmpA]; rerender(); }
+  const t = e.target.closest("button"); if (!t || t.disabled) return;
+  const top = () => window.scrollTo(0, 0);
+  if (t.dataset.suj) { const k = t.dataset.suj, m = mySuj(); ui.mySuj = m.includes(k) ? m.filter(x => x !== k) : m.length < MAX_SUJ ? m.concat(k) : m; LS.set("p27-sujets", ui.mySuj); rerender(); }
+  else if (t.dataset.pick) { const id = t.dataset.pick, m = cmpSel(); ui.cmpSel = m.includes(id) ? m.filter(x => x !== id) : m.length < MAX_CMP ? m.concat(id) : m; LS.set("p27-comparer", ui.cmpSel); ui.cmpStep = "choix"; rerender(); const q = $("#qcmp"); if (q && ui.cq) { q.value = ui.cq; q.dispatchEvent(new Event("input", { bubbles: true })); } }
+  else if (t.dataset.act === "cmpgo") { ui.cmpStep = "vue"; ui.cmpAll = false; rerender(); top(); }
+  else if (t.dataset.act === "cmpchoix") { ui.cmpStep = "choix"; rerender(); top(); }
+  else if (t.dataset.act === "cmpall") { ui.cmpAll = true; rerender(); }
+  else if (t.dataset.cth) { ui.cmpTh = t.dataset.cth; ui.cmpAll = false; rerender(); }
+  else if (t.dataset.cmpth) { ui.cmpTh = t.dataset.cmpth; ui.cmpAll = false; ui.cmpStep = cmpSel().length >= 2 ? "vue" : "choix"; location.hash = "#comparer"; }
+  else if (t.dataset.cmpwith) { const id = t.dataset.cmpwith; ui.cmpSel = [id].concat(cmpSel().filter(x => x !== id)).slice(0, 1); LS.set("p27-comparer", ui.cmpSel); ui.cmpStep = "choix"; ui.cmpTh = null; location.hash = "#comparer"; }
+  else if (t.dataset.jf) { ui.jF = t.dataset.jf; rerender(); }
   else if (t.dataset.act === "refeed") { ui.feed = buildFeed(); route(); const f = $("#feed"); if (f) f.scrollTo(0, 0); }
-  else if (t.dataset.mode) { ui.cmpMode = t.dataset.mode; if (!t.dataset.keepth && ui.cmpMode === "deux") ui.cmpTh = "tous"; if (location.hash !== "#comparer") location.hash = "#comparer"; else rerender(); }
-  else if (t.dataset.th) { ui.cmpTh = t.dataset.th; rerender(); }
-  else if (t.dataset.rth) { ui.rubTh = t.dataset.rth; rerender(); }
   else if (t.dataset.rview) { ui.rubView = t.dataset.rview; rerender(); }
   else if (t.dataset.jump) { const el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
   else if (t.dataset.srcg) { ui.srcG = t.dataset.srcg; rerender(); }
@@ -2024,6 +2205,16 @@ app.addEventListener("click", e => {
   else if (t.dataset.yt) { const m = t.closest(".reel-media"); if (m) m.innerHTML = ytEmbed(t.dataset.yt, t.dataset.title || "Vidéo"); }
 });
 app.addEventListener("input", e => {
+  if (e.target.id === "qsuj") {
+    ui.sq = e.target.value; const has = !!ui.sq.trim();
+    $("#sres").innerHTML = has ? sujResults(ui.sq) : ""; $("#spick").hidden = has;
+    return;
+  }
+  if (e.target.id === "qcmp") {
+    const q = e.target.value.trim().toLowerCase(); ui.cq = q;
+    document.querySelectorAll("#plist .pick").forEach(r => { r.hidden = !!q && !r.dataset.q.includes(q); });
+    return;
+  }
   if (e.target.id === "qs") {
     const q = e.target.value.trim().toLowerCase(); let shown = 0;
     document.querySelectorAll(".src-g").forEach(g => {
@@ -2042,16 +2233,11 @@ app.addEventListener("input", e => {
   const ret = document.getElementById("retires"); if (ret && gone) ret.open = true;
   const none = document.getElementById("cnone"); if (none) { none.hidden = shown > 0; none.textContent = gone ? "Aucun candidat en lice ne correspond : voir « Ils ne sont plus candidats », plus bas." : "Aucun candidat ne correspond."; }
 });
-app.addEventListener("change", e => {
-  if (e.target.id === "cmpA") { ui.cmpA = e.target.value; if (ui.cmpA === ui.cmpB) ui.cmpB = null; rerender(); }
-  if (e.target.id === "cmpB") { ui.cmpB = e.target.value; if (ui.cmpB === ui.cmpA) ui.cmpA = null; rerender(); }
-});
 
 function boot() {
   prep();
   $("#jx").textContent = "J−" + daysTo("2027-04-18");
   route();
-  askSync();
   fetch("data.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
     if (d && d.maj && d.propositions && (d.maj > DATA.maj || d.version > DATA.version)) { DATA = d; prep(); ui.feed = null; rerender(); }
   }).catch(() => {});

@@ -1,6 +1,6 @@
 {
  "maj": "2026-12-15",
- "version": 18,
+ "version": 19,
  "base": "2026-10-01",
  "themes": [
   [
@@ -25041,7 +25041,8 @@
       "s": "pcf_pacte"
      }
     ],
-    "note": "Sans âge fixe : Gabriel Attal (selon les années de travail), Raphaël Glucksmann et François Ruffin (selon la pénibilité)."
+    "note": "Sans âge fixe : Gabriel Attal (selon les années de travail), Raphaël Glucksmann et François Ruffin (selon la pénibilité).",
+    "q": "age_retraite"
    },
    "travail": {
     "titre": "Le salaire minimum proposé",
@@ -25073,7 +25074,8 @@
       "s": "orange_ruffin"
      }
     ],
-    "note": "Point plein : montant net, ce que l'on touche. Point creux : montant brut, avant cotisations."
+    "note": "Point plein : montant net, ce que l'on touche. Point creux : montant brut, avant cotisations.",
+    "q": "smic"
    }
   }
  },
@@ -25092,15 +25094,18 @@
   ],
   [
    "2027-03",
-   "Liste officielle des candidats, publiée par le Conseil constitutionnel"
+   "Liste officielle des candidats, publiée par le Conseil constitutionnel",
+   "vote"
   ],
   [
    "2027-04-18",
-   "Premier tour"
+   "Premier tour",
+   "vote"
   ],
   [
    "2027-05-02",
-   "Second tour"
+   "Second tour",
+   "vote"
   ]
  ],
  "videos": [],
@@ -25108,11 +25113,11 @@
   {
    "id": "inscription",
    "titre": "Suis-je inscrit pour voter ?",
-   "en_bref": "Pour voter, il faut être inscrit sur une liste électorale, et ce n'est pas toujours automatique. Un service officiel gratuit permet de vérifier votre inscription et votre bureau de vote.",
+   "en_bref": "Pour voter, il faut être inscrit sur une liste électorale, et ce n'est pas toujours automatique. Un service officiel gratuit permet de vérifier ton inscription et ton bureau de vote.",
    "blocs": [
     {
      "h": "S'inscrire : en ligne, en mairie ou par courrier",
-     "txt": "En ligne, vous utilisez le service officiel de demande d'inscription ; en mairie ou par courrier, le formulaire cerfa n°12669. Il faut fournir un justificatif d'identité et un justificatif de domicile de moins de 3 mois.",
+     "txt": "En ligne, tu utilises le service officiel de demande d'inscription ; en mairie ou par courrier, le formulaire cerfa n°12669. Il faut fournir un justificatif d'identité et un justificatif de domicile de moins de 3 mois.",
      "src": "kit_sp_inscription"
     },
     {
@@ -25122,12 +25127,12 @@
     },
     {
      "h": "À 18 ans : l'inscription automatique et ses limites",
-     "txt": "Si vous avez fait votre recensement citoyen à 16 ans, vous êtes inscrit automatiquement à 18 ans. Sinon, ou si le recensement a été tardif, ce n'est pas automatique. Après un déménagement, demandez à votre nouvelle mairie de vous inscrire.",
+     "txt": "Si tu as fait ton recensement citoyen à 16 ans, tu es inscrit automatiquement à 18 ans. Sinon, ou si le recensement a été tardif, ce n'est pas automatique. Après un déménagement, demande à ta nouvelle mairie de t'inscrire.",
      "src": "kit_sp_auto18"
     },
     {
-     "h": "Moins de 26 ans, chez vos parents",
-     "txt": "Si vous habitez chez vos parents et avez moins de 26 ans, deux documents suffisent : un justificatif de moins de 3 mois prouvant le domicile réel de votre parent dans la commune, et un document prouvant votre filiation (livret de famille, acte de naissance).",
+     "h": "Moins de 26 ans, chez tes parents",
+     "txt": "Si tu habites chez tes parents et as moins de 26 ans, deux documents suffisent : un justificatif de moins de 3 mois prouvant le domicile réel de ton parent dans la commune, et un document prouvant ta filiation (livret de famille, acte de naissance).",
      "src": "kit_sp_justif"
     }
    ],
@@ -25140,21 +25145,21 @@
   {
    "id": "procuration",
    "titre": "Voter par procuration",
-   "en_bref": "Si vous ne pouvez pas vous rendre au bureau de vote, vous pouvez désigner un électeur qui votera à votre place. La demande commence en ligne sur maprocuration.gouv.fr.",
+   "en_bref": "Si tu ne peux pas te rendre au bureau de vote, tu peux désigner un électeur qui votera à ta place. La demande commence en ligne sur maprocuration.gouv.fr.",
    "blocs": [
     {
-     "h": "Qui peut voter à votre place ?",
-     "txt": "Depuis le 1er janvier 2022, vous pouvez donner procuration à un électeur inscrit sur les listes électorales d'une autre commune que la vôtre.",
+     "h": "Qui peut voter à ta place ?",
+     "txt": "Depuis le 1er janvier 2022, tu peux donner procuration à un électeur inscrit sur les listes électorales d'une autre commune que la tienne.",
      "src": "kit_ei_procuration"
     },
     {
      "h": "Où faire la démarche",
-     "txt": "Vous faites votre demande en ligne, puis vous vous déplacez au commissariat, à la gendarmerie ou au consulat pour faire vérifier votre identité et valider la procuration. Avec une identité numérique certifiée, pas besoin de vous déplacer.",
+     "txt": "Tu fais ta demande en ligne, puis tu te déplaces au commissariat, à la gendarmerie ou au consulat pour faire vérifier ton identité et valider la procuration. Avec une identité numérique certifiée, pas besoin de te déplacer.",
      "src": "kit_mp_accueil"
     },
     {
      "h": "100 % en ligne avec France Identité",
-     "txt": "Avec la nouvelle carte d'identité et une identité numérique certifiée France Identité, vous pouvez faire valider votre identité via l'application, sans vous déplacer en gendarmerie ou en commissariat.",
+     "txt": "Avec la nouvelle carte d'identité et une identité numérique certifiée France Identité, tu peux faire valider ton identité via l'application, sans te déplacer en gendarmerie ou en commissariat.",
      "src": "kit_int_france_identite"
     },
     {
@@ -25167,7 +25172,7 @@
     "label": "Faire ma procuration",
     "u": "https://www.maprocuration.gouv.fr/"
    },
-   "sous": "Si vous n'êtes pas là le jour du vote"
+   "sous": "Si tu n'es pas là le jour du vote"
   },
   {
    "id": "election",
@@ -25228,11 +25233,11 @@
   {
    "id": "promesse",
    "titre": "Lire une promesse de campagne",
-   "en_bref": "Une promesse de campagne n'est pas une décision déjà prise. Pour la lire, posez-vous quatre questions : est-elle chiffrée, est-elle financée, qui décide, et par quel texte ?",
+   "en_bref": "Une promesse de campagne n'est pas une décision déjà prise. Pour la lire, pose-toi quatre questions : est-elle chiffrée, est-elle financée, qui décide, et par quel texte ?",
    "blocs": [
     {
      "h": "Est-ce chiffré ? Est-ce financé ?",
-     "txt": "Demandez combien la mesure coûte et comment elle serait financée : nouvel impôt, économie ailleurs, dette. À noter : le Parlement vote les projets de loi de finances (article 47 de la Constitution).",
+     "txt": "Demande combien la mesure coûte et comment elle serait financée : nouvel impôt, économie ailleurs, dette. À noter : le Parlement vote les projets de loi de finances (article 47 de la Constitution).",
      "src": "kit_cc_constitution"
     },
     {
@@ -25259,12 +25264,12 @@
    "en_bref": "Avant de croire ou de partager une information, vérifiez sa source et sa date. Le CLEMI, centre d'éducation aux médias et à l'information, conseille aussi de croiser les sources et de se méfier des images et des vidéos.",
    "blocs": [
     {
-     "h": "Cherchez la source et la date",
-     "txt": "Pour savoir si l'information est vraie, il faut chercher sa source. Regardez aussi sa date : si elle est ancienne, elle n'est peut-être plus vraie. Où est-elle publiée : sur un média connu comme sérieux ou sur un site inconnu ?",
+     "h": "Cherche la source et la date",
+     "txt": "Pour savoir si l'information est vraie, il faut chercher sa source. Regarde aussi sa date : si elle est ancienne, elle n'est peut-être plus vraie. Où est-elle publiée : sur un média connu comme sérieux ou sur un site inconnu ?",
      "src": "kit_clemi_poster"
     },
     {
-     "h": "Vérifiez avec d'autres sources",
+     "h": "Vérifie avec d'autres sources",
      "txt": "On peut vérifier si d'autres médias confirment cette information avec d'autres sources. Le CLEMI le résume ainsi : « chacun doit donc vérifier ses sources ! ».",
      "src": "kit_clemi_poster"
     },
@@ -27350,7 +27355,7 @@
      "src": "sujet_numerique_e_enfance_obs"
     },
     {
-     "txt": "Vos données personnelles : vous pouvez demander à un organisme l'accès à vos données ou leur effacement. Il doit répondre au plus tard dans un délai d'un mois. Sans réponse satisfaisante, vous pouvez saisir la CNIL d'une plainte, après avoir d'abord contacté l'organisme ou son délégué à la protection des données, en joignant les pièces utiles (échanges, adresse URL...). Le service de plainte en ligne demande de créer un compte.",
+     "txt": "Tes données personnelles : tu peux demander à un organisme l'accès à tes données ou leur effacement. Il doit répondre au plus tard dans un délai d'un mois. Sans réponse satisfaisante, tu peux saisir la CNIL d'une plainte, après avoir d'abord contacté l'organisme ou son délégué à la protection des données, en joignant les pièces utiles (échanges, adresse URL...). Le service de plainte en ligne demande de créer un compte.",
      "src": "sujet_numerique_cnil_plainte"
     },
     {
@@ -28196,8 +28201,421 @@
    "s": [
     "ps_ecolos_accord",
     "lcp_ecolos_accord"
-   ]
+   ],
+   "id": "tondelier"
   }
  ],
- "contact": "signaler.programmes2027@gmail.com"
+ "contact": "signaler.programmes2027@gmail.com",
+ "journal": [
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-14",
+   "k": "suppr",
+   "c": "zemmour",
+   "id": "p376",
+   "t": "La retraite à 64 ans",
+   "txt": "Retirée de l'appli : sa seule source n'est plus en ligne et nous n'avons pas trouvé d'autre source. Ce n'est pas un changement de position du candidat.",
+   "s": []
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-13",
+   "k": "cand",
+   "lab": "Retrait",
+   "c": "tondelier",
+   "txt": "Marine Tondelier renonce à se présenter : le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % un accord avec La France insoumise, au profit de Jean-Luc Mélenchon.",
+   "s": [
+    "ps_ecolos_accord",
+    "lcp_ecolos_accord"
+   ],
+   "court": "Marine Tondelier renonce à se présenter, au profit de Jean-Luc Mélenchon"
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-10",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p418",
+   "t": "Pouvoir choisir un assureur privé à la place de la Sécurité sociale",
+   "s": [
+    "afp_lisnard_hdv"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-10",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p419",
+   "t": "Retirer la nationalité aux binationaux récemment naturalisés et délinquants",
+   "s": [
+    "afp_lisnard_hdv"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-10",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p420",
+   "t": "Désindexer en partie et provisoirement les pensions au-dessus de 2 200 €",
+   "s": [
+    "afp_lisnard_hdv"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-10",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p421",
+   "t": "Supprimer 450 000 postes d'agents publics",
+   "s": [
+    "afp_lisnard_hdv"
+   ],
+   "a1": {
+    "v": 30,
+    "nature": "economie",
+    "per": "an",
+    "h": "en année pleine, montant annoncé"
+   }
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-10",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p422",
+   "t": "Louer provisoirement des places de prison à l'étranger",
+   "s": [
+    "afp_lisnard_hdv"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-02",
+   "k": "modif",
+   "c": "attal",
+   "id": "p008",
+   "avant": "Réduire l'écart entre salaire brut et salaire net, et réformer le chômage",
+   "apres": "Supprimer la CSG sur les revenus du travail : jusqu'à 270 € nets de plus par mois",
+   "s": [
+    "afp_attal_projet",
+    "pp_attal_programme"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-02",
+   "k": "nouv",
+   "c": "attal",
+   "id": "p414",
+   "t": "1 000 € versés à la naissance sur un compte épargne retraite",
+   "s": [
+    "afp_attal_projet"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-02",
+   "k": "nouv",
+   "c": "attal",
+   "id": "p415",
+   "t": "Apprendre à lire dès la maternelle",
+   "s": [
+    "afp_attal_projet"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-02",
+   "k": "nouv",
+   "c": "attal",
+   "id": "p416",
+   "t": "Une banque nationale d'investissement pour le logement",
+   "s": [
+    "afp_attal_projet"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-12-02",
+   "k": "cand",
+   "lab": "Programme publié",
+   "c": "attal",
+   "txt": "Gabriel Attal présente son projet présidentiel : un livret de 74 engagements, organisé autour de l'école, des salaires, des frontières et de l'intelligence artificielle.",
+   "s": [
+    "lcp_attal_projet",
+    "pp_attal_programme"
+   ],
+   "court": "Gabriel Attal présente son projet : 74 engagements"
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-30",
+   "k": "corr",
+   "c": "ruffin",
+   "id": "p064",
+   "avant": "Un statut protecteur pour 7 millions de « travailleurs essentiels »",
+   "apres": "Un « statut des travailleurs essentiels »",
+   "s": [
+    "ruffin_travail"
+   ],
+   "txt": "Le nombre de 7 millions de personnes a été retiré du titre et du détail : la source actuelle ne le donne pas."
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-20",
+   "k": "cand",
+   "lab": "Candidature",
+   "c": "villepin",
+   "txt": "Dominique de Villepin officialise sa candidature, lors d'une conférence de presse à Paris.",
+   "s": [
+    "lcp_villepin_officiel"
+   ],
+   "court": "Dominique de Villepin officialise sa candidature"
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "modif",
+   "c": "philippe",
+   "id": "p324",
+   "avant": "Un déficit à 2 % du PIB en fin de quinquennat",
+   "apres": "Un déficit sous 2,5 % du PIB en 2032",
+   "s": [
+    "lcp_philippe_v1",
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "modif",
+   "c": "philippe",
+   "id": "p325",
+   "avant": "Ne remplacer que deux fonctionnaires sur trois partant à la retraite",
+   "apres": "Supprimer 250 000 postes de fonctionnaires en cinq ans",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p400",
+   "t": "Revenir sur les 35 heures, avec des heures sup' défiscalisées",
+   "s": [
+    "ps_philippe_v1",
+    "afp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p401",
+   "t": "Trois jours de carence pour tous en cas d'arrêt maladie",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p402",
+   "t": "Réduire de 30 % le nombre d'allocataires du RSA",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p403",
+   "t": "Privatiser France Travail",
+   "s": [
+    "afp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p404",
+   "t": "Rétablir les peines plancher et créer 30 000 places de prison",
+   "s": [
+    "lcp_philippe_v1",
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p405",
+   "t": "Interdire aux magistrats de se syndiquer",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p406",
+   "t": "La vidéoprotection avec IA et une reconnaissance faciale encadrée",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p407",
+   "t": "Rendre les écoles autonomes et publier leurs évaluations",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p408",
+   "t": "Moins d'élèves par classe en maternelle et en primaire",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p409",
+   "t": "Recréer les écoles normales et reconnaître le métier d'AESH",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p410",
+   "t": "Laisser les universités choisir leur sélection",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p411",
+   "t": "Huit réacteurs nucléaires de plus que les six déjà annoncés",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p412",
+   "t": "Supprimer l'objectif « zéro artificialisation nette »",
+   "s": [
+    "ps_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "nouv",
+   "c": "philippe",
+   "id": "p413",
+   "t": "Réserver le statut de fonctionnaire aux postes régaliens et aux enseignants",
+   "s": [
+    "afp_philippe_v1"
+   ]
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-18",
+   "k": "cand",
+   "lab": "Programme",
+   "c": "philippe",
+   "txt": "Édouard Philippe publie le « volume 1 » de son programme (142 propositions) ; un « volume 2 » est annoncé pour le début de 2027.",
+   "s": [
+    "lcp_philippe_v1",
+    "ps_philippe_v1"
+   ],
+   "court": "Édouard Philippe publie le « volume 1 » de son programme"
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-17",
+   "k": "modif",
+   "c": "le-pen",
+   "id": "p027",
+   "avant": "Retour de la retraite à 62 ans, et à 60 ans pour qui a commencé avant 20 ans",
+   "apres": "Partir entre 60 et 62 ans, selon l'âge du premier emploi",
+   "s": [
+    "ps_lepen_retraites",
+    "lcp_lepen_capi"
+   ],
+   "a1": {
+    "v": 18.6,
+    "nature": "cout",
+    "per": "an",
+    "h": "coût brut en 2032, montant annoncé ; avec les économies et recettes prévues, elle annonce un solde positif de 4,7 milliards"
+   },
+   "a0": {
+    "v": 9,
+    "nature": "cout",
+    "per": "an",
+    "h": "en année pleine, montant annoncé"
+   }
+  },
+  {
+   "aj": "2026-12-15",
+   "d": "2026-11-17",
+   "k": "nouv",
+   "c": "le-pen",
+   "id": "p417",
+   "t": "Une retraite par capitalisation obligatoire pour les actifs de moins de 52 ans",
+   "s": [
+    "lcp_lepen_capi",
+    "ps_lepen_retraites"
+   ],
+   "a1": {
+    "v": 12,
+    "nature": "neutre",
+    "per": "an",
+    "h": "versés chaque année au fonds, par redéploiement de prélèvements existants"
+   }
+  }
+ ],
+ "journalDebut": "2026-11-16"
 }
