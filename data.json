@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-16",
- "version": 17,
+ "maj": "2026-12-15",
+ "version": 18,
  "base": "2026-10-01",
  "themes": [
   [
@@ -197,17 +197,17 @@
    "nom": "Gabriel Attal",
    "tri": "Attal",
    "parti": "Renaissance",
-   "statut": "partiel",
-   "statutTxt": "Premières lignes du programme présentées en mai 2026",
+   "statut": "publie",
+   "statutTxt": "Projet présenté le 2 décembre 2026 : 74 engagements (« Prenons un temps d'avance »)",
    "faits": [
     [
      "Il a tenu son premier grand meeting de campagne le 30 mai 2026, porte de Versailles, à Paris.",
      "ps_meeting_attal"
     ],
     [
-     "Il défend une primaire du centre et de la droite, « inéluctable » selon lui (TF1, 2 novembre 2026). Son parti a répondu « favorablement » à l'initiative de Gérard Larcher, le 14 novembre.",
-     "lcp_attal_primaire",
-     "afp_larcher"
+     "Il défend une primaire du centre et de la droite : « Je crois qu'on a jusqu'à Noël pour décider d'un mode de départage » (2 décembre 2026). Il a accepté le débat proposé par 187 parlementaires pour le 12 janvier 2027.",
+     "lcp_attal_projet",
+     "ps_187_debat"
     ]
    ],
    "docs": [
@@ -282,13 +282,9 @@
    "oeil": {
     "etat": [
      [
-      "Il n'a pas encore publié de programme complet. Il présente ses mesures par thème depuis mai 2026 : salaires et frontières (mai), budget (juillet), école et eau (août), logement (septembre), jeunesse (octobre).",
-      "orange_attal",
-      "ps_attal_fonctionnaires",
-      "ps_ecole_attal_philippe",
-      "lid_attal_eau",
-      "gazette_logement_2026",
-      "lyonmag_attal_jeunesse"
+      "Il a présenté le 2 décembre 2026 son projet présidentiel : un livret de 74 engagements, organisé autour de l'école, des salaires, des frontières et de l'intelligence artificielle.",
+      "lcp_attal_projet",
+      "pp_attal_programme"
      ]
     ],
     "parties": [
@@ -311,7 +307,8 @@
      ],
      "travail": [
       "p008",
-      "p010"
+      "p010",
+      "p414"
      ],
      "environnement": [
       "p173",
@@ -329,7 +326,7 @@
      "education": [
       "p011",
       "p012",
-      "p248"
+      "p415"
      ],
      "numerique": [
       "p007"
@@ -504,6 +501,10 @@
     [
      "Olivier Faure, battu à la primaire, a dit souhaiter « sa victoire à la présidence de la République ».",
      "yahoo_faure_glucksmann"
+    ],
+    [
+     "Après l'accord des Écologistes avec La France insoumise, l'ancien candidat écologiste Yannick Jadot et le député Jérémie Iordanoff ont rejoint sa campagne.",
+     "lcp_ecolos_accord"
     ]
    ],
    "docs": [],
@@ -642,15 +643,16 @@
    "tri": "Le Pen",
    "parti": "Rassemblement national",
    "statut": "partiel",
-   "statutTxt": "Mesures annoncées, chiffrage détaillé attendu",
+   "statutTxt": "Mesures annoncées par thèmes (budget, logement, retraites), programme complet non publié",
    "faits": [
     [
      "Candidature annoncée le 7 juillet 2026, le jour de sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle s'est pourvue en cassation.",
      "touteleurope"
     ],
     [
-     "Le 16 décembre 2026, la Cour de cassation examinera les questions prioritaires de constitutionnalité posées par sa défense, avant de juger le pourvoi.",
-     "express_lepen_cassation"
+     "La Cour de cassation examine le 16 décembre 2026 les questions prioritaires de constitutionnalité posées par la défense de Marine Le Pen et de ses coprévenus. Si elles ne sont pas transmises au Conseil constitutionnel, l'examen du pourvoi « devrait se tenir » le 4 mars 2027, selon la Cour.",
+     "euronews_cassation",
+     "lcp_cassation_1211"
     ]
    ],
    "docs": [
@@ -724,9 +726,10 @@
    "oeil": {
     "etat": [
      [
-      "Son programme complet n'est pas encore publié. Elle a présenté son plan budgétaire le 6 octobre 2026 et ses mesures sur le logement le 13 septembre.",
+      "Son programme complet n'est pas encore publié. Elle a présenté ses mesures sur le logement le 13 septembre 2026, son plan budgétaire le 6 octobre et sa réforme des retraites le 17 novembre.",
+      "batiweb_lepen_logement",
       "ps_lepen_budget",
-      "batiweb_lepen_logement"
+      "ps_lepen_retraites"
      ]
     ],
     "phares": {
@@ -740,7 +743,7 @@
      ],
      "travail": [
       "p027",
-      "p028",
+      "p417",
       "p204"
      ],
      "interieur": [
@@ -799,6 +802,11 @@
     [
      "Le chiffrage complet du programme est annoncé pour le début de 2027.",
      "ps_aec27"
+    ],
+    [
+     "Le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % un accord avec La France insoumise : Marine Tondelier renonce à se présenter, et les deux partis feront campagne pour lui sur un programme négocié en commun.",
+     "ps_ecolos_accord",
+     "lcp_ecolos_accord"
     ]
    ],
    "docs": [
@@ -980,15 +988,16 @@
    "tri": "Philippe",
    "parti": "Horizons",
    "statut": "partiel",
-   "statutTxt": "Méthode et mesures annoncées progressivement",
+   "statutTxt": "« Volume 1 » du programme publié le 18 novembre 2026 (142 propositions), volume 2 annoncé début 2027",
    "faits": [
     [
-     "Il refuse la primaire proposée par Gabriel Attal : « Cette primaire, c'est une primaire de la division et une primaire de la confusion » (TF1, 1er novembre 2026).",
-     "lcp_attal_primaire"
+     "Il a présenté le 18 novembre 2026 le « volume 1 » de son programme, 142 propositions ; un « volume 2 » est annoncé d'ici au début de 2027, avant un meeting à Arras le 24 janvier.",
+     "lcp_philippe_v1"
     ],
     [
-     "Le 13 novembre, il maintient son refus : « Je ne changerai pas d'avis, je suis constant et cohérent ».",
-     "afp_larcher"
+     "Il refuse toujours une primaire, mais a accepté le débat proposé par 187 parlementaires de la droite et du centre pour le 12 janvier 2027.",
+     "ps_187_debat",
+     "pp_lisnard_primaire"
     ]
    ],
    "docs": [],
@@ -1061,25 +1070,25 @@
    "oeil": {
     "etat": [
      [
-      "Il n'a pas encore publié de programme complet : il présente ses mesures au fil des interventions (Medef en août, climat en septembre, « L'Heure de vérité » en octobre, logement et famille en novembre 2026).",
-      "lcp_philippe",
-      "lid_philippe_climat",
-      "sudradio_philippe_hdv",
-      "qz_philippe_logement"
+      "Il a publié le 18 novembre 2026 le « volume 1 » de son programme (142 propositions) ; un « volume 2 », notamment sur la culture, le sport, la santé et les institutions, est annoncé pour le début de 2027.",
+      "lcp_philippe_v1",
+      "ps_philippe_v1"
      ]
     ],
     "phares": {
      "travail": [
       "p041",
-      "p042",
-      "p326"
+      "p400",
+      "p042"
      ],
      "finances": [
       "p324",
       "p043"
      ],
      "interieur": [
-      "p144"
+      "p144",
+      "p404",
+      "p406"
      ],
      "social": [
       "p145",
@@ -1090,19 +1099,22 @@
       "p045"
      ],
      "education": [
-      "p046"
+      "p046",
+      "p407",
+      "p410"
      ],
      "environnement": [
+      "p411",
       "p176",
-      "p047",
-      "p177"
+      "p047"
      ],
      "numerique": [
       "p196",
       "p197"
      ],
      "etat": [
-      "p325"
+      "p325",
+      "p413"
      ]
     },
     "fin": {
@@ -1137,8 +1149,10 @@
      "lcp_retailleau_designation"
     ],
     [
-     "Le 10 novembre 2026, il a proposé à Édouard Philippe, Gabriel Attal et David Lisnard une primaire les 31 janvier et 7 février 2027 : « le temps joue contre nous ».",
-     "yahoo_retailleau_dates"
+     "Il a proposé une primaire du centre et de la droite les 31 janvier et 7 février 2027 ; le 17 novembre, ses équipes et celles de Gabriel Attal et David Lisnard ont arrêté des dates en janvier. Il a accepté le débat proposé par 187 parlementaires pour le 12 janvier.",
+     "yahoo_retailleau_dates",
+     "lcp_primaire_1118",
+     "ps_187_debat"
     ]
    ],
    "docs": [],
@@ -1304,7 +1318,7 @@
     "chapo": [
      "Secrétaire national du Parti communiste français depuis 2018 et maire de Saint-Amand-les-Eaux, Fabien Roussel a été député du Nord de 2017 à 2024.",
      [
-      "bio_roussel_pcf",
+      "bio_roussel_cde",
       "bio_roussel_sycomore",
       "bio_roussel_vieamandinoise"
      ]
@@ -1318,8 +1332,9 @@
         "bio_roussel_sycomore"
        ],
        [
-        "Après une formation de journaliste-cameraman, il a exercé cette profession, puis a travaillé auprès de Michelle Demessine, secrétaire d'État au Tourisme de 1997 à 2001.",
-        "bio_roussel_pcf"
+        "Après une formation de journaliste reporter d'images, il a exercé ce métier, puis a été conseiller chargé de la communication de Michelle Demessine, secrétaire d'État au Tourisme, à partir de 1997.",
+        "bio_roussel_cde",
+        "bio_roussel_sud"
        ]
       ]
      ],
@@ -1327,8 +1342,8 @@
       "Parcours",
       [
        [
-        "Il a été élu secrétaire départemental de la fédération du Nord du PCF en 2010, puis conseiller municipal chargé de la culture en 2014.",
-        "bio_roussel_pcf"
+        "Il a pris la tête de la fédération du Nord du PCF en 2010, puis a été élu conseiller municipal de Saint-Amand-les-Eaux en 2014.",
+        "bio_roussel_sud"
        ],
        [
         "Il a été député du Nord du 21 juin 2017 au 9 juin 2024.",
@@ -1336,7 +1351,8 @@
        ],
        [
         "Il est secrétaire national du Parti communiste français depuis le 25 novembre 2018.",
-        "bio_roussel_pcf"
+        "bio_roussel_cde",
+        "bio_roussel_sud"
        ],
        [
         "Maire de Saint-Amand-les-Eaux (Nord) depuis janvier 2025, il a été réélu par le conseil municipal le 22 mars 2026.",
@@ -1524,137 +1540,6 @@
      "ind": [
       [
        "Nous n'avons pas trouvé de chiffrage extérieur de ses propositions.",
-       null
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "tondelier",
-   "nom": "Marine Tondelier",
-   "tri": "Tondelier",
-   "parti": "Les Écologistes",
-   "statut": "publie",
-   "statutTxt": "Projet 2027 du parti publié (557 mesures)",
-   "faits": [
-    [
-     "Candidate des Écologistes. Leurs adhérents voteront du 10 au 13 décembre 2026 pour la garder comme candidate ou soutenir un candidat d'une autre force de gauche.",
-     "lcp_ecolos_0921"
-    ],
-    [
-     "Le 26 octobre 2026, elle a évoqué un possible retrait : « Nous allons discuter avec les partenaires et il est assez vraisemblable qu'il y a un chemin évident qui se pose. »",
-     "orange_tondelier_retrait"
-    ],
-    [
-     "Le projet des Écologistes a été élaboré avec près de 50 000 contributions citoyennes selon le parti.",
-     "eco_projet"
-    ]
-   ],
-   "docs": [
-    "eco_projet",
-    "tondelier_livrets"
-   ],
-   "photo": {
-    "a": "Greenbox",
-    "y": "2021",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "u": "https://commons.wikimedia.org/wiki/File:20210819_tondelier.m-cr3.jpg"
-   },
-   "parcours": {
-    "chapo": [
-     "Secrétaire nationale des Écologistes depuis décembre 2022, Marine Tondelier a été élue conseillère municipale d'opposition à Hénin-Beaumont en 2014, puis conseillère régionale des Hauts-de-France en 2021.",
-     [
-      "bio_tondelier_europe1",
-      "bio_tondelier_boell",
-      "bio_tondelier_brut"
-     ]
-    ],
-    "paras": [
-     [
-      "Origines et formation",
-      [
-       [
-        "Marine Tondelier avait 36 ans lors de son élection à la tête du parti, en décembre 2022.",
-        "bio_tondelier_europe1"
-       ],
-       [
-        "Ancienne étudiante de Sciences Po Lille, elle a été assistante parlementaire de Cécile Duflot, puis a travaillé dans une agence environnementale.",
-        "bio_tondelier_europe1"
-       ]
-      ]
-     ],
-     [
-      "Parcours",
-      [
-       [
-        "Membre des Verts depuis 2009, elle est devenue conseillère municipale d'opposition à Hénin-Beaumont en 2014, puis conseillère régionale des Hauts-de-France en 2021.",
-        "bio_tondelier_boell"
-       ],
-       [
-        "Elle a été élue secrétaire nationale d'Europe Écologie Les Verts en décembre 2022, en remplacement de Julien Bayou.",
-        "bio_tondelier_europe1"
-       ]
-      ]
-     ],
-     [
-      "Aujourd'hui",
-      [
-       [
-        "Elle est secrétaire nationale des Écologistes, à la tête du parti depuis 2022.",
-        "bio_tondelier_brut"
-       ]
-      ]
-     ]
-    ]
-   },
-   "oeil": {
-    "etat": [
-     [
-      "Les Écologistes ont publié leur projet pour 2027, élaboré à partir de « 50 000 propositions individuelles » selon la presse. Ses adhérents doivent confirmer sa candidature en décembre 2026.",
-      "eco_projet",
-      "pp_ecolos_institutions",
-      "lcp_ecolos_0921"
-     ]
-    ],
-    "phares": {
-     "travail": [
-      "p068",
-      "p334"
-     ],
-     "education": [
-      "p069"
-     ],
-     "environnement": [
-      "p184",
-      "p335",
-      "p070"
-     ],
-     "finances": [
-      "p336"
-     ],
-     "interieur": [
-      "p337"
-     ],
-     "europe": [
-      "p338",
-      "p339"
-     ],
-     "numerique": [
-      "p201"
-     ]
-    },
-    "fin": {
-     "cand": [
-      [
-       "Montant trouvé : 2 milliards d'euros par an pour l'isolation des écoles. Nous n'avons pas trouvé de chiffrage d'ensemble.",
-       "ps_ecole"
-      ]
-     ],
-     "ind": [
-      [
-       "Nous n'avons pas trouvé de chiffrage extérieur de l'ensemble du projet.",
        null
       ]
      ]
@@ -3165,6 +3050,11 @@
     [
      "Maire de Cannes, il a quitté LR et s'est déclaré candidat le 31 mars 2026. Il plaide pour une primaire ouverte à droite.",
      "touteleurope"
+    ],
+    [
+     "Le 13 décembre 2026, il a jugé une primaire « moins probable » « à chaque jour qui passe ». Il refuse jusqu'ici le débat sans vote proposé pour le 12 janvier par 187 parlementaires.",
+     "pp_lisnard_primaire",
+     "ps_187_debat"
     ]
    ],
    "docs": [
@@ -3259,6 +3149,7 @@
       "p075"
      ],
      "social": [
+      "p418",
       "p076",
       "p319"
      ],
@@ -3272,6 +3163,7 @@
       "p318"
      ],
      "etat": [
+      "p421",
       "p321"
      ],
      "europe": [
@@ -3500,8 +3392,8 @@
    "statutTxt": "Projet « France 2027 » publié par thèmes, dont 20 propositions économiques chiffrées",
    "faits": [
     [
-     "Le 3 novembre 2026 sur France Inter, il a confirmé qu'il serait candidat, sans fixer la date de son annonce officielle.",
-     "entrevue_villepin"
+     "A officialisé sa candidature le 20 novembre 2026, lors d'une conférence de presse à Paris. Il exclut de participer à une primaire avec les héritiers du macronisme ou des alliés de l'extrême droite.",
+     "lcp_villepin_officiel"
     ],
     [
      "Il revendique « plusieurs centaines » de parrainages et dit se battre pour être candidat.",
@@ -4451,9 +4343,11 @@
   {
    "c": "attal",
    "th": "travail",
-   "t": "Réduire l'écart entre salaire brut et salaire net, et réformer le chômage",
-   "d": "Il appelle cela le « droit au brut » ; le détail de la réforme du chômage n'est pas précisé.",
+   "t": "Supprimer la CSG sur les revenus du travail : jusqu'à 270 € nets de plus par mois",
+   "d": "Pour rapprocher le net du brut ; il veut aussi réformer l'assurance chômage pour 5 milliards d'euros d'économies.",
    "s": [
+    "afp_attal_projet",
+    "pp_attal_programme",
     "orange_attal",
     "ps_meeting_attal"
    ],
@@ -4467,16 +4361,17 @@
       "orange_attal"
      ],
      [
-      "Lors de son meeting, il a promis « un choc des salaires » et de « rapprocher le net du brut, en baissant les charges ».",
-      "ps_meeting_attal"
+      "Dans son projet présenté le 2 décembre 2026, il propose de supprimer la CSG, pour une hausse des salaires « jusqu'à 270 euros net par mois ».",
+      "afp_attal_projet"
      ],
      [
-      "« Cela passera par des économies sur les dépenses sociales qui plombent nos comptes publics » « et par une réforme de l'assurance chômage ».",
-      "orange_attal"
+      "Ce montant est un maximum « pour certains salariés », pas une hausse identique pour tous ; la suppression vise la CSG « sur les revenus du travail ».",
+      "pp_attal_programme"
      ],
      [
-      "Nous n'avons pas trouvé le détail de la réforme de l'assurance chômage qu'il propose.",
-      null
+      "« Cela passera par des économies sur les dépenses sociales qui plombent nos comptes publics » « et par une réforme de l'assurance chômage », qui viserait « cinq milliards d'euros d'économies ».",
+      "orange_attal",
+      "pp_attal_programme"
      ]
     ],
     "pourquoi": [
@@ -4489,19 +4384,16 @@
      [
       "Au Smic, un salarié à temps plein touche 1 867,02 € brut par mois, soit 1 477,93 € net, depuis le 1er juin 2026.",
       "sujet_travail_sp_smic_juin"
-     ],
-     [
-      "Les règles de l'assurance chômage sont négociées par les représentants des employeurs et des salariés ; sans accord, l'État les fixe par décret.",
-      "sujet_travail_unedic_qui_definit"
      ]
     ],
     "fin_cand": [
      [
-      "Il ne donne pas de coût. Il veut financer la mesure par « des économies sur les dépenses sociales » et une réforme de l'assurance chômage.",
-      "orange_attal"
+      "Nous n'avons pas trouvé le coût de la suppression de la CSG. Il veut la financer par des économies sur les dépenses sociales et une réforme de l'assurance chômage.",
+      "orange_attal",
+      "pp_attal_programme"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "salaires"
   },
@@ -4716,10 +4608,11 @@
    "c": "attal",
    "th": "etat",
    "t": "Supprimer 100 000 postes de fonctionnaires",
-   "d": "Par le non-remplacement de certains départs à la retraite et un plan de départs volontaires, en préservant l'Éducation nationale, les Armées, la Justice et l'Intérieur.",
+   "d": "Dans l'État et les collectivités, par le non-remplacement de certains départs à la retraite et un plan de départs volontaires, en préservant l'Éducation nationale, les Armées, la Justice et l'Intérieur.",
    "s": [
     "ps_attal_fonctionnaires",
-    "acteurspublics_attal"
+    "acteurspublics_attal",
+    "pp_attal_programme"
    ],
    "aj": "2026-10-01",
    "a": {
@@ -4748,6 +4641,10 @@
       "Il l'a annoncé dans un entretien au Parisien, en juillet 2026.",
       "ps_attal_fonctionnaires",
       "acteurspublics_attal"
+     ],
+     [
+      "Dans son projet de décembre 2026 : 100 000 postes en moins « dans l'État et les collectivités ».",
+      "pp_attal_programme"
      ]
     ],
     "pourquoi": [
@@ -4768,7 +4665,7 @@
       "ps_attal_fonctionnaires"
      ]
     ],
-    "maj": "2026-12-14"
+    "maj": "2026-12-15"
    },
    "q": "fonctionnaires"
   },
@@ -5385,45 +5282,55 @@
   {
    "c": "le-pen",
    "th": "retraites",
-   "t": "Retour de la retraite à 62 ans, et à 60 ans pour qui a commencé avant 20 ans",
-   "d": "Ramener l'âge légal à 62 ans avec 42 annuités, et à 60 ans avec 40 annuités pour ceux qui ont commencé à travailler avant 20 ans.",
+   "t": "Partir entre 60 et 62 ans, selon l'âge du premier emploi",
+   "d": "Cinq paliers de 60 à 62 ans : 40 annuités pour qui a commencé avant 20 ans, 42 pour qui a commencé après 23 ans ; la réforme de 2023 serait abrogée au 1er janvier 2028.",
    "s": [
+    "ps_lepen_retraites",
+    "lcp_lepen_capi",
     "sudradio_lepen",
     "ps_retraites"
    ],
    "aj": "2026-10-01",
    "a": {
-    "v": 9,
+    "v": 18.6,
     "nature": "cout",
     "per": "an",
-    "h": "en année pleine, montant annoncé"
+    "h": "coût brut en 2032, montant annoncé ; avec les économies et recettes prévues, elle annonce un solde positif de 4,7 milliards"
    },
-   "fin": "c",
+   "fin": "f",
    "id": "p027",
    "plus": {
     "detail": [
      [
-      "Retour de l'âge légal à 62 ans, avec 42 annuités requises hors carrières longues.",
-      "ps_retraites"
+      "Présentée le 17 novembre 2026 : cinq paliers d'âge de départ, de 60 à 62 ans, par tranches de six mois, selon l'âge d'entrée dans la vie active.",
+      "ps_lepen_retraites"
      ],
      [
-      "Ceux qui ont commencé à travailler « avant 20 ans » partiraient à 60 ans après 40 ans de cotisation.",
-      "sudradio_lepen",
-      "ps_retraites"
+      "40 annuités pour ceux qui ont commencé avant 20 ans, 42 pour ceux entrés après 23 ans ; le taux plein resterait possible à 67 ans, et les carrières longues sont conservées quand elles sont plus avantageuses.",
+      "ps_lepen_retraites"
      ],
      [
-      "Le RN prévoit aussi un « pilier de capitalisation ».",
-      "gazette_lepen_140"
+      "La décote passerait à 5 % par trimestre manquant, plafonnée à 50 %, et un trimestre serait validé par un travail d'au moins mi-temps pendant le trimestre, sans critère de salaire.",
+      "ps_lepen_retraites"
      ],
      [
-      "Avant la présentation de sa réforme, le 17 novembre 2026, des responsables du RN évoquent pour une retraite complète « une fourchette allant de 40 à 42 ans de cotisations », et un fonds d'investissement de type souverain alimenté par une partie des cotisations.",
-      "reuters_lepen_retraites"
+      "La majoration de 10 % des pères de trois enfants ou plus serait progressivement supprimée, et celle des mères portée à 12 %.",
+      "ps_lepen_retraites"
+     ],
+     [
+      "La réforme de 2023 serait abrogée au 1er janvier 2028. Elle n'exclut pas un référendum si elle n'obtient pas de majorité absolue à l'Assemblée.",
+      "ps_lepen_retraites",
+      "lcp_lepen_capi"
      ]
     ],
     "pourquoi": [
      [
       "Elle présente la retraite à 60 ans pour les carrières longues comme un « choix de société ».",
       "sudradio_lepen"
+     ],
+     [
+      "Elle promet de « diviser par deux le déficit hérité d'Emmanuel Macron » d'ici la fin du quinquennat.",
+      "ps_lepen_retraites"
      ]
     ],
     "auj": [
@@ -5438,14 +5345,19 @@
     ],
     "fin_cand": [
      [
-      "Elle chiffre la mesure à 9 milliards d'euros par an en année pleine.",
+      "Coût brut annoncé en 2032 : 18,6 milliards d'euros. Économies : 5,8 milliards avec un plancher de 160 trimestres et 2,7 milliards avec la décote. Recettes : notamment la moitié des excédents de l'Unédic. Solde annoncé : +4,7 milliards d'euros en 2032, sans compter d'éventuels gains de croissance.",
+      "ps_lepen_retraites"
+     ],
+     [
+      "En octobre 2026, avant le détail de sa réforme, elle chiffrait le retour aux 62 ans à 9 milliards d'euros par an.",
       "sudradio_lepen",
       "ps_retraites"
      ]
     ],
-    "maj": "2026-11-16"
+    "maj": "2026-12-15"
    },
-   "q": "age_retraite"
+   "q": "age_retraite",
+   "finTxt": "Un plancher de 160 trimestres et une décote plus forte (8,5 milliards d'économies), et des recettes, dont la moitié des excédents de l'Unédic"
   },
   {
    "c": "le-pen",
@@ -6166,6 +6078,10 @@
      [
       "Il prévoit une concertation préalable avec les partenaires sociaux.",
       "sudradio_philippe_hdv"
+     ],
+     [
+      "Confirmé dans son programme du 18 novembre 2026 : 65 ans et 45 ans de cotisation, avec une dose de capitalisation ; une fois la réforme faite, le système serait confié aux partenaires sociaux.",
+      "ps_philippe_v1"
      ]
     ],
     "pourquoi": [
@@ -6190,7 +6106,7 @@
       "ps_retraites"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "age_retraite"
   },
@@ -6214,6 +6130,10 @@
      [
       "Pour les arrêts maladie, il veut « mettre fin à l'open bar » : deux jours non indemnisés pour les arrêts ponctuels, comme en Espagne, et trois à six mois de délai entre un arrêt maladie et une rupture conventionnelle.",
       "lcp_philippe"
+     ],
+     [
+      "Proposition n° 55 de son programme du 18 novembre 2026 : limiter l'indemnisation du chômage à 12 mois, sauf pour les seniors.",
+      "ps_philippe_v1"
      ]
     ],
     "pourquoi": [
@@ -6229,7 +6149,7 @@
       "sujet_travail_unedic_sept2026"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    }
   },
   {
@@ -6259,6 +6179,10 @@
      [
       "Il veut aussi défendre le pacte Dutreil, qui allège la fiscalité des transmissions d'entreprises familiales.",
       "lcp_philippe"
+     ],
+     [
+      "Confirmé dans son programme du 18 novembre 2026 : 50 milliards d'euros d'impôts de production en moins, financés par 50 milliards d'aides aux entreprises en moins.",
+      "ps_philippe_v1"
      ]
     ],
     "auj": [
@@ -6267,7 +6191,7 @@
       "sujet_eco_insee_apu_2025"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "impots_entreprises"
   },
@@ -6361,6 +6285,11 @@
      [
       "Plus d'autonomie pour les établissements (méthodes, horaires, discipline, choix des enseignants), en échange de la publication de leurs résultats.",
       "ps_ecole"
+     ],
+     [
+      "Confirmé dans son programme du 18 novembre 2026 : +20 % sur le quinquennat.",
+      "ps_philippe_v1",
+      "lcp_philippe_v1"
      ]
     ],
     "objectif": [
@@ -6375,7 +6304,7 @@
       "sujet_education_depp_enc2026"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "profs_salaire"
   },
@@ -7178,112 +7107,6 @@
     ],
     "maj": "2026-10-19"
    }
-  },
-  {
-   "c": "tondelier",
-   "th": "travail",
-   "t": "Un SMIC à 2 000 € brut par mois",
-   "d": "Selon Parlons Politique, le projet des Écologistes ne prévoit pas de hausse directe, mais la suppression d'exonérations sur les bas salaires.",
-   "s": [
-    "lci_tondelier"
-   ],
-   "aj": "2026-10-01",
-   "fin": "n",
-   "id": "p068",
-   "plus": {
-    "detail": [
-     [
-      "Elle a proposé de porter le Smic à 2 000 € brut par mois.",
-      "lci_tondelier"
-     ],
-     [
-      "Selon Parlons Politique, le projet des Écologistes ne prévoit pas de hausse directe du Smic, mais veut « supprimer des exonérations sur les bas salaires » pour inciter les employeurs à augmenter les salaires.",
-      "pp_ecolos_retraites"
-     ]
-    ],
-    "auj": [
-     [
-      "Le Smic est de 1 867,02 € brut par mois pour un temps plein depuis le 1er juin 2026. Passer à 2 000 € brut ferait environ 133 € brut de plus par mois (calcul de l'appli).",
-      "sujet_travail_sp_smic_juin"
-     ]
-    ],
-    "fin_cand": [
-     [
-      "Nous n'avons pas trouvé de coût annoncé.",
-      null
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "smic"
-  },
-  {
-   "c": "tondelier",
-   "th": "education",
-   "t": "19 élèves par classe d'ici 2032, et les profs augmentés de 15 %",
-   "d": "19 élèves par classe d'ici 2032 (12 en REP+), salaires des enseignants +15 % en cinq ans hors inflation, création d'une filière de catégorie B pour les accompagnants d'élèves en situation de handicap.",
-   "s": [
-    "ps_ecole"
-   ],
-   "aj": "2026-10-01",
-   "fin": "n",
-   "id": "p069",
-   "plus": {
-    "detail": [
-     [
-      "19 élèves par classe d'ici 2032, et 12 en REP+ (éducation prioritaire renforcée).",
-      "ps_ecole"
-     ],
-     [
-      "Une hausse des salaires des enseignants de 15 % en cinq ans, hors inflation.",
-      "ps_ecole"
-     ],
-     [
-      "Une filière de catégorie B pour les accompagnants d'élèves en situation de handicap (AESH).",
-      "ps_ecole"
-     ]
-    ],
-    "auj": [
-     [
-      "À la rentrée 2025, il y a en moyenne 21,1 élèves par classe en élémentaire et 25,7 au collège.",
-      "sujet_education_depp_enc2026"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": [
-    "eleves_classe",
-    "profs_salaire"
-   ]
-  },
-  {
-   "c": "tondelier",
-   "th": "ecologie",
-   "t": "2 milliards par an pour isoler les écoles",
-   "d": "Consacrer 2 milliards d'euros par an à l'isolation des écoles et à des « refuges climatiques ».",
-   "s": [
-    "ps_ecole"
-   ],
-   "aj": "2026-10-01",
-   "a": {
-    "v": 2,
-    "nature": "cout",
-    "per": "an",
-    "h": "montant annoncé"
-   },
-   "fin": "c",
-   "id": "p070",
-   "plus": {
-    "detail": [],
-    "auj": [
-     [
-      "Les communes, les départements et les régions sont chargés de la rénovation des écoles, collèges et lycées.",
-      "sujet_education_men_collectivites"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "canicules"
   },
   {
    "c": "zemmour",
@@ -9066,6 +8889,11 @@
      [
       "Il ne veut pas ramener l'immigration « à zéro » : la France a besoin, selon lui, de « dizaines de milliers de personnes qui viennent travailler en France ».",
       "lcp_philippe_immig"
+     ],
+     [
+      "Dans son programme du 18 novembre 2026 : « reprendre le contrôle des frontières, avec des quotas », diviser par deux les titres de séjour et un moratoire sur le regroupement familial, avec une immigration choisie pour la restauration, l'hôpital et l'agriculture.",
+      "ps_philippe_v1",
+      "lcp_philippe_v1"
      ]
     ],
     "pourquoi": [
@@ -9084,7 +8912,7 @@
       "sujet_immigration_dgef_titres2025"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": [
     "immig_niveau",
@@ -9118,6 +8946,10 @@
      [
       "Le 15 novembre 2026, il y ajoute un prêt à taux zéro pour chaque nouvel enfant.",
       "qz_philippe_logement"
+     ],
+     [
+      "L'allocation de 350 euros dès le premier enfant serait dégressive selon les revenus.",
+      "ps_philippe_v1"
      ]
     ],
     "pourquoi": [
@@ -9138,7 +8970,7 @@
       null
      ]
     ],
-    "maj": "2026-11-16"
+    "maj": "2026-12-15"
    },
    "q": "familles"
   },
@@ -10201,60 +10033,6 @@
    "q": "territoires"
   },
   {
-   "c": "tondelier",
-   "th": "ecologie",
-   "t": "Sortir des pesticides de synthèse d'ici 2050",
-   "d": "Un « pacte agricole » entre l'État et les agriculteurs pour sortir progressivement des pesticides de synthèse et des engrais azotés d'ici 2050, avec un fonds de transition agricole.",
-   "s": [
-    "lid_tondelier_sante_env"
-   ],
-   "aj": "2026-10-12",
-   "fin": "n",
-   "id": "p184",
-   "plus": {
-    "detail": [
-     [
-      "Un fonds de transition agricole accompagnerait les exploitations.",
-      "lid_tondelier_sante_env"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2024, 70 100 tonnes de pesticides ont été vendues pour l'agriculture, 8 % de plus qu'en 2023 ; 38 % sont utilisables en bio ou en biocontrôle.",
-      "sujet_env_sdes_ventes_phyto_2024"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "agriculture"
-  },
-  {
-   "c": "tondelier",
-   "th": "ecologie",
-   "t": "Interdire les perturbateurs endocriniens et les PFAS dans les produits du quotidien",
-   "s": [
-    "lid_tondelier_sante_env"
-   ],
-   "aj": "2026-10-12",
-   "fin": "s",
-   "id": "p185",
-   "plus": {
-    "detail": [
-     [
-      "Interdire les perturbateurs endocriniens et les « polluants éternels » (PFAS) dans les produits du quotidien.",
-      "lid_tondelier_sante_env"
-     ]
-    ],
-    "auj": [
-     [
-      "Depuis le 1er janvier 2026, une loi interdit les PFAS dans les cosmétiques, les farts, et les vêtements et chaussures grand public.",
-      "sujet_env_loi_pfas_2025"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
    "c": "ruffin",
    "th": "ecologie",
    "t": "Payer les agriculteurs pour entretenir haies, mares et paysages",
@@ -10676,38 +10454,6 @@
     "auj": [
      [
       "Dans l'Union européenne, le règlement sur l'IA interdit déjà certaines pratiques depuis le 2 février 2025.",
-      "sujet_numerique_ec_ai_act"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "encadrer_ia"
-  },
-  {
-   "c": "tondelier",
-   "th": "numerique",
-   "t": "Étiqueter les contenus générés par l'IA",
-   "d": "Rendre obligatoire l'étiquetage des contenus générés par l'intelligence artificielle, et imposer la traçabilité des données utilisées pour entraîner les modèles.",
-   "s": [
-    "maddyness_ia"
-   ],
-   "aj": "2026-10-15",
-   "fin": "s",
-   "id": "p201",
-   "plus": {
-    "detail": [
-     [
-      "Rendre obligatoire l'étiquetage des contenus générés par l'intelligence artificielle.",
-      "maddyness_ia"
-     ],
-     [
-      "Imposer la traçabilité des données utilisées pour entraîner les modèles.",
-      "maddyness_ia"
-     ]
-    ],
-    "auj": [
-     [
-      "Le règlement européen sur l'IA s'applique de façon générale depuis le 2 août 2026, avec des exceptions.",
       "sujet_numerique_ec_ai_act"
      ]
     ],
@@ -12823,6 +12569,11 @@
      [
       "Il propose « un référendum en début de quinquennat pour une \"règle d'or\" d'équilibre budgétaire ».",
       "acteurspublics_attal"
+     ],
+     [
+      "Dans son projet présenté le 2 décembre 2026 : 150 milliards d'euros d'économies sur le quinquennat, dont « les deux tiers sur les dépenses sociales » ; il « promet de préserver les petites pensions ».",
+      "afp_attal_projet",
+      "pp_attal_programme"
      ]
     ],
     "pourquoi": [
@@ -12847,7 +12598,7 @@
       "ps_attal_fonctionnaires"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "deficit"
   },
@@ -15493,6 +15244,10 @@
      [
       "« La liberté donnée aux chefs d'établissement de recruter leurs équipes pédagogiques », avec une évaluation publique des résultats.",
       "ne_education"
+     ],
+     [
+      "Le 10 décembre 2026 : fin de la carte scolaire dans les zones urbaines ; l'État verserait un « crédit éducation » par enfant, plus élevé pour les enfants de familles modestes.",
+      "afp_lisnard_hdv"
      ]
     ],
     "pourquoi": [
@@ -15505,7 +15260,7 @@
      "Les pages du programme de Nouvelle Énergie ne sont pas datées : nous les avons consultées le 19 octobre 2026.",
      null
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "mixite"
   },
@@ -15625,6 +15380,10 @@
      [
       "« Les charges pour les employeurs à domicile au niveau du SMIC seront supprimées ».",
       "ne_ambition"
+     ],
+     [
+      "Le 10 décembre 2026, sur France 2 : fusionner CDI et CDD en un seul contrat, pour favoriser l'embauche, notamment le « premier emploi » des jeunes ; un licenciement exigerait toujours une « cause réelle et sérieuse ».",
+      "afp_lisnard_hdv"
      ]
     ],
     "auj": [
@@ -15637,7 +15396,7 @@
      "Les pages du programme de Nouvelle Énergie ne sont pas datées : nous les avons consultées le 19 octobre 2026.",
      null
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "contrat"
   },
@@ -15768,17 +15527,27 @@
    "k": "deficit",
    "aj": "2026-10-19",
    "th": "budget",
-   "t": "Un déficit à 2 % du PIB en fin de quinquennat",
-   "d": "Ramener le déficit public sous 3 %, puis à 2 % du PIB à la fin du quinquennat, avec la moitié de l'effort sur les dépenses sociales et un quart sur les collectivités.",
+   "t": "Un déficit sous 2,5 % du PIB en 2032",
+   "d": "Avec une « double règle d'or » pour revenir vers l'équilibre ; la moitié de l'effort porterait sur les dépenses sociales et un quart sur les collectivités.",
    "s": [
+    "lcp_philippe_v1",
+    "ps_philippe_v1",
     "sudradio_philippe_hdv"
    ],
    "fin": "n",
    "plus": {
     "detail": [
      [
-      "Il veut ramener le déficit sous 3 %, puis à 2 % à la fin du quinquennat, avec un effort de 50 % sur les dépenses sociales et de 25 % sur les collectivités.",
+      "En octobre 2026, il voulait ramener le déficit sous 3 %, puis à 2 % à la fin du quinquennat, avec un effort de 50 % sur les dépenses sociales et de 25 % sur les collectivités.",
       "sudradio_philippe_hdv"
+     ],
+     [
+      "Dans son programme du 18 novembre 2026, il vise un déficit « sous 2,5 % de la richesse nationale en 2032 ».",
+      "lcp_philippe_v1"
+     ],
+     [
+      "Il propose « une double règle d'or » pour obliger le gouvernement et le Parlement à revenir vers l'équilibre, et une règle d'équilibre pour les retraites.",
+      "ps_philippe_v1"
      ]
     ],
     "pourquoi": [
@@ -15794,7 +15563,7 @@
       "sujet_budget_tresor_raa2026"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "deficit"
   },
@@ -15804,21 +15573,27 @@
    "k": "fonctionnaires",
    "aj": "2026-10-19",
    "th": "etat",
-   "t": "Ne remplacer que deux fonctionnaires sur trois partant à la retraite",
-   "d": "Ne pas remplacer un fonctionnaire sur trois partant à la retraite, soit environ 250 000 postes en moins sur cinq ans.",
+   "t": "Supprimer 250 000 postes de fonctionnaires en cinq ans",
+   "d": "En ne remplaçant pas un fonctionnaire de bureau sur trois partant à la retraite, grâce aux gains de productivité de l'IA.",
    "s": [
+    "ps_philippe_v1",
     "sudradio_philippe_hdv"
    ],
    "fin": "n",
    "plus": {
-    "detail": [],
+    "detail": [
+     [
+      "Il veut « réduire de 250.000 le nombre de postes de fonctionnaires sur le quinquennat », en ne remplaçant pas un fonctionnaire de bureau sur trois partant à la retraite, grâce aux gains de productivité permis par l'IA.",
+      "ps_philippe_v1"
+     ]
+    ],
     "auj": [
      [
       "Fin 2024, 5,9 millions d'agents travaillent dans les trois fonctions publiques, dont 2,59 millions pour l'État.",
       "sujet_etat_insee_fp2024"
      ]
     ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-15"
    },
    "q": "fonctionnaires"
   },
@@ -16150,200 +15925,6 @@
     "maj": "2026-10-19"
    },
    "q": "referendums"
-  },
-  {
-   "c": "tondelier",
-   "id": "p334",
-   "k": "retraites",
-   "aj": "2026-10-19",
-   "th": "retraites",
-   "t": "Revenir à 62 ans, et viser 60 ans pour les carrières longues",
-   "d": "Revenir à un âge minimum de départ de 62 ans, avec un objectif de 60 ans pour les carrières longues et les métiers pénibles.",
-   "s": [
-    "pp_ecolos_retraites",
-    "eco_projet"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [],
-    "auj": [
-     [
-      "Depuis le 1er septembre 2026, l'âge légal va de 62 ans et 9 mois (nés en 1964) à 64 ans (nés à partir de 1969).",
-      "sujet_retraites_sp_suspension"
-     ]
-    ],
-    "note": [
-     "Ces mesures viennent du projet des Écologistes pour 2027, tel que le résume la presse.",
-     "eco_projet"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "age_retraite"
-  },
-  {
-   "c": "tondelier",
-   "id": "p335",
-   "k": "nucleaire",
-   "aj": "2026-10-19",
-   "th": "ecologie",
-   "t": "Planifier la sortie du nucléaire sur une vingtaine d'années",
-   "d": "Planifier la sortie du parc nucléaire français sur une vingtaine d'années, au profit des renouvelables et du stockage.",
-   "s": [
-    "pp_ecolos_retraites",
-    "eco_projet"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Les écologistes veulent planifier la sortie du parc français sur une vingtaine d'années ».",
-      "pp_ecolos_retraites"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, le nucléaire a produit 68,1 % de l'électricité en France. La programmation de l'énergie adoptée en 2026 prévoit de nouvelles capacités solaires et éoliennes d'ici 2035.",
-      "sujet_ecologie_rte_bilan2025",
-      "sujet_ecologie_senat_ppe3"
-     ]
-    ],
-    "note": [
-     "Ces mesures viennent du projet des Écologistes pour 2027, tel que le résume la presse.",
-     "eco_projet"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "nucleaire_enr"
-  },
-  {
-   "c": "tondelier",
-   "id": "p336",
-   "k": "zucman",
-   "aj": "2026-10-19",
-   "th": "eco",
-   "t": "Un impôt de 2 % sur les patrimoines de plus de 100 millions (taxe Zucman)",
-   "d": "Un prélèvement de 2 % sur ces patrimoines. Elle veut aussi une « fiscalité verte et juste » : l'avion plus cher, le train moins cher.",
-   "s": [
-    "pp_ecolos_retraites",
-    "pp_ecolos_institutions",
-    "eco_projet"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "La taxe Zucman : « un prélèvement de 2 % sur les patrimoines de plus de 100 millions d'euros ».",
-      "pp_ecolos_retraites"
-     ],
-     [
-      "Le projet évoque aussi « un ISF climatique, une TVA verte, ou une transformation de la fiscalité des transports » : « l'avion doit coûter plus cher, le train moins cher ».",
-      "pp_ecolos_institutions"
-     ]
-    ],
-    "auj": [
-     [
-      "Depuis 2026, une contribution différentielle impose au moins 20 % aux foyers dont le revenu fiscal dépasse 250 000 € (personne seule) ou 500 000 € (couple).",
-      "sujet_eco_ecogouv_lfi2026_particuliers"
-     ]
-    ],
-    "note": [
-     "Ces mesures viennent du projet des Écologistes pour 2027, tel que le résume la presse.",
-     "eco_projet"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "fortunes"
-  },
-  {
-   "c": "tondelier",
-   "id": "p337",
-   "k": "lbd",
-   "aj": "2026-10-19",
-   "th": "securite",
-   "t": "Supprimer les LBD et démanteler la Brav-M",
-   "d": "Supprimer les lanceurs de balles de défense (LBD) et démanteler la Brav-M, une brigade de police motorisée.",
-   "s": [
-    "pp_ecolos_retraites",
-    "eco_projet"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "Le projet prévoit « la suppression des LBD et le démantèlement de la Brav-M ».",
-      "pp_ecolos_retraites"
-     ]
-    ],
-    "note": [
-     "Ces mesures viennent du projet des Écologistes pour 2027, tel que le résume la presse.",
-     "eco_projet"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "police"
-  },
-  {
-   "c": "tondelier",
-   "id": "p338",
-   "k": "europe",
-   "aj": "2026-10-19",
-   "th": "europe",
-   "t": "Partager davantage de compétences avec l'Union européenne",
-   "d": "Donner plus de compétences à l'Union européenne, y compris en politique étrangère, sécurité commune, fiscalité et protection sociale.",
-   "s": [
-    "pp_ecolos_retraites",
-    "eco_projet"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "Les écologistes veulent « partager davantage de compétences avec l'Union européenne », y compris la politique étrangère, la sécurité commune, la fiscalité et la protection sociale.",
-      "pp_ecolos_retraites"
-     ]
-    ],
-    "auj": [
-     [
-      "Au Conseil de l'Union européenne, la politique étrangère et de sécurité commune se décide à l'unanimité, sauf exceptions.",
-      "sujet_europe_consilium_unanimity"
-     ]
-    ],
-    "note": [
-     "Ces mesures viennent du projet des Écologistes pour 2027, tel que le résume la presse.",
-     "eco_projet"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "changer_ue"
-  },
-  {
-   "c": "tondelier",
-   "id": "p339",
-   "k": "ukraine",
-   "aj": "2026-10-19",
-   "th": "europe",
-   "t": "Soutenir l'Ukraine militairement et préparer l'armée à une guerre de haute intensité",
-   "d": "Soutenir l'Ukraine militairement et économiquement, et préparer l'armée française à une guerre de haute intensité.",
-   "s": [
-    "pp_ecolos_retraites",
-    "eco_projet"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [],
-    "auj": [
-     [
-      "La loi d'août 2026 sur la programmation militaire prévoit 436 milliards d'euros pour la défense sur 2024-2030.",
-      "sujet_europe_senat_loi_lpm"
-     ]
-    ],
-    "note": [
-     "Ces mesures viennent du projet des Écologistes pour 2027, tel que le résume la presse.",
-     "eco_projet"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "ukraine"
   },
   {
    "c": "villepin",
@@ -16792,35 +16373,6 @@
     "maj": "2026-11-05"
    },
    "q": "constitution"
-  },
-  {
-   "c": "tondelier",
-   "th": "etudes",
-   "t": "Supprimer Parcoursup",
-   "d": "Elle veut la fin d'un « algorithme injuste, opaque » qui « stresse les élèves et leurs parents », et la demande « avant la présidentielle ».",
-   "s": [
-    "lcp_parcoursup_candidats"
-   ],
-   "aj": "2026-11-05",
-   "fin": "s",
-   "id": "p352",
-   "k": "parcoursup_nov",
-   "plus": {
-    "detail": [
-     [
-      "Sur France 2, le 26 octobre 2026, elle demande la suppression d'un « algorithme injuste, opaque », qui « stresse les élèves et leurs parents », « avant la présidentielle ».",
-      "lcp_parcoursup_candidats"
-     ]
-    ],
-    "auj": [
-     [
-      "Au 11 juillet 2026, 576 749 lycéens avaient reçu au moins une proposition d'admission sur Parcoursup, sur 660 399 candidats lycéens.",
-      "sujet_etudes_parcoursup_tdb"
-     ]
-    ],
-    "maj": "2026-11-05"
-   },
-   "q": "parcoursup"
   },
   {
    "c": "roussel",
@@ -17989,11 +17541,15 @@
       "qz_philippe_logement"
      ],
      [
-      "Les conditions (premier achat, plafond de prix) ne sont pas précisées.",
-      "qz_philippe_logement"
+      "Dans son programme du 18 novembre 2026, la mesure vise l'achat d'une première résidence principale (environ 7 000 euros pour un logement de 100 000 euros).",
+      "ps_philippe_v1"
+     ],
+     [
+      "Un éventuel plafond de prix n'est pas précisé.",
+      "ps_philippe_v1"
      ]
     ],
-    "maj": "2026-11-16"
+    "maj": "2026-12-15"
    },
    "q": "loyers"
   },
@@ -18081,6 +17637,610 @@
     "maj": "2026-11-16"
    },
    "q": "referendums"
+  },
+  {
+   "c": "philippe",
+   "th": "travail",
+   "t": "Revenir sur les 35 heures, avec des heures sup' défiscalisées",
+   "d": "Les heures supplémentaires ne seraient pas imposées ; le calendrier n'est pas précisé.",
+   "s": [
+    "ps_philippe_v1",
+    "afp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p400",
+   "k": "35h",
+   "q": "travailler_plus",
+   "plus": {
+    "detail": [
+     [
+      "Dans le « volume 1 » de son programme, présenté le 18 novembre 2026, il propose de « revenir sur les 35 heures », avec des « heures sup' défiscalisées ».",
+      "ps_philippe_v1"
+     ],
+     [
+      "Le calendrier n'est pas précisé.",
+      "afp_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "travail",
+   "t": "Trois jours de carence pour tous en cas d'arrêt maladie",
+   "d": "Dans le secteur privé comme dans le public.",
+   "s": [
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p401",
+   "k": "carence",
+   "plus": {
+    "detail": [
+     [
+      "Il propose « trois jours de carence pour tous », dans le secteur privé comme dans le public : les trois premiers jours d'un arrêt maladie ne seraient pas indemnisés.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "social",
+   "t": "Réduire de 30 % le nombre d'allocataires du RSA",
+   "d": "Et suspendre automatiquement le RSA des délinquants condamnés.",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p402",
+   "k": "rsa",
+   "plus": {
+    "detail": [
+     [
+      "Il vise une baisse de 30 % du nombre d'allocataires du RSA.",
+      "ps_philippe_v1"
+     ],
+     [
+      "Il propose aussi « la suspension automatique du revenu de solidarité active (RSA) pour les délinquants condamnés ».",
+      "lcp_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "travail",
+   "t": "Privatiser France Travail",
+   "d": "L'agence publique pour l'emploi, ex-Pôle emploi ; les modalités ne sont pas précisées.",
+   "s": [
+    "afp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p403",
+   "k": "france_travail",
+   "plus": {
+    "detail": [
+     [
+      "Parmi les nouvelles mesures de son programme : « la privatisation de l'agence France Travail (ex-Pôle Emploi) ».",
+      "afp_philippe_v1"
+     ],
+     [
+      "Le détail (calendrier, missions) n'est pas précisé.",
+      "afp_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "securite",
+   "t": "Rétablir les peines plancher et créer 30 000 places de prison",
+   "d": "Des peines minimales obligatoires pour certains délits, et 30 000 places de prison supplémentaires.",
+   "s": [
+    "lcp_philippe_v1",
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p404",
+   "k": "peines",
+   "q": "sanctions",
+   "plus": {
+    "detail": [
+     [
+      "Il veut rétablir les « peines planchers » et créer « 30 000 places de prison supplémentaires ».",
+      "lcp_philippe_v1",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "securite",
+   "t": "Interdire aux magistrats de se syndiquer",
+   "d": "Une mesure de son programme du 18 novembre 2026.",
+   "s": [
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "s",
+   "id": "p405",
+   "k": "magistrats",
+   "plus": {
+    "detail": [
+     [
+      "Son programme prévoit d'interdire aux magistrats de se syndiquer.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "securite",
+   "t": "La vidéoprotection avec IA et une reconnaissance faciale encadrée",
+   "d": "Pour identifier les casseurs et les criminels ; la reconnaissance faciale serait « ciblée » et « strictement encadrée ».",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p406",
+   "k": "videoprotection",
+   "q": "police",
+   "plus": {
+    "detail": [
+     [
+      "Proposition n° 7 : « utiliser la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels » et « autoriser la reconnaissance faciale de façon ciblée et strictement encadrée ».",
+      "ps_philippe_v1"
+     ],
+     [
+      "Il veut aussi appliquer aux casseurs les mesures de prévention utilisées contre le terrorisme.",
+      "lcp_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "education",
+   "t": "Rendre les écoles autonomes et publier leurs évaluations",
+   "d": "Autonomie sur les horaires, l'organisation, la discipline, le recrutement et l'évaluation des personnels, et l'uniforme.",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p407",
+   "k": "autonomie_ecoles",
+   "plus": {
+    "detail": [
+     [
+      "Les écoles décideraient de leurs horaires, de leur organisation, de la discipline, du recrutement et de l'évaluation des personnels, et de l'uniforme ; leurs évaluations seraient publiées.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "education",
+   "t": "Moins d'élèves par classe en maternelle et en primaire",
+   "d": "Le nombre d'élèves visé n'est pas précisé.",
+   "s": [
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p408",
+   "k": "effectifs",
+   "q": "eleves_classe",
+   "plus": {
+    "detail": [
+     [
+      "Il veut réduire le nombre d'élèves par classe en maternelle et en primaire.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "education",
+   "t": "Recréer les écoles normales et reconnaître le métier d'AESH",
+   "d": "Pour former les enseignants ; les AESH accompagnent les élèves en situation de handicap.",
+   "s": [
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p409",
+   "k": "ecoles_normales",
+   "plus": {
+    "detail": [
+     [
+      "Il veut recréer les écoles normales pour former les enseignants, et reconnaître le métier d'AESH.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "etudes",
+   "t": "Laisser les universités choisir leur sélection",
+   "d": "Et fermer les formations où peu d'étudiants obtiennent leur diplôme ou trouvent un emploi ; elles ne sont pas encore désignées.",
+   "s": [
+    "ps_philippe_v1",
+    "lcp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "s",
+   "id": "p410",
+   "k": "selection_univ",
+   "q": "parcoursup",
+   "plus": {
+    "detail": [
+     [
+      "Proposition n° 76 : laisser les universités décider de leurs modes de sélection.",
+      "ps_philippe_v1",
+      "lcp_philippe_v1"
+     ],
+     [
+      "Il veut fermer les formations aux faibles taux de diplôme et d'insertion, sans dire pour l'heure lesquelles, et revaloriser les filières scientifiques.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "ecologie",
+   "t": "Huit réacteurs nucléaires de plus que les six déjà annoncés",
+   "d": "Soit 14 nouveaux réacteurs au total.",
+   "s": [
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p411",
+   "k": "nucleaire14",
+   "q": "nucleaire_enr",
+   "plus": {
+    "detail": [
+     [
+      "Il veut relancer le nucléaire avec huit réacteurs en plus des six déjà annoncés, soit 14 au total.",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "ecologie",
+   "t": "Supprimer l'objectif « zéro artificialisation nette »",
+   "d": "L'objectif fixé par la loi pour 2050.",
+   "s": [
+    "ps_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "s",
+   "id": "p412",
+   "k": "zan",
+   "q": "zan",
+   "plus": {
+    "detail": [
+     [
+      "Son programme prévoit de supprimer l'objectif de « zéro artificialisation nette ».",
+      "ps_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "philippe",
+   "th": "etat",
+   "t": "Réserver le statut de fonctionnaire aux postes régaliens et aux enseignants",
+   "d": "Le sort des autres agents publics n'est pas précisé.",
+   "s": [
+    "afp_philippe_v1"
+   ],
+   "aj": "2026-12-15",
+   "fin": "s",
+   "id": "p413",
+   "k": "statut",
+   "q": "fonctionnaires",
+   "plus": {
+    "detail": [
+     [
+      "Parmi les nouvelles mesures : « la limitation du statut de fonctionnaire aux postes régaliens et aux enseignants ».",
+      "afp_philippe_v1"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "attal",
+   "th": "retraites",
+   "t": "1 000 € versés à la naissance sur un compte épargne retraite",
+   "d": "Pour introduire une part de capitalisation dans les retraites ; le financement n'est pas précisé.",
+   "s": [
+    "afp_attal_projet"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p414",
+   "k": "compte_naissance",
+   "q": "capitalisation",
+   "plus": {
+    "detail": [
+     [
+      "Son clip de campagne imagine Camille, née en 2027 : « 1.000 euros à la naissance sur un compte épargne-retraite ».",
+      "afp_attal_projet"
+     ],
+     [
+      "Il propose d'introduire une part de capitalisation dans les retraites.",
+      "afp_attal_projet"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "attal",
+   "th": "education",
+   "t": "Apprendre à lire dès la maternelle",
+   "d": "Une mesure de son projet présenté le 2 décembre 2026.",
+   "s": [
+    "afp_attal_projet"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p415",
+   "k": "lecture_maternelle",
+   "plus": {
+    "detail": [
+     [
+      "Son projet prévoit l'apprentissage de la lecture dès la maternelle.",
+      "afp_attal_projet"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "attal",
+   "th": "logement",
+   "t": "Une banque nationale d'investissement pour le logement",
+   "d": "Pour faciliter l'accès à la propriété ; son fonctionnement n'est pas précisé.",
+   "s": [
+    "afp_attal_projet"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p416",
+   "k": "banque_logement",
+   "q": "loyers",
+   "plus": {
+    "detail": [
+     [
+      "Il propose une « banque nationale d'investissement pour le logement », pour faciliter l'accès à la propriété.",
+      "afp_attal_projet"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "le-pen",
+   "th": "retraites",
+   "t": "Une retraite par capitalisation obligatoire pour les actifs de moins de 52 ans",
+   "d": "Environ 500 € par an versés sur un compte pour chaque actif, sans prélèvement supplémentaire sur la paie, en redirigeant des contributions existantes.",
+   "s": [
+    "lcp_lepen_capi",
+    "ps_lepen_retraites"
+   ],
+   "aj": "2026-12-15",
+   "fin": "f",
+   "id": "p417",
+   "k": "capi_obligatoire",
+   "a": {
+    "v": 12,
+    "nature": "neutre",
+    "per": "an",
+    "h": "versés chaque année au fonds, par redéploiement de prélèvements existants"
+   },
+   "finTxt": "Le redéploiement du 1 % logement, de la contribution au Fnal et de la moitié des contributions à la formation professionnelle, et les quelque 20 milliards du Fonds de réserve pour les retraites",
+   "q": "capitalisation",
+   "plus": {
+    "detail": [
+     [
+      "Un « second pilier » obligatoire et universel, ouvert d'abord aux actifs de moins de 52 ans, salariés et fonctionnaires, sans prélèvement supplémentaire sur la paie.",
+      "ps_lepen_retraites",
+      "lcp_lepen_capi"
+     ],
+     [
+      "Environ 500 euros par an seraient versés sur le compte de chacun ; selon les chiffres cités par LCP, environ 81 000 euros sur une carrière complète, soit environ 340 euros de pension en plus par mois.",
+      "lcp_lepen_capi"
+     ],
+     [
+      "Le RN vise un fonds de « quasi 900 milliards d'euros en une génération ».",
+      "lcp_lepen_capi",
+      "ps_lepen_retraites"
+     ],
+     [
+      "Application prévue au 1er janvier 2028 en cas de victoire.",
+      "lcp_lepen_capi"
+     ]
+    ],
+    "fin_cand": [
+     [
+      "Environ 12 milliards d'euros par an, gérés par la Caisse des dépôts : le 1 % logement, la contribution au Fnal et la moitié des contributions à la formation professionnelle seraient redirigés ; s'y ajoutent environ 20 milliards d'euros déjà placés dans le Fonds de réserve pour les retraites.",
+      "lcp_lepen_capi"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "lisnard",
+   "th": "social",
+   "t": "Pouvoir choisir un assureur privé à la place de la Sécurité sociale",
+   "d": "Chacun choisirait entre la Caisse nationale avec une complémentaire, ou un assureur privé « dès le premier euro ».",
+   "s": [
+    "afp_lisnard_hdv"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p418",
+   "k": "secu_choix",
+   "q": "remboursement",
+   "plus": {
+    "detail": [
+     [
+      "Chaque assuré pourrait « rester à la Caisse nationale avec une complémentaire ou s'assurer auprès d'un assureur privé \"dès le premier euro\" », sur le modèle néerlandais (France 2, 10 décembre 2026).",
+      "afp_lisnard_hdv"
+     ],
+     [
+      "Il assure que la « garantie des soins » serait maintenue.",
+      "afp_lisnard_hdv"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "lisnard",
+   "th": "immigration",
+   "t": "Retirer la nationalité aux binationaux récemment naturalisés et délinquants",
+   "d": "Pour des « actes de délinquance graves et répétés », pas seulement des crimes.",
+   "s": [
+    "afp_lisnard_hdv"
+   ],
+   "aj": "2026-12-15",
+   "fin": "s",
+   "id": "p419",
+   "k": "decheance",
+   "plus": {
+    "detail": [
+     [
+      "Il défend « le retrait de la nationalité française aux binationaux qui viennent de l'obtenir » et commettent « des actes de délinquance graves et répétés ».",
+      "afp_lisnard_hdv"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "lisnard",
+   "th": "retraites",
+   "t": "Désindexer en partie et provisoirement les pensions au-dessus de 2 200 €",
+   "d": "Elles augmenteraient moins vite que les prix pendant un temps ; le montant de l'économie n'est pas précisé.",
+   "s": [
+    "afp_lisnard_hdv"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p420",
+   "k": "pensions_desindex",
+   "plus": {
+    "detail": [
+     [
+      "Il propose « une désindexation partielle et provisoire » des pensions « au-dessus de 2.200 euros ».",
+      "afp_lisnard_hdv"
+     ],
+     [
+      "Il refuse en revanche de supprimer l'abattement fiscal de 10 % des retraités, qu'il qualifie d'« impôt en plus ».",
+      "afp_lisnard_hdv"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "lisnard",
+   "th": "etat",
+   "t": "Supprimer 450 000 postes d'agents publics",
+   "d": "Pour revenir aux effectifs de l'époque de François Hollande ; il chiffre l'économie à 30 milliards d'euros par an.",
+   "s": [
+    "afp_lisnard_hdv"
+   ],
+   "aj": "2026-12-15",
+   "fin": "c",
+   "id": "p421",
+   "k": "postes_450k",
+   "a": {
+    "v": 30,
+    "nature": "economie",
+    "per": "an",
+    "h": "en année pleine, montant annoncé"
+   },
+   "q": "fonctionnaires",
+   "plus": {
+    "detail": [
+     [
+      "Il veut « supprimer 450.000 postes d'agents publics », pour revenir aux effectifs de l'époque de François Hollande, en s'appuyant sur l'IA pour réduire la paperasse.",
+      "afp_lisnard_hdv"
+     ]
+    ],
+    "fin_cand": [
+     [
+      "Il chiffre l'économie à « presque un point de PIB », soit « 30 milliards d'euros » en année pleine.",
+      "afp_lisnard_hdv"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
+  },
+  {
+   "c": "lisnard",
+   "th": "securite",
+   "t": "Louer provisoirement des places de prison à l'étranger",
+   "d": "Par un accord avec un pays qui a des places libres ; il veut aussi des établissements pour les primo-délinquants.",
+   "s": [
+    "afp_lisnard_hdv"
+   ],
+   "aj": "2026-12-15",
+   "fin": "n",
+   "id": "p422",
+   "k": "prisons_etranger",
+   "q": "sanctions",
+   "plus": {
+    "detail": [
+     [
+      "Il propose, « de façon provisoire », un « accord avec un pays » qui dispose de places de prison libres.",
+      "afp_lisnard_hdv"
+     ],
+     [
+      "Il veut aussi des établissements pour les primo-délinquants, et des avantages fiscaux pour les maires qui accueillent une prison.",
+      "afp_lisnard_hdv"
+     ]
+    ],
+    "maj": "2026-12-15"
+   }
   }
  ],
  "sources": {
@@ -18741,13 +18901,6 @@
    "d": "2026-10-05",
    "type": "presse",
    "u": "https://www.europe1.fr/taxonomy/term/626"
-  },
-  "bio_roussel_pcf": {
-   "t": "Fabien Roussel, secrétaire national",
-   "p": "Parti communiste français",
-   "d": "2026-10-03",
-   "type": "officiel",
-   "u": "https://www.pcf.fr/bio_sg"
   },
   "bio_ruffin_europe1": {
    "t": "Amiens : François Ruffin remet son César du meilleur documentaire aux ouvriers de Whirlpool",
@@ -21950,10 +22103,10 @@
   },
   "sudradio_clermont": {
    "t": "À Clermont-Ferrand, Mélenchon fait salle comble pour dénoncer « l'ignominie » Parcoursup",
-   "p": "Sud Radio (AFP)",
+   "p": "La Gazette France (dépêche AFP)",
    "d": "2026-10-11",
    "type": "presse",
-   "u": "https://www.sudradio.fr/societe/a-clermont-ferrand-melenchon-fait-salle-comble-pour-denoncer-lignominie-parcoursup"
+   "u": "https://www.lagazettefrance.fr/article/a-clermont-ferrand-melenchon-fait-salle-comble-pour-denoncer-l-ignominie-parcoursup"
   },
   "sudradio_6e_2017": {
    "t": "Mélenchon : une VIe République pour « mettre fin à la monarchie présidentielle »",
@@ -22608,10 +22761,10 @@
   },
   "sudradio_philippe_hdv": {
    "t": "À « L'Heure de vérité », Philippe ébauche une France « à nouveau commandée et gouvernée »",
-   "p": "Sud Radio (dépêche AFP)",
+   "p": "La Gazette France (dépêche AFP)",
    "d": "2026-10-08",
    "type": "presse",
-   "u": "https://www.sudradio.fr/societe/a-lheure-de-verite-philippe-ebauche-une-france-a-nouveau-commandee-et-gouvernee"
+   "u": "https://www.lagazettefrance.fr/article/a-l-heure-de-verite-philippe-ebauche-une-france-a-nouveau-commandee-et-gouvernee"
   },
   "lcp_philippe_alloc": {
    "t": "Allocations familiales : Édouard Philippe propose 350 euros dès le premier enfant",
@@ -23263,6 +23416,160 @@
    "d": "2018-11-06",
    "type": "presse",
    "u": "https://www.publicsenat.fr/actualites/non-classe/place-publique-un-nouveau-parti-dans-un-paysage-deja-tres-emiette-a-gauche-135149"
+  },
+  "bio_roussel_cde": {
+   "t": "Fabien Roussel",
+   "p": "Les Rencontres économiques d'Aix (Cercle des économistes)",
+   "d": "2020",
+   "type": "presse",
+   "u": "https://www.lesrencontreseconomiques.fr/2020/en/speakers/fabien-roussel/"
+  },
+  "bio_roussel_sud": {
+   "t": "La biographie et le CV de Fabien Roussel",
+   "p": "Sud Radio",
+   "d": "2026",
+   "type": "presse",
+   "u": "https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel"
+  },
+  "ps_philippe_v1": {
+   "t": "Capitalisation, suppression de 250.000 postes de fonctionnaires… Edouard Philippe présente son projet « massif et sérieux »",
+   "p": "Public Sénat",
+   "d": "2026-11-18",
+   "type": "presse",
+   "u": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et"
+  },
+  "lcp_philippe_v1": {
+   "t": "Présidentielle 2027: Édouard Philippe promet « des réformes radicales » pour relancer sa campagne, loin des discussions sur la primaire",
+   "p": "LCP",
+   "d": "2026-11-18",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa"
+  },
+  "afp_philippe_v1": {
+   "t": "Présidentielle : en recul dans les sondages, Philippe mise sur un projet « radical » et « sérieux »",
+   "p": "La Gazette France (dépêche AFP)",
+   "d": "2026-11-18",
+   "type": "presse",
+   "u": "https://www.lagazettefrance.fr/article/presidentielle-en-recul-dans-les-sondages-philippe-mise-sur-un-projet-radical-et-serieux"
+  },
+  "lcp_attal_projet": {
+   "t": "« Jusqu'à Noël pour décider » : Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
+   "p": "LCP",
+   "d": "2026-12-02",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+  },
+  "afp_attal_projet": {
+   "t": "Présidentielle : Attal veut donner « un temps d'avance » à la France et justifie les raisons de sa candidature",
+   "p": "La Gazette France (dépêche AFP)",
+   "d": "2026-12-02",
+   "type": "presse",
+   "u": "https://www.lagazettefrance.fr/article/presidentielle-2027-les-dilemmes-de-gabriel-attal"
+  },
+  "pp_attal_programme": {
+   "t": "Salaire net en hausse, dépenses sociales sous pression : ce que le programme Attal pourrait changer pour les Français",
+   "p": "Parlons Politique",
+   "d": "2026-12",
+   "type": "presse",
+   "u": "https://www.parlons-politique.fr/elections/salaire-net-en-hausse-depenses-sociales-sous-pression-ce-que-le-programme-attal-pourrait-changer-pour-les-francais_32365/"
+  },
+  "ps_lepen_retraites": {
+   "t": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+   "p": "Public Sénat",
+   "d": "2026-11-17",
+   "type": "presse",
+   "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+  },
+  "lcp_lepen_capi": {
+   "t": "Réforme des retraites: c'est quoi la capitalisation obligatoire que Marine Le Pen veut mettre en place?",
+   "p": "LCP",
+   "d": "2026-11-17",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut"
+  },
+  "euronews_cassation": {
+   "t": "Le pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars prochain",
+   "p": "Euronews",
+   "d": "2026-12-10",
+   "type": "presse",
+   "u": "https://fr.euronews.com/2026/12/10/le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain"
+  },
+  "lcp_cassation_1211": {
+   "t": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+   "p": "LCP",
+   "d": "2026-12-11",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour"
+  },
+  "afp_lisnard_hdv": {
+   "t": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+   "p": "La Gazette France (dépêche AFP)",
+   "d": "2026-12-10",
+   "type": "presse",
+   "u": "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme"
+  },
+  "pp_lisnard_primaire": {
+   "t": "Sans accord sur une primaire à droite, les électeurs risquent de voir les candidatures se disperser en 2027",
+   "p": "Parlons Politique",
+   "d": "2026-12-13",
+   "type": "presse",
+   "u": "https://www.parlons-politique.fr/elections/sans-accord-sur-une-primaire-a-droite-les-electeurs-risquent-de-voir-les-candidatures-se-disperser-en-2027_33026/"
+  },
+  "ps_187_debat": {
+   "t": "Débat entre les candidats de la droite et du centre : vers un ticket Lisnard/ Retailleau ?",
+   "p": "Public Sénat",
+   "d": "2026-12-07",
+   "type": "presse",
+   "u": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau"
+  },
+  "lcp_primaire_1118": {
+   "t": "Présidentielle 2027: Entre Gabriel Attal, Bruno Retailleau et David Lisnard, une primaire se profile malgré le refus d'Edouard Philippe",
+   "p": "LCP",
+   "d": "2026-11-18",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-entre-gabriel-attal-bruno-retailleau-et-david-lisnard-une-primaire"
+  },
+  "lcp_villepin_officiel": {
+   "t": "Présidentielle 2027: Dominique de Villepin officiellement candidat à l'Elysée",
+   "p": "LCP",
+   "d": "2026-11-20",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372"
+  },
+  "lcp_ecolos_accord": {
+   "t": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%",
+   "p": "LCP",
+   "d": "2026-12-13",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
+  },
+  "ps_ecolos_accord": {
+   "t": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+   "p": "Public Sénat",
+   "d": "2026-12-13",
+   "type": "presse",
+   "u": "https://publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+  },
+  "ipsos_eef_v4": {
+   "t": "Enquête électorale française 2026, vague 4 (rapport complet)",
+   "p": "Ipsos bva-CESI pour le Cevipof, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
+   "d": "2026-12",
+   "type": "sondage",
+   "u": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+  },
+  "ifop_v8": {
+   "t": "Baromètre de l'élection présidentielle, vague 8 (résultats)",
+   "p": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
+   "d": "2026-12-01",
+   "type": "sondage",
+   "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/122961-Resultats-ensemble-Presidentielle-01-dec-2026.pdf"
+  },
+  "te_toluna10": {
+   "t": "Présidentielle 2027 : David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour et avec Marine Le Pen au second selon un nouveau sondage",
+   "p": "Toute l'Europe",
+   "d": "2026-12-07",
+   "type": "presse",
+   "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/"
   }
  },
  "presse": [
@@ -23406,8 +23713,7 @@
     "le-pen",
     "melenchon",
     "philippe",
-    "retailleau",
-    "tondelier"
+    "retailleau"
    ],
    "txt": "École : salaires des enseignants, effectifs, discipline, ce que proposent les candidats"
   },
@@ -23842,8 +24148,7 @@
     "le-pen",
     "melenchon",
     "retailleau",
-    "roussel",
-    "tondelier"
+    "roussel"
    ],
    "txt": "Parcoursup : suppression, remplacement ou réforme, ce que proposent les candidats"
   },
@@ -23858,9 +24163,7 @@
    "d": "2026-10-26",
    "s": "orange_tondelier_retrait",
    "k": "campagne",
-   "c": [
-    "tondelier"
-   ],
+   "c": [],
    "txt": "Marine Tondelier évoque la possibilité de retirer sa candidature, en regrettant l'absence d'union de la gauche"
   },
   {
@@ -24050,9 +24353,374 @@
     "retailleau"
    ],
    "txt": "Débat sur TF1 et LCI, « Quelle société pour demain ? », avec cinq candidats ; Édouard Philippe a décliné"
+  },
+  {
+   "d": "2026-11-17",
+   "s": "ps_lepen_retraites",
+   "k": "programme",
+   "c": [
+    "le-pen"
+   ],
+   "txt": "Marine Le Pen présente sa réforme des retraites : un départ entre 60 et 62 ans et une capitalisation obligatoire"
+  },
+  {
+   "d": "2026-11-18",
+   "s": "lcp_philippe_v1",
+   "k": "programme",
+   "c": [
+    "philippe"
+   ],
+   "txt": "Édouard Philippe publie le « volume 1 » de son programme : 142 propositions"
+  },
+  {
+   "d": "2026-11-18",
+   "s": "lcp_primaire_1118",
+   "k": "campagne",
+   "c": [
+    "attal",
+    "lisnard",
+    "retailleau"
+   ],
+   "txt": "Les équipes de Gabriel Attal, Bruno Retailleau et David Lisnard arrêtent des dates en janvier pour une primaire, qu'Édouard Philippe refuse"
+  },
+  {
+   "d": "2026-11-20",
+   "s": "lcp_villepin_officiel",
+   "k": "campagne",
+   "c": [
+    "villepin"
+   ],
+   "txt": "Dominique de Villepin officialise sa candidature"
+  },
+  {
+   "d": "2026-12-01",
+   "s": "ifop_v8",
+   "k": "sondage",
+   "c": [],
+   "txt": "Baromètre Ifop-Fiducial, vague 8 : sept hypothèses de premier tour et six duels testés"
+  },
+  {
+   "d": "2026-12-02",
+   "s": "lcp_attal_projet",
+   "k": "programme",
+   "c": [
+    "attal"
+   ],
+   "txt": "Gabriel Attal présente son projet présidentiel : 74 engagements"
+  },
+  {
+   "d": "2026-12-06",
+   "s": "te_toluna10",
+   "k": "sondage",
+   "c": [],
+   "txt": "Toluna Harris Interactive pour M6, RTL et L'Express : Marine Le Pen entre 31 et 33 %, Jean-Luc Mélenchon entre 17 et 18 %, David Lisnard entre 16 et 18 % selon les hypothèses ; au second tour, Marine Le Pen et David Lisnard à égalité"
+  },
+  {
+   "d": "2026-12-07",
+   "s": "ps_187_debat",
+   "k": "campagne",
+   "c": [
+    "attal",
+    "lisnard",
+    "philippe",
+    "retailleau"
+   ],
+   "txt": "187 parlementaires proposent un débat le 12 janvier entre les candidats de la droite et du centre ; Gabriel Attal, Édouard Philippe et Bruno Retailleau acceptent"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "afp_lisnard_hdv",
+   "k": "programme",
+   "c": [
+    "lisnard"
+   ],
+   "txt": "David Lisnard précise son programme : contrat de travail unique, Sécurité sociale ouverte au privé, fin de la carte scolaire"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "euronews_cassation",
+   "k": "campagne",
+   "c": [
+    "le-pen"
+   ],
+   "txt": "Selon la Cour de cassation, le pourvoi de Marine Le Pen « devrait » être examiné le 4 mars 2027"
+  },
+  {
+   "d": "2026-12-13",
+   "s": "ps_ecolos_accord",
+   "k": "campagne",
+   "c": [
+    "melenchon"
+   ],
+   "txt": "Les adhérents des Écologistes approuvent à 67 % l'accord avec LFI : Marine Tondelier renonce à sa candidature au profit de Jean-Luc Mélenchon"
+  },
+  {
+   "d": "2026-12-13",
+   "s": "pp_lisnard_primaire",
+   "k": "campagne",
+   "c": [
+    "lisnard"
+   ],
+   "txt": "David Lisnard juge une primaire de la droite et du centre « moins probable » « à chaque jour qui passe »"
   }
  ],
  "sondages": [
+  {
+   "id": "ipsos-eef-v4",
+   "inst": "Ipsos bva-CESI",
+   "pour": "le Cevipof, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
+   "terrain": "26 novembre au 3 décembre 2026",
+   "d": "2026-12",
+   "n": 12490,
+   "s": [
+    "ipsos_eef_v4"
+   ],
+   "hyp": "Hypothèse avec Gabriel Attal, Édouard Philippe, David Lisnard et Bruno Retailleau ; enquête réalisée avant le retrait de Marine Tondelier",
+   "scores": {
+    "le-pen": 29.5,
+    "melenchon": 17.5,
+    "lisnard": 13.5,
+    "glucksmann": 11,
+    "philippe": 7.5,
+    "attal": 3,
+    "retailleau": 3,
+    "zemmour": 3,
+    "villepin": 2.5,
+    "roussel": 2,
+    "dupont-aignan": 2,
+    "riner": 1.5,
+    "polony": 1,
+    "arthaud": 0.5
+   },
+   "autres": [
+    [
+     "Marine Tondelier",
+     2.5
+    ]
+   ],
+   "hyps": [
+    {
+     "hyp": "Hypothèse avec Édouard Philippe et David Lisnard",
+     "scores": {
+      "le-pen": 30,
+      "melenchon": 17.5,
+      "lisnard": 15.5,
+      "glucksmann": 12,
+      "philippe": 9.5,
+      "zemmour": 3,
+      "villepin": 3,
+      "roussel": 2,
+      "dupont-aignan": 2,
+      "riner": 2,
+      "arthaud": 0.5
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
+    },
+    {
+     "hyp": "Hypothèse avec Gabriel Attal et David Lisnard",
+     "scores": {
+      "le-pen": 30.5,
+      "melenchon": 17.5,
+      "lisnard": 17,
+      "glucksmann": 13,
+      "attal": 6,
+      "villepin": 3.5,
+      "zemmour": 3,
+      "roussel": 2,
+      "dupont-aignan": 2,
+      "riner": 2,
+      "arthaud": 0.5
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
+    },
+    {
+     "hyp": "Hypothèse avec Édouard Philippe et Bruno Retailleau",
+     "scores": {
+      "le-pen": 33.5,
+      "melenchon": 17.5,
+      "glucksmann": 13,
+      "philippe": 12,
+      "retailleau": 7,
+      "zemmour": 3.5,
+      "villepin": 3.5,
+      "riner": 2.5,
+      "dupont-aignan": 2,
+      "roussel": 2,
+      "arthaud": 0.5
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
+    },
+    {
+     "hyp": "Hypothèse avec Gabriel Attal et Bruno Retailleau",
+     "scores": {
+      "le-pen": 34,
+      "melenchon": 17.5,
+      "glucksmann": 14,
+      "retailleau": 9,
+      "attal": 7.5,
+      "villepin": 4,
+      "zemmour": 3.5,
+      "riner": 3,
+      "dupont-aignan": 2,
+      "roussel": 2,
+      "arthaud": 0.5
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ifop-v8",
+   "inst": "Ifop-Fiducial",
+   "pour": "LCI, Le Figaro et Sud Radio",
+   "terrain": "27 au 30 novembre 2026",
+   "d": "2026-12-01",
+   "n": 1694,
+   "s": [
+    "ifop_v8"
+   ],
+   "hyp": "Hypothèse « offre élargie », avec Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; enquête réalisée avant le retrait de Marine Tondelier",
+   "scores": {
+    "arthaud": 0.5,
+    "melenchon": 17,
+    "roussel": 1.5,
+    "glucksmann": 8,
+    "attal": 3,
+    "philippe": 8,
+    "villepin": 2,
+    "retailleau": 3,
+    "lisnard": 15,
+    "dupont-aignan": 1.5,
+    "le-pen": 34,
+    "zemmour": 2,
+    "polony": 1,
+    "riner": 1.5
+   },
+   "autres": [
+    [
+     "Marine Tondelier",
+     2
+    ]
+   ],
+   "hyps": [
+    {
+     "hyp": "Hypothèse avec quatre candidats de la droite et du centre",
+     "scores": {
+      "arthaud": 0.5,
+      "melenchon": 17.5,
+      "roussel": 2,
+      "glucksmann": 8,
+      "attal": 3.5,
+      "philippe": 8,
+      "villepin": 2,
+      "retailleau": 3,
+      "lisnard": 15,
+      "dupont-aignan": 1.5,
+      "le-pen": 35,
+      "zemmour": 2
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       2
+      ]
+     ]
+    },
+    {
+     "hyp": "Hypothèse avec Édouard Philippe et David Lisnard",
+     "scores": {
+      "arthaud": 0.5,
+      "melenchon": 17.5,
+      "roussel": 2,
+      "glucksmann": 9.5,
+      "philippe": 10,
+      "villepin": 2,
+      "lisnard": 16.5,
+      "dupont-aignan": 1.5,
+      "le-pen": 36,
+      "zemmour": 2
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       2.5
+      ]
+     ]
+    },
+    {
+     "hyp": "Hypothèse : Gabriel Attal candidat unique de la droite et du centre",
+     "scores": {
+      "arthaud": 1.5,
+      "melenchon": 20,
+      "roussel": 3.5,
+      "glucksmann": 16,
+      "attal": 13,
+      "dupont-aignan": 3,
+      "le-pen": 39,
+      "zemmour": 4
+     }
+    },
+    {
+     "hyp": "Hypothèse : Édouard Philippe candidat unique de la droite et du centre",
+     "scores": {
+      "arthaud": 1,
+      "melenchon": 20,
+      "roussel": 3,
+      "glucksmann": 13,
+      "philippe": 19,
+      "dupont-aignan": 3.5,
+      "le-pen": 36,
+      "zemmour": 4.5
+     }
+    },
+    {
+     "hyp": "Hypothèse : Bruno Retailleau candidat unique de la droite et du centre",
+     "scores": {
+      "arthaud": 1,
+      "melenchon": 21,
+      "roussel": 3.5,
+      "glucksmann": 17,
+      "retailleau": 13,
+      "dupont-aignan": 3.5,
+      "le-pen": 37,
+      "zemmour": 4
+     }
+    },
+    {
+     "hyp": "Hypothèse : David Lisnard candidat unique de la droite et du centre",
+     "scores": {
+      "arthaud": 1,
+      "melenchon": 20,
+      "roussel": 3,
+      "glucksmann": 14,
+      "lisnard": 22,
+      "dupont-aignan": 2.5,
+      "le-pen": 34,
+      "zemmour": 3.5
+     }
+    }
+   ]
+  },
   {
    "id": "harris-v9",
    "inst": "Toluna Harris Interactive",
@@ -24068,7 +24736,6 @@
     "arthaud": 1,
     "melenchon": 19,
     "roussel": 1,
-    "tondelier": 2,
     "glucksmann": 11,
     "philippe": 12,
     "villepin": 2,
@@ -24085,7 +24752,6 @@
       "arthaud": 1,
       "melenchon": 19,
       "roussel": 1,
-      "tondelier": 2,
       "glucksmann": 12,
       "attal": 9,
       "villepin": 2,
@@ -24094,7 +24760,13 @@
       "dupont-aignan": 1,
       "le-pen": 35,
       "zemmour": 3
-     }
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       2
+      ]
+     ]
     },
     {
      "hyp": "Hypothèse 3 : Gabriel Attal et Édouard Philippe candidats",
@@ -24102,7 +24774,6 @@
       "arthaud": 1,
       "melenchon": 18,
       "roussel": 2,
-      "tondelier": 2,
       "glucksmann": 11,
       "attal": 6,
       "philippe": 11,
@@ -24110,7 +24781,13 @@
       "dupont-aignan": 2,
       "le-pen": 36,
       "zemmour": 4
-     }
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       2
+      ]
+     ]
     },
     {
      "hyp": "Hypothèse 4 : Édouard Philippe seul candidat du centre",
@@ -24118,14 +24795,19 @@
       "arthaud": 1,
       "melenchon": 19,
       "roussel": 2,
-      "tondelier": 2,
       "glucksmann": 12,
       "philippe": 14,
       "retailleau": 8,
       "dupont-aignan": 2,
       "le-pen": 36,
       "zemmour": 4
-     }
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       2
+      ]
+     ]
     },
     {
      "hyp": "Hypothèse 5 : Gabriel Attal seul candidat du centre",
@@ -24133,15 +24815,26 @@
       "arthaud": 1,
       "melenchon": 19,
       "roussel": 2,
-      "tondelier": 3,
       "glucksmann": 13,
       "attal": 10,
       "retailleau": 10,
       "dupont-aignan": 2,
       "le-pen": 36,
       "zemmour": 4
-     }
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
     }
+   ],
+   "autres": [
+    [
+     "Marine Tondelier",
+     2
+    ]
    ]
   },
   {
@@ -24159,7 +24852,6 @@
     "arthaud": 0.5,
     "melenchon": 18,
     "roussel": 2,
-    "tondelier": 3,
     "glucksmann": 10,
     "attal": 5,
     "philippe": 9.5,
@@ -24176,7 +24868,6 @@
       "arthaud": 0.5,
       "melenchon": 17.5,
       "roussel": 2,
-      "tondelier": 3,
       "glucksmann": 13,
       "attal": 9,
       "retailleau": 5,
@@ -24184,7 +24875,13 @@
       "dupont-aignan": 2,
       "le-pen": 36,
       "zemmour": 4.5
-     }
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
     },
     {
      "hyp": "Hypothèse 3 : Édouard Philippe seul candidat du centre, Bruno Retailleau seul candidat de droite",
@@ -24192,14 +24889,19 @@
       "arthaud": 1,
       "melenchon": 17.5,
       "roussel": 1.5,
-      "tondelier": 3.5,
       "glucksmann": 11.5,
       "philippe": 15,
       "retailleau": 7,
       "dupont-aignan": 2,
       "le-pen": 37,
       "zemmour": 4
-     }
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3.5
+      ]
+     ]
     },
     {
      "hyp": "Hypothèse 4 : Édouard Philippe seul candidat du centre, David Lisnard seul candidat de droite",
@@ -24207,255 +24909,34 @@
       "arthaud": 0.5,
       "melenchon": 17.5,
       "roussel": 2,
-      "tondelier": 3,
       "glucksmann": 11,
       "philippe": 15,
       "lisnard": 9,
       "dupont-aignan": 2,
       "le-pen": 36,
       "zemmour": 4
-     }
-    }
-   ]
-  },
-  {
-   "id": "harris-v8",
-   "inst": "Toluna Harris Interactive",
-   "pour": "M6 et RTL",
-   "terrain": "19 au 21 octobre 2026",
-   "d": "2026-10-23",
-   "n": 2094,
-   "hyp": "Hypothèse 1 : Édouard Philippe, Dominique de Villepin et David Lisnard candidats",
-   "s": [
-    "toluna_v8"
-   ],
-   "scores": {
-    "arthaud": 1,
-    "melenchon": 17,
-    "roussel": 2,
-    "tondelier": 2,
-    "glucksmann": 12,
-    "philippe": 15,
-    "villepin": 1,
-    "lisnard": 7,
-    "retailleau": 4,
-    "dupont-aignan": 1,
-    "le-pen": 33,
-    "zemmour": 5
-   },
-   "hyps": [
-    {
-     "hyp": "Hypothèse 2 : Gabriel Attal, Dominique de Villepin et David Lisnard candidats",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 17,
-      "roussel": 2,
-      "tondelier": 2,
-      "glucksmann": 14,
-      "attal": 10,
-      "villepin": 2,
-      "lisnard": 8,
-      "retailleau": 5,
-      "dupont-aignan": 1,
-      "le-pen": 33,
-      "zemmour": 5
-     }
-    },
-    {
-     "hyp": "Hypothèse 3 : Gabriel Attal et Édouard Philippe candidats",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 17,
-      "roussel": 1,
-      "tondelier": 2,
-      "glucksmann": 12,
-      "attal": 5,
-      "philippe": 13,
-      "retailleau": 6,
-      "dupont-aignan": 2,
-      "le-pen": 35,
-      "zemmour": 6
-     }
-    },
-    {
-     "hyp": "Hypothèse 4 : Édouard Philippe seul candidat du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 17,
-      "roussel": 2,
-      "tondelier": 2,
-      "glucksmann": 13,
-      "philippe": 16,
-      "retailleau": 7,
-      "dupont-aignan": 2,
-      "le-pen": 35,
-      "zemmour": 5
-     }
-    },
-    {
-     "hyp": "Hypothèse 5 : Gabriel Attal seul candidat du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 19,
-      "roussel": 2,
-      "tondelier": 2,
-      "glucksmann": 13,
-      "attal": 11,
-      "retailleau": 9,
-      "dupont-aignan": 2,
-      "le-pen": 35,
-      "zemmour": 6
-     }
-    }
-   ]
-  },
-  {
-   "id": "ifop-v7",
-   "inst": "Ifop-Fiducial",
-   "pour": "LCI, Le Figaro et Sud Radio",
-   "terrain": "17 au 19 octobre 2026",
-   "d": "2026-10-20",
-   "n": 1928,
-   "hyp": "Hypothèse 1 : Gabriel Attal et Édouard Philippe candidats",
-   "s": [
-    "ifop_baro_v7"
-   ],
-   "scores": {
-    "arthaud": 0.5,
-    "melenchon": 16.5,
-    "roussel": 3,
-    "tondelier": 3,
-    "glucksmann": 13.5,
-    "attal": 5,
-    "philippe": 12,
-    "retailleau": 5,
-    "dupont-aignan": 2,
-    "le-pen": 36,
-    "zemmour": 3.5
-   },
-   "hyps": [
-    {
-     "hyp": "Hypothèse 2 : Édouard Philippe seul candidat du centre",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 16.5,
-      "roussel": 2.5,
-      "tondelier": 3,
-      "glucksmann": 14,
-      "philippe": 15,
-      "retailleau": 7.5,
-      "dupont-aignan": 1.5,
-      "le-pen": 36,
-      "zemmour": 3.5
-     }
-    },
-    {
-     "hyp": "Hypothèse 3 : Gabriel Attal seul candidat du centre",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 16,
-      "roussel": 2,
-      "tondelier": 3,
-      "glucksmann": 16,
-      "attal": 13,
-      "retailleau": 7,
-      "dupont-aignan": 1.5,
-      "le-pen": 38,
-      "zemmour": 3
-     }
-    },
-    {
-     "hyp": "Hypothèse 4 : Jean-Luc Mélenchon et Raphaël Glucksmann seuls candidats de gauche",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 18,
-      "glucksmann": 16,
-      "philippe": 16,
-      "retailleau": 6.5,
-      "dupont-aignan": 2.5,
-      "le-pen": 37,
-      "zemmour": 3.5
-     }
-    },
-    {
-     "hyp": "Hypothèse 5 : Jean-Luc Mélenchon et François Hollande seuls candidats de gauche (François Hollande n'est pas candidat déclaré)",
+     },
      "autres": [
       [
-       "François Hollande",
-       10
+       "Marine Tondelier",
+       3
       ]
-     ],
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 20,
-      "attal": 6.5,
-      "philippe": 14,
-      "retailleau": 6,
-      "dupont-aignan": 2,
-      "le-pen": 38,
-      "zemmour": 3
-     }
-    },
-    {
-     "hyp": "Hypothèse 6 : François Ruffin, Dominique de Villepin et David Lisnard candidats",
-     "scores": {
-      "melenchon": 15,
-      "roussel": 2,
-      "ruffin": 1.5,
-      "tondelier": 2.5,
-      "glucksmann": 12,
-      "attal": 4,
-      "philippe": 12,
-      "villepin": 1.5,
-      "retailleau": 5.5,
-      "lisnard": 5.5,
-      "dupont-aignan": 1.5,
-      "le-pen": 34,
-      "zemmour": 3
-     }
-    },
-    {
-     "hyp": "Hypothèse 7 : David Lisnard seul candidat de droite",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 15.5,
-      "roussel": 2,
-      "tondelier": 3,
-      "glucksmann": 13,
-      "attal": 5,
-      "philippe": 13,
-      "lisnard": 7,
-      "dupont-aignan": 2,
-      "le-pen": 36,
-      "zemmour": 3
-     }
-    },
-    {
-     "hyp": "Hypothèse 8 : François Ruffin et Natacha Polony candidats",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 15,
-      "roussel": 2,
-      "ruffin": 2,
-      "tondelier": 3,
-      "glucksmann": 12,
-      "attal": 6,
-      "philippe": 12,
-      "retailleau": 6,
-      "dupont-aignan": 2,
-      "le-pen": 35,
-      "zemmour": 3.5,
-      "polony": 1
-     }
+     ]
     }
+   ],
+   "autres": [
+    [
+     "Marine Tondelier",
+     3
+    ]
    ]
   }
  ],
  "duels": {
-  "inst": "Toluna Harris Interactive pour M6 et RTL",
-  "terrain": "3 au 5 novembre 2026",
-  "n": 2101,
-  "s": "toluna_v9",
+  "inst": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
+  "terrain": "27 au 30 novembre 2026",
+  "n": 1694,
+  "s": "ifop_v8",
   "list": [
    [
     "le-pen",
@@ -24465,15 +24946,33 @@
    ],
    [
     "le-pen",
-    60,
+    59,
     "glucksmann",
+    41
+   ],
+   [
+    "le-pen",
+    60,
+    "attal",
     40
    ],
    [
     "le-pen",
-    58,
+    57,
     "philippe",
-    42
+    43
+   ],
+   [
+    "le-pen",
+    61,
+    "retailleau",
+    39
+   ],
+   [
+    "le-pen",
+    53,
+    "lisnard",
+    47
    ]
   ]
  },
@@ -24572,13 +25071,6 @@
       "v": 1700,
       "label": "1 700 € net",
       "s": "orange_ruffin"
-     },
-     {
-      "c": "tondelier",
-      "v": 2000,
-      "hollow": true,
-      "label": "2 000 € brut",
-      "s": "lci_tondelier"
      }
     ],
     "note": "Point plein : montant net, ce que l'on touche. Point creux : montant brut, avant cotisations."
@@ -24587,24 +25079,16 @@
  },
  "agenda": [
   [
-   "2026-11-16",
-   "Débat sur TF1 et LCI, « Quelle société pour demain ? », avec Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Jean-Luc Mélenchon et Bruno Retailleau"
-  ],
-  [
-   "2026-11-17",
-   "Marine Le Pen présente sa réforme des retraites ; les équipes de Gabriel Attal, Bruno Retailleau et David Lisnard se réunissent pour fixer une date de primaire"
-  ],
-  [
-   "2026-12-13",
-   "Les adhérents des Écologistes décident s'ils gardent Marine Tondelier comme candidate (vote du 10 au 13 décembre)"
-  ],
-  [
-   "2026-12-14",
-   "L'Assemblée nationale examine le projet de loi qui encadre l'enseignement supérieur privé (semaine du 14 décembre)"
-  ],
-  [
    "2026-12-16",
-   "La Cour de cassation examine les questions de constitutionnalité posées par la défense de Marine Le Pen"
+   "La Cour de cassation examine les questions de constitutionnalité posées par la défense de Marine Le Pen et de ses coprévenus"
+  ],
+  [
+   "2027-01-12",
+   "Débat proposé par 187 parlementaires entre les candidats de la droite et du centre, accepté par Gabriel Attal, Édouard Philippe et Bruno Retailleau"
+  ],
+  [
+   "2027-03-04",
+   "Date prévue pour l'examen du pourvoi de Marine Le Pen, si les questions de constitutionnalité ne sont pas transmises au Conseil constitutionnel"
   ],
   [
    "2027-03",
@@ -25278,8 +25762,7 @@
        "big": "62 ans",
        "c": [
         "le-pen",
-        "melenchon",
-        "tondelier"
+        "melenchon"
        ]
       },
       {
@@ -25312,10 +25795,12 @@
       "p112",
       "p128",
       "p294",
-      "p334",
       "p341",
       "p384",
-      "p388"
+      "p388",
+      "p414",
+      "p417",
+      "p420"
      ]
     }
    }
@@ -25758,8 +26243,8 @@
         "attal",
         "glucksmann",
         "melenchon",
-        "roussel",
-        "tondelier"
+        "philippe",
+        "roussel"
        ]
       },
       {
@@ -25770,8 +26255,7 @@
         "cazeneuve",
         "glucksmann",
         "lisnard",
-        "philippe",
-        "tondelier"
+        "philippe"
        ]
       },
       {
@@ -25783,7 +26267,7 @@
        ]
       }
      ],
-     "aussi": "Et aussi : repas gratuits, écoles rénovées, fin de la carte scolaire, chèque-éducation, IA dans les programmes, philosophie dès la seconde, structures pour élèves perturbateurs, groupes de niveau, uniforme, bac pro en 4 ans, gestion locale des profs.",
+     "aussi": "Et aussi : repas gratuits, écoles rénovées, fin de la carte scolaire, chèque-éducation, IA dans les programmes, philosophie dès la seconde, structures pour élèves perturbateurs, groupes de niveau, uniforme, bac pro en 4 ans, gestion locale des profs, autonomie des écoles, lecture dès la maternelle.",
      "ids": [
       "p011",
       "p012",
@@ -25792,7 +26276,6 @@
       "p039",
       "p046",
       "p053",
-      "p069",
       "p149",
       "p150",
       "p207",
@@ -25805,7 +26288,11 @@
       "p288",
       "p300",
       "p317",
-      "p318"
+      "p318",
+      "p407",
+      "p408",
+      "p409",
+      "p415"
      ]
     }
    }
@@ -27181,40 +27668,79 @@
   }
  },
  "semaine": {
-  "d": "2026-11-16",
+  "d": "2026-12-15",
   "titre": [
-   "Teddy Riner se lance,",
-   "Éric Zemmour officialise sa candidature,",
+   "Marine Tondelier se retire,",
+   "Philippe et Attal publient leurs programmes,",
    "{n} propositions ajoutées."
   ],
   "ecrans": [
    {
     "k": "Candidatures",
-    "t": "Teddy Riner se présente",
-    "txt": "Le judoka, quintuple champion olympique, a annoncé sa candidature le 9 novembre. Il se dit « ni de droite, ni de gauche » et doit réunir 500 parrainages d'élus. Ses premières orientations portent sur les retraites, le temps de travail et la dette.",
+    "t": "Marine Tondelier se retire au profit de Jean-Luc Mélenchon",
+    "txt": "Le 13 décembre, 67 % des adhérents des Écologistes ont approuvé l'accord avec La France insoumise : les deux partis feront campagne pour Jean-Luc Mélenchon. Marine Tondelier apparaît désormais dans « Ils ne sont plus candidats », en bas de l'onglet Candidats.",
     "c": [
-     "riner"
+     "melenchon"
     ],
     "cl": "Sa fiche",
     "src": [
-     "lcp_riner_annonce",
-     "lcp_riner_prop"
+     "ps_ecolos_accord",
+     "lcp_ecolos_accord"
     ]
    },
    {
-    "k": "Candidatures",
-    "t": "Éric Zemmour officialise sa candidature",
-    "txt": "Le 10 novembre, au journal de 20 heures de TF1, il promet « deux millions d'immigrés en moins à la fin du quinquennat » et un référendum sur la politique migratoire.",
+    "k": "Programmes",
+    "t": "Édouard Philippe publie 142 propositions",
+    "txt": "Le 18 novembre, il a présenté le « volume 1 » de son programme : retour sur les 35 heures, 250 000 postes de fonctionnaires en moins, peines plancher, autonomie des écoles, sélection à l'université. Les principales sont ajoutées à sa fiche.",
     "c": [
-     "zemmour"
+     "philippe"
     ],
     "cl": "Sa fiche mise à jour",
-    "src": "sudradio_zemmour_tf1"
+    "src": [
+     "lcp_philippe_v1",
+     "ps_philippe_v1"
+    ]
+   },
+   {
+    "k": "Programmes",
+    "t": "Gabriel Attal présente 74 engagements",
+    "txt": "Le 2 décembre : suppression de la CSG sur les revenus du travail, 1 000 € à la naissance sur un compte épargne retraite, apprentissage de la lecture dès la maternelle, 150 milliards d'euros d'économies sur le quinquennat.",
+    "c": [
+     "attal"
+    ],
+    "cl": "Sa fiche mise à jour",
+    "src": [
+     "afp_attal_projet",
+     "pp_attal_programme"
+    ]
+   },
+   {
+    "k": "Retraites",
+    "t": "Marine Le Pen détaille sa réforme des retraites",
+    "txt": "Le 17 novembre : un départ entre 60 et 62 ans selon l'âge du premier emploi, et une capitalisation obligatoire pour les actifs de moins de 52 ans. Pour comparer, voir le thème Travail & Retraites, question « À quel âge partir à la retraite ? ».",
+    "c": [
+     "le-pen"
+    ],
+    "cl": "Sa fiche mise à jour",
+    "src": [
+     "ps_lepen_retraites",
+     "lcp_lepen_capi"
+    ]
+   },
+   {
+    "k": "Programmes",
+    "t": "David Lisnard précise ses mesures",
+    "txt": "Le 10 décembre sur France 2 : un contrat de travail unique, le choix d'un assureur privé à la place de la Sécurité sociale, 450 000 postes publics en moins, la fin de la carte scolaire en ville.",
+    "c": [
+     "lisnard"
+    ],
+    "cl": "Sa fiche mise à jour",
+    "src": "afp_lisnard_hdv"
    },
    {
     "k": "Centre et droite",
-    "t": "Comment départager les candidats ?",
-    "txt": "Bruno Retailleau propose une primaire les 31 janvier et 7 février 2027. Gérard Larcher, président du Sénat, veut réunir les candidats pour choisir une candidature unique ; le parti de Gabriel Attal répond « favorablement ». Édouard Philippe maintient son refus. Les équipes d'Attal, Retailleau et Lisnard se réunissent le 17 novembre.",
+    "t": "Un débat proposé le 12 janvier",
+    "txt": "187 parlementaires proposent un débat entre les candidats de la droite et du centre. Gabriel Attal, Édouard Philippe et Bruno Retailleau ont accepté. David Lisnard refuse un débat sans vote et juge la primaire « moins probable » chaque jour ; Édouard Philippe refuse toujours une primaire.",
     "c": [
      "attal",
      "lisnard",
@@ -27223,53 +27749,32 @@
     ],
     "cl": "Les candidats concernés",
     "src": [
-     "yahoo_retailleau_dates",
-     "afp_larcher",
-     "21news_primaire_1117"
+     "ps_187_debat",
+     "pp_lisnard_primaire"
     ]
    },
    {
-    "k": "Environnement",
-    "t": "Raphaël Glucksmann chiffre sa sortie des énergies fossiles",
-    "txt": "200 milliards d'euros d'investissements publics sur le quinquennat, financés notamment par une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 millions d'euros. Il promet aussi un chèque énergie de 500 € pour 6 millions de familles et un pass mobilité à 1 € par jour pour les moins de 25 ans.",
+    "k": "Candidatures",
+    "t": "Dominique de Villepin officiellement candidat",
+    "txt": "Il a officialisé sa candidature le 20 novembre, lors d'une conférence de presse à Paris.",
     "c": [
-     "glucksmann"
+     "villepin"
     ],
-    "cl": "Nouvelles propositions ajoutées",
+    "cl": "Sa fiche",
+    "src": "lcp_villepin_officiel"
+   },
+   {
+    "k": "Justice",
+    "t": "Marine Le Pen : une étape à la Cour de cassation le 16 décembre",
+    "txt": "La Cour examine les questions de constitutionnalité posées par la défense. Si elles ne sont pas transmises au Conseil constitutionnel, le pourvoi « devrait » être examiné le 4 mars 2027.",
+    "c": [
+     "le-pen"
+    ],
+    "cl": "Sa fiche",
     "src": [
-     "afp_glucksmann_200",
-     "ps_glucksmann_200"
+     "euronews_cassation",
+     "lcp_cassation_1211"
     ]
-   },
-   {
-    "k": "Logement",
-    "t": "Édouard Philippe veut 4 millions de logements en dix ans",
-    "txt": "Il propose aussi de supprimer les frais de notaire pour les moins de 35 ans. Pour comparer, voir le thème Social & Solidarité, question « Comment construire plus de logements ? ».",
-    "c": [
-     "philippe"
-    ],
-    "cl": "Nouvelles propositions ajoutées",
-    "src": "qz_philippe_logement"
-   },
-   {
-    "k": "Études",
-    "t": "5 000 places de plus en licence",
-    "txt": "Dans une lettre aux présidents d'université, le Premier ministre Sébastien Lecornu confirme 5 000 places supplémentaires en licence, en plus des 15 000 déjà annoncées. Les organisations étudiantes, mobilisées depuis mi-septembre, en réclament 250 000.",
-    "src": "sudradio_lecornu_licence"
-   },
-   {
-    "k": "Débat",
-    "t": "Cinq candidats débattent le 16 novembre sur TF1 et LCI",
-    "txt": "Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Jean-Luc Mélenchon et Bruno Retailleau débattent du pouvoir d'achat, de la lutte contre la pauvreté et de la solidarité. Édouard Philippe a décliné.",
-    "c": [
-     "attal",
-     "glucksmann",
-     "le-pen",
-     "melenchon",
-     "retailleau"
-    ],
-    "cl": "Les candidats présents",
-    "src": "te_debat_1116"
    }
   ]
  },
@@ -27680,6 +28185,17 @@
    "s": [
     "bio_brun_lcp",
     "obs_candidats_1012"
+   ]
+  },
+  {
+   "nom": "Marine Tondelier",
+   "tri": "Tondelier",
+   "parti": "Les Écologistes",
+   "d": "2026-12-13",
+   "txt": "N'est plus candidate : le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % un accord avec La France insoumise, par lequel elle renonce à se présenter au profit de Jean-Luc Mélenchon.",
+   "s": [
+    "ps_ecolos_accord",
+    "lcp_ecolos_accord"
    ]
   }
  ],
