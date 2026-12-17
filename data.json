@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-15",
- "version": 19,
+ "maj": "2026-12-17",
+ "version": 20,
  "base": "2026-10-01",
  "themes": [
   [
@@ -4030,12 +4030,12 @@
     ],
     "auj": [
      [
-      "Le Smic net mensuel pour un temps plein est de 1 477,93 € depuis le 1er juin 2026.",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026.",
+      "sujet_travail_sp_smic_dec"
      ],
      [
-      "Passer à 2 200 € net ferait environ 722 € de plus par mois, soit +49 % (calcul de l'appli à partir de ce montant).",
-      "sujet_travail_sp_smic_juin"
+      "Passer à 2 200 € net ferait environ 698 € de plus par mois, soit +46 % (calcul de l'appli à partir de ce montant).",
+      "sujet_travail_sp_smic_dec"
      ]
     ],
     "fin_cand": [
@@ -4382,8 +4382,8 @@
     ],
     "auj": [
      [
-      "Au Smic, un salarié à temps plein touche 1 867,02 € brut par mois, soit 1 477,93 € net, depuis le 1er juin 2026.",
-      "sujet_travail_sp_smic_juin"
+      "Au Smic, un salarié à temps plein touche 1 897,35 € brut par mois, soit 1 501,94 € net, depuis le 1er décembre 2026.",
+      "sujet_travail_sp_smic_dec"
      ]
     ],
     "fin_cand": [
@@ -5619,12 +5619,12 @@
     ],
     "auj": [
      [
-      "Le Smic net mensuel pour un temps plein est de 1 477,93 € depuis le 1er juin 2026 (1 867,02 € brut).",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026 (1 897,35 € brut).",
+      "sujet_travail_sp_smic_dec"
      ],
      [
-      "Passer à 1 700 € net ferait environ 222 € de plus par mois, soit +15 % (calcul de l'appli à partir de ce montant).",
-      "sujet_travail_sp_smic_juin"
+      "Passer à 1 700 € net ferait environ 198 € de plus par mois, soit +13 % (calcul de l'appli à partir de ce montant).",
+      "sujet_travail_sp_smic_dec"
      ]
     ],
     "fin_cand": [
@@ -6983,8 +6983,8 @@
     ],
     "auj": [
      [
-      "Le Smic net mensuel pour un temps plein est de 1 477,93 € depuis le 1er juin 2026. Passer à 1 700 € net ferait environ 222 € de plus par mois, soit +15 % (calcul de l'appli).",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026. Passer à 1 700 € net ferait environ 198 € de plus par mois, soit +13 % (calcul de l'appli).",
+      "sujet_travail_sp_smic_dec"
      ]
     ],
     "fin_cand": [
@@ -8256,8 +8256,8 @@
     ],
     "auj": [
      [
-      "Le Smic net mensuel pour un temps plein est de 1 477,93 € depuis le 1er juin 2026. Passer à 2 000 € net ferait environ 522 € de plus par mois, soit +35 % (calcul de l'appli).",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026. Passer à 2 000 € net ferait environ 498 € de plus par mois, soit +33 % (calcul de l'appli).",
+      "sujet_travail_sp_smic_dec"
      ],
      [
       "La durée légale du travail est de 35 heures par semaine.",
@@ -10808,8 +10808,8 @@
     ],
     "auj": [
      [
-      "Le Smic net mensuel pour un temps plein est de 1 477,93 € depuis le 1er juin 2026.",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026.",
+      "sujet_travail_sp_smic_dec"
      ],
      [
       "Le taux de chômage est de 8,3 % au 2e trimestre 2026.",
@@ -13717,12 +13717,12 @@
     ],
     "auj": [
      [
-      "Le Smic net mensuel pour un temps plein est de 1 477,93 € depuis le 1er juin 2026.",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026.",
+      "sujet_travail_sp_smic_dec"
      ],
      [
-      "Un seuil de 1 500 € net ferait environ 22 € de plus par mois que le Smic actuel (calcul de l'appli).",
-      "sujet_travail_sp_smic_juin"
+      "Le Smic net (1 501,94 €) est supérieur de 1,94 € au seuil de 1 500 € net qu'il propose (calcul de l'appli).",
+      "sujet_travail_sp_smic_dec"
      ]
     ],
     "note": [
@@ -19715,11 +19715,11 @@
    "u": "https://www.conseil-constitutionnel.fr/la-constitution/comment-la-constitution-organise-t-elle-la-cohabitation"
   },
   "kit_sp_smic": {
-   "t": "Quelle revalorisation pour le Smic à compter du 1er janvier ?",
-   "p": "Service-public.fr (DILA)",
-   "d": "2025-12-15",
+   "t": "Quelle revalorisation pour le Smic à compter du 1er décembre ?",
+   "p": "Service-public.fr, Entreprendre (DILA)",
+   "d": "2026-11-26",
    "type": "donnees",
-   "u": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+   "u": "https://entreprendre.service-public.gouv.fr/actualites/A17008"
   },
   "kit_sp_retraites": {
    "t": "Suspension de la réforme des retraites : qui est concerné ?",
@@ -23570,6 +23570,13 @@
    "d": "2026-12-07",
    "type": "presse",
    "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/"
+  },
+  "sujet_travail_sp_smic_dec": {
+   "t": "Quelle revalorisation pour le Smic à compter du 1er décembre ?",
+   "p": "Service-public.fr, Entreprendre (DILA)",
+   "d": "2026-11-26",
+   "type": "donnees",
+   "u": "https://entreprendre.service-public.gouv.fr/actualites/A17008"
   }
  },
  "presse": [
@@ -25247,7 +25254,7 @@
     },
     {
      "h": "Exemple : le Smic, par décret",
-     "txt": "Le Smic est revalorisé chaque année au 1er janvier. Pour 2026, c'est le décret n° 2025-1228 du 17 décembre 2025 qui a porté relèvement du Smic. En cours d'année, il peut l'être si les prix augmentent d'au moins 2 %.",
+     "txt": "Le Smic est normalement revalorisé chaque année au 1er janvier, par décret. En 2026, cette hausse a été avancée d'un mois : le décret n° 2026-1082 du 25 novembre 2026 l'a porté à 12,51 € brut de l'heure au 1er décembre. En cours d'année, il peut aussi être relevé si les prix augmentent d'au moins 2 %.",
      "src": "kit_sp_smic"
     },
     {
@@ -25812,18 +25819,18 @@
   },
   "travail": {
    "trente": {
-    "txt": "Le Smic est le salaire minimum légal : 12,31 euros brut de l'heure depuis le 1er juin 2026. La durée légale du travail est de 35 heures par semaine. Un salarié qui perd son emploi peut être indemnisé par l'assurance chômage, en général après 6 mois de travail, jusqu'à 18 mois avant 55 ans.",
+    "txt": "Le Smic est le salaire minimum légal : 12,51 euros brut de l'heure depuis le 1er décembre 2026. La durée légale du travail est de 35 heures par semaine. Un salarié qui perd son emploi peut être indemnisé par l'assurance chômage, en général après 6 mois de travail, jusqu'à 18 mois avant 55 ans.",
     "src": [
-     "sujet_travail_sp_smic_juin",
+     "sujet_travail_sp_smic_dec",
      "sujet_travail_sp_duree_travail",
      "sujet_travail_unedic_duree"
     ]
    },
    "chiffres": [
     {
-     "v": "1 477,93 €",
-     "l": "Smic mensuel net pour un temps plein depuis le 1er juin 2026 (1 867,02 € brut, soit 12,31 € brut de l'heure)",
-     "src": "sujet_travail_sp_smic_juin"
+     "v": "1 501,94 €",
+     "l": "Smic mensuel net pour un temps plein depuis le 1er décembre 2026 (1 897,35 € brut, soit 12,51 € brut de l'heure)",
+     "src": "sujet_travail_sp_smic_dec"
     },
     {
      "v": "8,3 %",
@@ -25852,6 +25859,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "1er déc. 2026",
+     "txt": "Le Smic horaire brut passe de 12,31 € à 12,51 € (+1,6 %), un mois avant sa revalorisation annuelle habituelle, annoncée par le Premier ministre le 9 novembre (décret n° 2026-1082 du 25 novembre 2026).",
+     "src": "sujet_travail_sp_smic_dec",
+     "iso": "2026-12-01"
+    },
     {
      "date": "1er sept. 2026",
      "txt": "Pour les contrats rompus par rupture conventionnelle individuelle à partir du 1er septembre 2026, la durée maximale d'indemnisation est de 15 mois avant 55 ans et de 20,5 mois à partir de 55 ans (avenant n° 2 à la convention d'assurance chômage du 15 novembre 2024).",
@@ -25883,6 +25896,10 @@
      "src": "sujet_travail_insee_smic"
     },
     {
+     "txt": "En 2026, la revalorisation annuelle a été avancée d'un mois : le Smic a augmenté de 1,6 % au 1er décembre (décret n° 2026-1082 du 25 novembre 2026).",
+     "src": "sujet_travail_sp_smic_dec"
+    },
+    {
      "txt": "Pour l'assurance chômage, les représentants des employeurs et des salariés négocient les règles d'indemnisation et les taux de cotisation, tous les 2 à 3 ans. Le Premier ministre agrée la convention, ce qui la rend obligatoire ; sans accord, l'État fixe la réglementation par décret.",
      "src": "sujet_travail_unedic_qui_definit"
     },
@@ -25893,8 +25910,11 @@
    ],
    "jeunes": [
     {
-     "txt": "Un apprenti de 18 à 20 ans perçoit au minimum 43 % du Smic la 1re année de contrat (802,82 € brut par mois pour un temps plein), 51 % la 2e année et 67 % la 3e. De 21 à 25 ans, ces taux sont de 53 %, 61 % et 78 %. À partir de 26 ans, c'est 100 % du Smic ou du minimum de la branche s'il est plus élevé.",
-     "src": "sujet_travail_sp_apprentissage"
+     "txt": "Un apprenti de 18 à 20 ans perçoit au minimum 43 % du Smic la 1re année de contrat (815,86 € brut par mois pour un temps plein depuis le 1er décembre 2026, calcul de l'appli), 51 % la 2e année et 67 % la 3e. De 21 à 25 ans, ces taux sont de 53 %, 61 % et 78 %. À partir de 26 ans, c'est 100 % du Smic ou du minimum de la branche s'il est plus élevé.",
+     "src": [
+      "sujet_travail_sp_apprentissage",
+      "sujet_travail_sp_smic_dec"
+     ]
     },
     {
      "txt": "Depuis le 1er avril 2026, une personne indemnisée pour la première fois par l'Assurance chômage peut y accéder avec 5 mois de travail (108 jours ou 758 heures) dans les 24 ou 36 derniers mois, contre 6 mois (130 jours ou 910 heures) en règle générale. La durée d'indemnisation minimale est alors de 5 mois (152 jours).",
@@ -27430,6 +27450,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "1er déc. 2026",
+     "txt": "Le Smic est revalorisé de 1,6 %, un mois avant sa revalorisation annuelle habituelle.",
+     "src": "sujet_travail_sp_smic_dec",
+     "iso": "2026-12-01"
+    },
     {
      "date": "1er juin 2026",
      "txt": "Le Smic est revalorisé de 2,41 %.",
