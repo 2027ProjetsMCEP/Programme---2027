@@ -50,7 +50,8 @@ def check(D):
         for f in ("aj", "d", "k", "c") + (("s",) if e.get("k") != "suppr" else ()):
             if not e.get(f): errs.append(f"{where} : champ « {f} » manquant")
         if e.get("k") not in ("nouv", "modif", "corr", "cand", "suppr"): errs.append(f"{where} : type inconnu")
-        if e.get("k") in ("nouv", "modif", "corr") and e.get("id") not in P: errs.append(f"{where} : proposition absente des données")
+        gone = {r.get("id") for r in D.get("retires", [])}
+        if e.get("k") in ("nouv", "modif", "corr") and e.get("id") not in P and e.get("c") not in gone: errs.append(f"{where} : proposition absente des données")
         if e.get("k") in ("modif", "corr") and not (e.get("avant") and e.get("apres")): errs.append(f"{where} : avant / après manquants")
         if e.get("k") in ("cand", "suppr", "corr") and not e.get("txt"): errs.append(f"{where} : texte manquant")
         if e.get("k") == "suppr" and not e.get("t"): errs.append(f"{where} : titre de la proposition retirée manquant")

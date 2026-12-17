@@ -1,6 +1,6 @@
 {
  "maj": "2026-12-17",
- "version": 20,
+ "version": 21,
  "base": "2026-10-01",
  "themes": [
   [
@@ -205,8 +205,8 @@
      "ps_meeting_attal"
     ],
     [
-     "Il défend une primaire du centre et de la droite : « Je crois qu'on a jusqu'à Noël pour décider d'un mode de départage » (2 décembre 2026). Il a accepté le débat proposé par 187 parlementaires pour le 12 janvier 2027.",
-     "lcp_attal_projet",
+     "Le 14 décembre 2026, il a pris acte de l'absence de primaire pour départager la droite et le centre, et a dit vouloir « maintenir » sa candidature, en excluant de se rallier à Édouard Philippe. Il a accepté le débat proposé par 187 parlementaires pour le 12 janvier 2027.",
+     "afp_attal_primaire",
      "ps_187_debat"
     ]
    ],
@@ -650,9 +650,9 @@
      "touteleurope"
     ],
     [
-     "La Cour de cassation examine le 16 décembre 2026 les questions prioritaires de constitutionnalité posées par la défense de Marine Le Pen et de ses coprévenus. Si elles ne sont pas transmises au Conseil constitutionnel, l'examen du pourvoi « devrait se tenir » le 4 mars 2027, selon la Cour.",
-     "euronews_cassation",
-     "lcp_cassation_1211"
+     "Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité posées par sa défense. Son pourvoi sera donc examiné le 4 mars 2027, et la décision est attendue dans les quatre semaines suivantes, peu avant le premier tour.",
+     "reuters_cassation_qpc",
+     "aj_cassation_qpc"
     ]
    ],
    "docs": [
@@ -1428,125 +1428,6 @@
    }
   },
   {
-   "id": "ruffin",
-   "nom": "François Ruffin",
-   "tri": "Ruffin",
-   "parti": "Debout !",
-   "statut": "partiel",
-   "statutTxt": "Cahiers de campagne thématiques, pas de programme complet",
-   "faits": [
-    [
-     "Il avait annoncé le 12 mai 2026 : « S'il n'y a pas de primaire, moi j'y vais ».",
-     "bio_ruffin_lcp0512"
-    ],
-    [
-     "Le 6 novembre 2026, il a dit qu'il retirerait sa candidature « si une solution se dégage pour battre Marine Le Pen au deuxième tour », ajoutant : « je ne la vois pas aujourd'hui ».",
-     "yahoo_ruffin_retrait"
-    ]
-   ],
-   "docs": [
-    "ruffin_travail"
-   ],
-   "photo": {
-    "a": "Thinkerview",
-    "y": "2022",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "u": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ruffin_(cropped).jpg"
-   },
-   "parcours": {
-    "chapo": [
-     "Journaliste et réalisateur du film « Merci patron ! », François Ruffin est député de la Somme depuis 2017 et président du mouvement Debout !",
-     [
-      "bio_ruffin_europe1",
-      "bio_ruffin_sycomore",
-      "bio_ruffin_lcp0512"
-     ]
-    ],
-    "paras": [
-     [
-      "Origines et formation",
-      [
-       [
-        "François Ruffin est né le 18 octobre 1975 à Calais (Pas-de-Calais).",
-        "bio_ruffin_an"
-       ],
-       [
-        "Journaliste, il a été rédacteur en chef du journal Fakir et a réalisé « Merci patron ! », qui a reçu le César du meilleur documentaire en 2017.",
-        "bio_ruffin_europe1"
-       ]
-      ]
-     ],
-     [
-      "Parcours",
-      [
-       [
-        "Député de la Somme depuis le 21 juin 2017, il a siégé dans le groupe La France insoumise jusqu'en 2024, puis dans le groupe Écologiste et social.",
-        "bio_ruffin_sycomore"
-       ]
-      ]
-     ],
-     [
-      "Aujourd'hui",
-      [
-       [
-        "Il est député de la Somme (1re circonscription) et siège dans le groupe Écologiste et social de l'Assemblée nationale.",
-        "bio_ruffin_an"
-       ],
-       [
-        "Ancien membre de La France insoumise, il est président du mouvement Debout !",
-        "bio_ruffin_lcp0512"
-       ]
-      ]
-     ]
-    ]
-   },
-   "oeil": {
-    "etat": [
-     [
-      "Il publie son programme sous forme de cahiers de campagne thématiques sur son site, le premier consacré aux « travailleurs essentiels ».",
-      "ruffin_travail",
-      "ruffin_travaillisme"
-     ]
-    ],
-    "phares": {
-     "travail": [
-      "p063",
-      "p064",
-      "p065"
-     ],
-     "finances": [
-      "p066"
-     ],
-     "gouvernance": [
-      "p067",
-      "p161"
-     ],
-     "education": [
-      "p160"
-     ],
-     "environnement": [
-      "p186",
-      "p187"
-     ]
-    },
-    "fin": {
-     "cand": [
-      [
-       "Il ne chiffre pas l'ensemble de ses mesures. Son programme agricole est estimé à environ 1 milliard d'euros par an pour les paiements environnementaux.",
-       "agra_ruffin"
-      ]
-     ],
-     "ind": [
-      [
-       "Nous n'avons pas trouvé de chiffrage extérieur de ses propositions.",
-       null
-      ]
-     ]
-    }
-   }
-  },
-  {
    "id": "zemmour",
    "nom": "Éric Zemmour",
    "tri": "Zemmour",
@@ -2155,149 +2036,6 @@
      "ind": [
       [
        "Nous n'avons pas trouvé de chiffrage extérieur.",
-       null
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "bouamrane",
-   "nom": "Karim Bouamrane",
-   "tri": "Bouamrane",
-   "parti": "Parti socialiste, hors primaire",
-   "statut": "partiel",
-   "statutTxt": "Manifeste publié, sans programme détaillé ni chiffrage",
-   "faits": [
-    [
-     "Maire de Saint-Ouen-sur-Seine, il a annoncé sa candidature le 9 juin 2026 sur France Inter : « Moi, Karim Bouamrane, je suis candidat pour la prochaine élection présidentielle ».",
-     "bio_bouamrane_lcp"
-    ]
-   ],
-   "docs": [
-    "manifeste_bouamrane"
-   ],
-   "photo": {
-    "a": "Oumma",
-    "y": "2026",
-    "l": "CC BY 4.0",
-    "lu": "https://creativecommons.org/licenses/by/4.0",
-    "u": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026.jpg"
-   },
-   "parcours": {
-    "chapo": [
-     "Maire de Saint-Ouen-sur-Seine depuis 2020 et ancien cadre informatique, Karim Bouamrane est membre du Parti socialiste.",
-     [
-      "bio_bouamrane_pv2020",
-      "bio_bouamrane_infofr0519",
-      "bio_bouamrane_infofr0610",
-      "bio_bouamrane_lcp"
-     ]
-    ],
-    "paras": [
-     [
-      "Origines et formation",
-      [
-       [
-        "Karim Bouamrane est né en 1973 à Clichy (Hauts-de-Seine).",
-        "bio_bouamrane_infofr0610"
-       ],
-       [
-        "Il a été cadre informatique.",
-        "bio_bouamrane_infofr0610"
-       ]
-      ]
-     ],
-     [
-      "Parcours",
-      [
-       [
-        "Conseiller municipal de Saint-Ouen dès 1995, il a d'abord été adjoint communiste à la jeunesse, aux sports, puis aux affaires économiques.",
-        "bio_bouamrane_lcp"
-       ],
-       [
-        "Il a quitté le Parti communiste pour rejoindre le Parti socialiste en 2014.",
-        "bio_bouamrane_lcp"
-       ],
-       [
-        "En 2016, il est devenu l'un des porte-paroles du Parti socialiste.",
-        "bio_bouamrane_lcp"
-       ],
-       [
-        "Le conseil municipal l'a élu maire de Saint-Ouen-sur-Seine le 4 juillet 2020.",
-        "bio_bouamrane_pv2020"
-       ]
-      ]
-     ],
-     [
-      "Aujourd'hui",
-      [
-       [
-        "Il est maire de Saint-Ouen-sur-Seine, réélu en mars 2026.",
-        "bio_bouamrane_infofr0519"
-       ],
-       [
-        "Il est membre du Parti socialiste.",
-        "bio_bouamrane_lcp"
-       ]
-      ]
-     ]
-    ]
-   },
-   "oeil": {
-    "etat": [
-     [
-      "Il a publié un manifeste, « La France humaine et forte », qui fixe des objectifs sans mesures chiffrées. Ses autres propositions viennent d'entretiens.",
-      "manifeste_bouamrane",
-      "oumma_bouamrane"
-     ]
-    ],
-    "parties": [
-     [
-      "Cinq fondements : « Protéger », « Loger », « Soigner », « Éduquer » et « Redonner de l'espoir ».",
-      "manifeste_bouamrane"
-     ]
-    ],
-    "phares": {
-     "travail": [
-      "p112"
-     ],
-     "social": [
-      "p113",
-      "p114"
-     ],
-     "education": [
-      "p265"
-     ],
-     "defense": [
-      "p266"
-     ],
-     "environnement": [
-      "p267"
-     ],
-     "finances": [
-      "p268"
-     ],
-     "numerique": [
-      "p269"
-     ],
-     "interieur": [
-      "p270"
-     ],
-     "etat": [
-      "p271"
-     ]
-    },
-    "fin": {
-     "cand": [
-      [
-       "Nous n'avons pas trouvé de chiffrage de sa part.",
-       null
-      ]
-     ],
-     "ind": [
-      [
-       "Nous n'avons pas trouvé de chiffrage extérieur de ses propositions.",
        null
       ]
      ]
@@ -6948,167 +6686,6 @@
    "q": "otan"
   },
   {
-   "c": "ruffin",
-   "th": "travail",
-   "t": "Un SMIC à 1 700 € net et une prime de 1 000 € pour les bas salaires",
-   "d": "SMIC à 1 700 € net, prime d'urgence obligatoire de 1 000 € pour les bas salaires, horaires atypiques payés double et salaires indexés sur l'inflation.",
-   "s": [
-    "orange_ruffin",
-    "lyoncapitale_ruffin"
-   ],
-   "aj": "2026-10-01",
-   "fin": "n",
-   "id": "p063",
-   "plus": {
-    "detail": [
-     [
-      "Porter le Smic à 1 700 € net par mois.",
-      "orange_ruffin",
-      "lyoncapitale_ruffin"
-     ],
-     [
-      "Une prime d'urgence obligatoire de 1 000 € pour les bas salaires, et des salaires indexés sur l'inflation.",
-      "orange_ruffin"
-     ],
-     [
-      "Payer double le travail avant 8 heures et après 18 heures.",
-      "lyoncapitale_ruffin"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Il se présente comme le porteur d'une « société qui repose sur le travail ».",
-      "lyoncapitale_ruffin"
-     ]
-    ],
-    "auj": [
-     [
-      "Le Smic net mensuel pour un temps plein est de 1 501,94 € depuis le 1er décembre 2026. Passer à 1 700 € net ferait environ 198 € de plus par mois, soit +13 % (calcul de l'appli).",
-      "sujet_travail_sp_smic_dec"
-     ]
-    ],
-    "fin_cand": [
-     [
-      "Nous n'avons pas trouvé de coût annoncé.",
-      null
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "smic"
-  },
-  {
-   "c": "ruffin",
-   "th": "travail",
-   "t": "Un « statut des travailleurs essentiels »",
-   "s": [
-    "ruffin_travail"
-   ],
-   "aj": "2026-10-01",
-   "fin": "n",
-   "id": "p064",
-   "plus": {
-    "detail": [
-     [
-      "Construire un « statut des travailleurs essentiels ».",
-      "ruffin_travail"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
-   "c": "ruffin",
-   "th": "retraites",
-   "t": "Partir plus tôt quand le métier est pénible",
-   "s": [
-    "orange_ruffin",
-    "lyoncapitale_ruffin"
-   ],
-   "aj": "2026-10-01",
-   "fin": "n",
-   "id": "p065",
-   "plus": {
-    "detail": [
-     [
-      "Permettre un départ anticipé à la retraite selon la pénibilité du métier.",
-      "orange_ruffin",
-      "lyoncapitale_ruffin"
-     ],
-     [
-      "Nous n'avons pas trouvé à quel âge ni selon quels critères.",
-      null
-     ]
-    ],
-    "auj": [
-     [
-      "Depuis le 1er septembre 2026, l'âge légal va de 62 ans et 9 mois (nés en 1964) à 64 ans (nés à partir de 1969).",
-      "sujet_retraites_sp_suspension"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "age_retraite"
-  },
-  {
-   "c": "ruffin",
-   "th": "eco",
-   "t": "Taxer davantage les grandes entreprises",
-   "d": "Taxer davantage les grandes entreprises et convoquer des états généraux de la fiscalité et de la protection sociale.",
-   "s": [
-    "orange_ruffin"
-   ],
-   "aj": "2026-10-01",
-   "fin": "n",
-   "id": "p066",
-   "plus": {
-    "detail": [
-     [
-      "Taxer davantage les grandes entreprises.",
-      "orange_ruffin"
-     ],
-     [
-      "Convoquer des états généraux de la fiscalité et de la protection sociale.",
-      "orange_ruffin"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Il accuse Emmanuel Macron d'entretenir une France « où les privilèges règnent ».",
-      "lyoncapitale_ruffin"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2026, une contribution exceptionnelle sur les grandes entreprises est reconduite pour une nouvelle année.",
-      "sujet_eco_ecogouv_lfi2026_particuliers"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "impots_entreprises"
-  },
-  {
-   "c": "ruffin",
-   "th": "institutions",
-   "t": "Se verser un salaire égal au SMIC s'il est élu",
-   "s": [
-    "orange_ruffin"
-   ],
-   "aj": "2026-10-01",
-   "fin": "s",
-   "id": "p067",
-   "plus": {
-    "detail": [
-     [
-      "« Je suis un député au SMIC, je serai un président au SMIC aussi. »",
-      "lyoncapitale_ruffin"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
    "c": "zemmour",
    "th": "immigration",
    "t": "Expulser les étrangers détenus, délinquants, clandestins, et après six mois de chômage",
@@ -7846,141 +7423,6 @@
     "maj": "2026-10-19"
    },
    "q": "changer_ue"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "bouamrane",
-   "th": "retraites",
-   "t": "Distinguer le travail subi du travail choisi pour la retraite",
-   "d": "Permettre aux métiers pénibles commencés très jeunes de partir bien plus tôt, et à ceux qui le souhaitent de travailler jusqu'à 67 ou 69 ans.",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "id": "p112",
-   "plus": {
-    "detail": [
-     [
-      "« Il faut déconnecter le travail subi du travail voulu. »",
-      "oumma_bouamrane"
-     ],
-     [
-      "Selon l'entretien, les métiers pénibles commencés très jeunes pourraient partir beaucoup plus tôt, et ceux qui le veulent travailler jusqu'à 67 ou 69 ans.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Nous n'avons pas trouvé à quel âge ni selon quels critères de pénibilité.",
-      null
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Il juge nécessaire de tenir compte de l'espérance de vie et de la démographie.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "Depuis le 1er septembre 2026, l'âge légal va de 62 ans et 9 mois (nés en 1964) à 64 ans (nés à partir de 1969). La pension est à taux plein à 67 ans quel que soit le nombre de trimestres.",
-      "sujet_retraites_sp_suspension",
-      "sujet_retraites_sp_decote"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "age_retraite"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "bouamrane",
-   "th": "social",
-   "t": "Faire davantage contribuer les très hauts revenus aux soins",
-   "d": "Sans remettre en cause l'accès universel aux soins, demander une contribution plus forte aux revenus très élevés.",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "id": "p113",
-   "plus": {
-    "detail": [
-     [
-      "Selon l'entretien, il ne remet pas en cause l'accès universel aux soins, mais veut que les revenus très élevés contribuent davantage que les ménages modestes.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Il met en avant la mutuelle municipale créée à Saint-Ouen pour les classes populaires et moyennes.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Nous n'avons pas trouvé sous quelle forme (cotisation, franchise, remboursement) ni à partir de quel revenu.",
-      null
-     ]
-    ],
-    "objectif": [
-     [
-      "Son manifeste veut l'accès à « des soins de qualité, quels que soient son lieu de résidence, ses revenus ».",
-      "manifeste_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2024, la Sécurité sociale prend en charge 78,7 % des dépenses de soins et de biens médicaux, les complémentaires santé 12,8 % et les ménages 7,8 %.",
-      "sujet_sante_insee_financement"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "remboursement"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "bouamrane",
-   "th": "logement",
-   "t": "Baisser la TVA sur le logement",
-   "d": "Baisser la TVA pour faciliter la construction de logements et l'accès à la propriété.",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "id": "p114",
-   "plus": {
-    "detail": [
-     [
-      "Selon l'entretien, il veut baisser la TVA pour faciliter la construction et l'accession à la propriété.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Nous n'avons pas trouvé de taux ni de coût.",
-      null
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Il estime que le logement doit être considéré comme un bien de première nécessité, et que la puissance publique doit intervenir quand le marché ne le garantit pas.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, 274 611 logements ont été mis en chantier, 21,3 % de moins que la moyenne des cinq années précédentes.",
-      "sujet_logement_sdes_construction2025"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "logements"
   },
   {
    "aj": "2026-10-03",
@@ -9306,69 +8748,6 @@
    "q": "vote16"
   },
   {
-   "c": "ruffin",
-   "th": "etudes",
-   "t": "Supprimer Parcoursup",
-   "d": "Avec Dominique de Villepin, il demande aussi un budget de l'éducation « sanctuarisé ».",
-   "s": [
-    "afp_villepin_ruffin"
-   ],
-   "aj": "2026-10-09",
-   "fin": "s",
-   "id": "p160",
-   "plus": {
-    "detail": [
-     [
-      "Avec Dominique de Villepin, il demande la fin de Parcoursup et un budget de l'éducation « sanctuarisé ».",
-      "afp_villepin_ruffin"
-     ],
-     [
-      "Nous n'avons pas trouvé par quoi il remplacerait la plateforme.",
-      null
-     ]
-    ],
-    "auj": [
-     [
-      "Au 11 juillet 2026, 576 749 lycéens avaient reçu au moins une proposition d'admission sur Parcoursup, sur 660 399 candidats lycéens.",
-      "sujet_etudes_parcoursup_tdb"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "parcoursup"
-  },
-  {
-   "c": "ruffin",
-   "th": "institutions",
-   "t": "Le droit de vote dès 16 ans",
-   "s": [
-    "afp_villepin_ruffin"
-   ],
-   "aj": "2026-10-09",
-   "fin": "s",
-   "id": "p161",
-   "plus": {
-    "detail": [
-     [
-      "Ouvrir le droit de vote dès 16 ans, une demande faite avec Dominique de Villepin.",
-      "afp_villepin_ruffin"
-     ]
-    ],
-    "auj": [
-     [
-      "Le droit de vote est fixé à 18 ans depuis 1974.",
-      "ps_vote16"
-     ],
-     [
-      "Au premier tour de la présidentielle de 2022, 67,2 % des inscrits de 18 à 29 ans ont voté, contre 77,0 % des 65 ans ou plus.",
-      "sujet_institutions_insee_ip1929"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "vote16"
-  },
-  {
    "c": "markovic",
    "th": "institutions",
    "t": "Un ministère indépendant de la Condition animale",
@@ -10031,61 +9410,6 @@
     "maj": "2026-11-07"
    },
    "q": "territoires"
-  },
-  {
-   "c": "ruffin",
-   "th": "ecologie",
-   "t": "Payer les agriculteurs pour entretenir haies, mares et paysages",
-   "d": "Généraliser les paiements pour services environnementaux, qui rémunèrent les agriculteurs pour développer et bien gérer haies, mares et autres éléments du paysage, ou pour leurs façons de produire. Selon l'économiste qui présente son programme agricole, ces paiements coûteraient « de l'ordre du milliard d'euros par an ».",
-   "s": [
-    "ruffin_travaillisme",
-    "agra_ruffin"
-   ],
-   "aj": "2026-10-12",
-   "a": {
-    "v": 1,
-    "nature": "cout",
-    "per": "an",
-    "lab": "Ordre de grandeur annoncé",
-    "h": "ordre de grandeur annoncé"
-   },
-   "fin": "c",
-   "id": "p186",
-   "plus": {
-    "detail": [
-     [
-      "Généraliser les paiements pour services environnementaux, qui rémunèrent les agriculteurs pour développer et bien gérer haies, mares et autres éléments du paysage.",
-      "ruffin_travaillisme",
-      "agra_ruffin"
-     ],
-     [
-      "Selon l'économiste qui présente son programme agricole, ces paiements coûteraient « de l'ordre du milliard d'euros par an ».",
-      "agra_ruffin"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "agriculture"
-  },
-  {
-   "c": "ruffin",
-   "th": "ecologie",
-   "t": "Le retour de la consigne du verre",
-   "s": [
-    "ruffin_travaillisme"
-   ],
-   "aj": "2026-10-12",
-   "fin": "s",
-   "id": "p187",
-   "plus": {
-    "detail": [
-     [
-      "Rétablir la consigne pour les bouteilles en verre et divers contenants.",
-      "ruffin_travaillisme"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
   },
   {
    "c": "roussel",
@@ -13429,268 +12753,6 @@
     "maj": "2026-10-19"
    },
    "q": "etudiants"
-  },
-  {
-   "c": "bouamrane",
-   "id": "p265",
-   "k": "ecole",
-   "aj": "2026-10-19",
-   "th": "education",
-   "t": "Investir massivement dans l'école élémentaire et le périscolaire",
-   "d": "Investir massivement dans les écoles élémentaires et le périscolaire pour rendre l'école publique plus attractive que le privé, et créer des collèges à parcours (culture, sport, langues).",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Selon l'entretien, il veut investir massivement dans les écoles élémentaires et le périscolaire, pour que les familles ne se tournent plus vers le privé.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Il propose aussi des collèges à parcours (culture, sport, langues étrangères).",
-      "oumma_bouamrane"
-     ]
-    ],
-    "objectif": [
-     [
-      "« Donner à chaque enfant les mêmes chances et préparer chaque jeune à un emploi choisi. »",
-      "manifeste_bouamrane"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Pour lui, l'école doit favoriser la mixité sociale.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2024, la dépense annuelle par élève est de 9 080 € dans le premier degré et de 11 660 € dans le second degré.",
-      "sujet_education_depp_enc2026_pdf"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
-   "c": "bouamrane",
-   "id": "p266",
-   "k": "defense",
-   "aj": "2026-10-19",
-   "th": "defense",
-   "t": "Augmenter fortement les dépenses de défense",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Selon l'entretien, il défend une hausse importante des dépenses militaires.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Nous n'avons pas trouvé d'objectif chiffré.",
-      null
-     ]
-    ],
-    "auj": [
-     [
-      "En 2026, la mission Défense dispose de 56,9 milliards d'euros hors pensions. La loi d'août 2026 prévoit 436 milliards d'euros sur 2024-2030.",
-      "sujet_europe_def_chiffres2026",
-      "sujet_europe_senat_loi_lpm"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "budget_armee"
-  },
-  {
-   "c": "bouamrane",
-   "id": "p267",
-   "k": "energie",
-   "aj": "2026-10-19",
-   "th": "ecologie",
-   "t": "Nucléaire, géothermie et sortie progressive des énergies fossiles",
-   "d": "Combiner nucléaire et géothermie et sortir progressivement des énergies fossiles.",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Selon l'entretien, il veut combiner nucléaire, géothermie et sortie progressive des énergies fossiles.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Il critique la fermeture de la centrale de Fessenheim, qu'il présente comme un recul de la souveraineté énergétique.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, le nucléaire a produit 68,1 % de l'électricité en France.",
-      "sujet_ecologie_rte_bilan2025"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "nucleaire_enr"
-  },
-  {
-   "c": "bouamrane",
-   "id": "p268",
-   "k": "preference",
-   "aj": "2026-10-19",
-   "th": "eco",
-   "t": "Une préférence locale « à compétences égales » dans les marchés publics",
-   "d": "Faciliter l'accès des petites entreprises aux marchés publics, avec une préférence locale « à compétences égales ».",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "Les entreprises aidées par l'argent public devraient investir, employer localement et payer leurs impôts en France.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Selon lui, les jeunes entreprises ont besoin de commandes régulières, pas seulement d'aides ponctuelles.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "industrie"
-  },
-  {
-   "c": "bouamrane",
-   "id": "p269",
-   "k": "numerique",
-   "aj": "2026-10-19",
-   "th": "numerique",
-   "t": "Une politique européenne commune sur l'IA, le cloud et les données",
-   "d": "Mettre en place une politique européenne commune sur l'intelligence artificielle, le cloud, les données et la cybersécurité, pour dépendre moins des géants américains.",
-   "s": [
-    "oumma_bouamrane"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Selon l'entretien, il appelle à une politique européenne commune sur l'intelligence artificielle, le cloud, les données et la cybersécurité.",
-      "oumma_bouamrane"
-     ],
-     [
-      "Il veut aussi attirer les ingénieurs en IA avec des conditions fiscales et immobilières favorables.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "pourquoi": [
-     [
-      "Pour réduire la dépendance aux grandes entreprises technologiques américaines.",
-      "oumma_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "Le règlement européen sur l'IA s'applique de façon générale depuis le 2 août 2026, avec des exceptions.",
-      "sujet_numerique_ec_ai_act"
-     ]
-    ],
-    "note": [
-     "L'entretien publié par Oumma rapporte surtout ses propos sans les citer mot pour mot.",
-     "oumma_bouamrane"
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "investir"
-  },
-  {
-   "c": "bouamrane",
-   "id": "p270",
-   "k": "reconduire",
-   "aj": "2026-10-19",
-   "th": "immigration",
-   "t": "Reconduire les étrangers en situation irrégulière",
-   "d": "Reconduire ceux qui se maintiennent irrégulièrement en France, tout en accueillant ceux qui ont le droit de rester.",
-   "s": [
-    "manifeste_bouamrane"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Son manifeste veut « reconduire ceux qui se maintiennent irrégulièrement sur notre territoire », tout en accueillant ceux qui ont le droit de rester.",
-      "manifeste_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, 23 549 éloignements d'étrangers en situation irrégulière ont été mis en œuvre, 11,1 % de plus qu'en 2024 (données provisoires).",
-      "sujet_immigration_dgef_eloignements2025"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "irreguliers"
-  },
-  {
-   "c": "bouamrane",
-   "id": "p271",
-   "k": "simplifier",
-   "aj": "2026-10-19",
-   "th": "etat",
-   "t": "Simplifier l'action publique et réduire les doublons administratifs",
-   "d": "Simplifier l'action publique, réduire les doublons administratifs et alléger les normes.",
-   "s": [
-    "manifeste_bouamrane"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "« Nous simplifierons l'action publique. » « Nous réduirons les doublons administratifs. »",
-      "manifeste_bouamrane"
-     ],
-     [
-      "« Nous allégerons les normes qui paralysent l'initiative et l'efficacité. »",
-      "manifeste_bouamrane"
-     ]
-    ],
-    "auj": [
-     [
-      "Une commission d'enquête du Sénat a recensé en 2025 103 agences, 434 opérateurs et 317 organismes consultatifs de l'État.",
-      "sujet_etat_senat_r807"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "normes"
   },
   {
    "c": "branco",
@@ -23577,6 +22639,48 @@
    "d": "2026-11-26",
    "type": "donnees",
    "u": "https://entreprendre.service-public.gouv.fr/actualites/A17008"
+  },
+  "f24_ruffin_retrait": {
+   "t": "Présidentielle 2027 : François Ruffin jette l'éponge face à « l'impasse » de sa campagne",
+   "p": "France 24",
+   "d": "2026-11-21",
+   "type": "presse",
+   "u": "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature"
+  },
+  "of_ruffin_retrait": {
+   "t": "Présidentielle : François Ruffin retire sa candidature et souhaite « bonne campagne » aux « candidats de gauche »",
+   "p": "Ouest-France",
+   "d": "2026-11-21",
+   "type": "presse",
+   "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-ruffin-retire-sa-candidature-2e91a6fc-e5cd-11f1-bd4e-6f30b8f49e21"
+  },
+  "ps_bouamrane_retrait": {
+   "t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+   "p": "Public Sénat",
+   "d": "2026-12-03",
+   "type": "presse",
+   "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann"
+  },
+  "reuters_cassation_qpc": {
+   "t": "La Cour de cassation rejette les QPC de Marine Le Pen",
+   "p": "Reuters, sur Boursorama",
+   "d": "2026-12-16",
+   "type": "presse",
+   "u": "https://www.boursorama.com/actualite-economique/actualites/la-cour-de-cassation-rejette-les-qpc-de-marine-le-pen-22b5f2de3dd3f35714d83e3357cbc4ad"
+  },
+  "aj_cassation_qpc": {
+   "t": "Situation judiciaire de Marine Le Pen : le calendrier judiciaire et électoral se précise",
+   "p": "Actu-Juridique",
+   "d": "2026-12-17",
+   "type": "presse",
+   "u": "https://www.actu-juridique.fr/justice/justice-justice/situation-judiciaire-de-marine-le-pen-le-calendrier-judiciaire-et-electoral-se-precise/"
+  },
+  "afp_attal_primaire": {
+   "t": "Présidentielle : Attal prend acte de l'absence de primaire et entend « maintenir » sa candidature",
+   "p": "La Gazette France (dépêche AFP)",
+   "d": "2026-12-14",
+   "type": "presse",
+   "u": "https://www.lagazettefrance.fr/article/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature"
   }
  },
  "presse": [
@@ -23773,9 +22877,7 @@
    "d": "2026-04-26",
    "s": "orange_ruffin",
    "k": "campagne",
-   "c": [
-    "ruffin"
-   ],
+   "c": [],
    "txt": "François Ruffin lance sa campagne à Lyon en défenseur des « travailleurs essentiels »"
   },
   {
@@ -23853,7 +22955,6 @@
    "s": "afp_villepin_ruffin",
    "k": "programme",
    "c": [
-    "ruffin",
     "villepin"
    ],
    "txt": "Dominique de Villepin et François Ruffin plaident ensemble pour supprimer Parcoursup et ouvrir le droit de vote dès 16 ans"
@@ -24235,9 +23336,7 @@
    "d": "2026-11-06",
    "s": "yahoo_ruffin_retrait",
    "k": "campagne",
-   "c": [
-    "ruffin"
-   ],
+   "c": [],
    "txt": "François Ruffin retirera sa candidature « si une solution se dégage pour battre Marine Le Pen au deuxième tour », mais dit ne pas la voir aujourd'hui"
   },
   {
@@ -25048,7 +24147,7 @@
       "s": "pcf_pacte"
      }
     ],
-    "note": "Sans âge fixe : Gabriel Attal (selon les années de travail), Raphaël Glucksmann et François Ruffin (selon la pénibilité).",
+    "note": "Sans âge fixe : Gabriel Attal (selon les années de travail) et Raphaël Glucksmann (selon la pénibilité).",
     "q": "age_retraite"
    },
    "travail": {
@@ -25073,12 +24172,6 @@
       "v": 1700,
       "label": "1 700 € net",
       "s": "an_ppl3176"
-     },
-     {
-      "c": "ruffin",
-      "v": 1700,
-      "label": "1 700 € net",
-      "s": "orange_ruffin"
      }
     ],
     "note": "Point plein : montant net, ce que l'on touche. Point creux : montant brut, avant cotisations.",
@@ -25097,7 +24190,7 @@
   ],
   [
    "2027-03-04",
-   "Date prévue pour l'examen du pourvoi de Marine Le Pen, si les questions de constitutionnalité ne sont pas transmises au Conseil constitutionnel"
+   "Examen du pourvoi de Marine Le Pen par la Cour de cassation ; décision attendue dans les quatre semaines"
   ],
   [
    "2027-03",
@@ -25800,11 +24893,9 @@
       "p041",
       "p051",
       "p056",
-      "p065",
       "p074",
       "p075",
       "p084",
-      "p112",
       "p128",
       "p294",
       "p341",
@@ -26309,7 +25400,6 @@
       "p249",
       "p250",
       "p263",
-      "p265",
       "p288",
       "p300",
       "p317",
@@ -28229,10 +27319,83 @@
     "lcp_ecolos_accord"
    ],
    "id": "tondelier"
+  },
+  {
+   "nom": "François Ruffin",
+   "tri": "Ruffin",
+   "id": "ruffin",
+   "parti": "Debout !",
+   "d": "2026-11-21",
+   "txt": "Il a retiré sa candidature le 21 novembre 2026, prenant « acte de l'impasse » de sa campagne, faute de « grande primaire » de la gauche. Il n'a apporté son soutien à aucun autre candidat.",
+   "s": [
+    "f24_ruffin_retrait",
+    "of_ruffin_retrait"
+   ]
+  },
+  {
+   "nom": "Karim Bouamrane",
+   "tri": "Bouamrane",
+   "id": "bouamrane",
+   "parti": "Parti socialiste, hors primaire",
+   "d": "2026-12-03",
+   "txt": "Il a retiré sa candidature le 3 décembre 2026 et soutient désormais Raphaël Glucksmann.",
+   "s": [
+    "ps_bouamrane_retrait"
+   ]
   }
  ],
  "contact": "signaler.programmes2027@gmail.com",
  "journal": [
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-16",
+   "k": "cand",
+   "lab": "Justice",
+   "c": "le-pen",
+   "txt": "Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité posées par sa défense. Son pourvoi sera donc examiné le 4 mars 2027, et la décision est attendue dans les quatre semaines suivantes, peu avant le premier tour.",
+   "court": "La Cour de cassation examinera le pourvoi de Marine Le Pen le 4 mars 2027",
+   "s": [
+    "reuters_cassation_qpc",
+    "aj_cassation_qpc"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-14",
+   "k": "cand",
+   "lab": "Candidature",
+   "c": "attal",
+   "txt": "Gabriel Attal prend acte de l'absence de primaire pour départager la droite et le centre, et dit vouloir « maintenir » sa candidature, en excluant de se rallier à Édouard Philippe.",
+   "court": "Gabriel Attal renonce à la primaire et maintient sa candidature",
+   "s": [
+    "afp_attal_primaire"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-03",
+   "k": "cand",
+   "lab": "Retrait",
+   "c": "bouamrane",
+   "txt": "Karim Bouamrane retire sa candidature et soutient désormais Raphaël Glucksmann.",
+   "court": "Karim Bouamrane se retire et soutient Raphaël Glucksmann",
+   "s": [
+    "ps_bouamrane_retrait"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-21",
+   "k": "cand",
+   "lab": "Retrait",
+   "c": "ruffin",
+   "txt": "François Ruffin retire sa candidature, prenant « acte de l'impasse » de sa campagne, faute de « grande primaire » de la gauche. Il n'a apporté son soutien à aucun autre candidat.",
+   "court": "François Ruffin retire sa candidature",
+   "s": [
+    "f24_ruffin_retrait",
+    "of_ruffin_retrait"
+   ]
+  },
   {
    "aj": "2026-12-15",
    "d": "2026-12-14",
