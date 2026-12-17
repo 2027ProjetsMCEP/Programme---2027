@@ -1,6 +1,6 @@
 {
  "maj": "2026-12-17",
- "version": 22,
+ "version": 23,
  "base": "2026-10-01",
  "themes": [
   [
@@ -22730,6 +22730,20 @@
    "d": "2026-12-16",
    "type": "officiel",
    "u": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+  },
+  "ifop_v9": {
+   "t": "Baromètre de l'élection présidentielle, vague 9 (résultats)",
+   "p": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
+   "d": "2026-12-16",
+   "type": "sondage",
+   "u": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf"
+  },
+  "yougov_huffpost_1612": {
+   "t": "Intentions de vote à l'élection présidentielle 2027, décembre 2026 (résultats)",
+   "p": "YouGov pour le HuffPost",
+   "d": "2026-12-16",
+   "type": "sondage",
+   "u": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
   }
  },
  "presse": [
@@ -23621,6 +23635,151 @@
  ],
  "sondages": [
   {
+   "id": "ifop-v9",
+   "inst": "Ifop-Fiducial",
+   "pour": "LCI, Le Figaro et Sud Radio",
+   "terrain": "14 au 16 décembre 2026",
+   "d": "2026-12-16",
+   "n": 1703,
+   "s": [
+    "ifop_v9"
+   ],
+   "hyp": "Hypothèse « offre élargie », avec Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; enquête réalisée après le retrait de Marine Tondelier",
+   "scores": {
+    "arthaud": 0.5,
+    "melenchon": 19,
+    "roussel": 2,
+    "glucksmann": 11.5,
+    "attal": 3,
+    "philippe": 6,
+    "villepin": 1.5,
+    "retailleau": 2.5,
+    "lisnard": 17,
+    "dupont-aignan": 1,
+    "le-pen": 31.5,
+    "zemmour": 2.5,
+    "polony": 1,
+    "riner": 1
+   },
+   "hyps": [
+    {
+     "hyp": "Hypothèse avec Édouard Philippe et David Lisnard",
+     "scores": {
+      "melenchon": 20,
+      "roussel": 2.5,
+      "glucksmann": 12,
+      "philippe": 8,
+      "villepin": 2,
+      "lisnard": 18.5,
+      "dupont-aignan": 1,
+      "le-pen": 33,
+      "zemmour": 3
+     }
+    },
+    {
+     "hyp": "Hypothèse avec Édouard Philippe seul candidat de la droite et du centre",
+     "scores": {
+      "arthaud": 0.5,
+      "melenchon": 21.5,
+      "roussel": 3,
+      "glucksmann": 15.5,
+      "philippe": 16.5,
+      "dupont-aignan": 2.5,
+      "le-pen": 35.5,
+      "zemmour": 5
+     }
+    },
+    {
+     "hyp": "Hypothèse avec David Lisnard seul candidat de la droite et du centre",
+     "scores": {
+      "melenchon": 21.5,
+      "roussel": 3,
+      "glucksmann": 15,
+      "lisnard": 23,
+      "dupont-aignan": 2,
+      "le-pen": 33,
+      "zemmour": 2.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "yougov-huffpost-1612",
+   "inst": "YouGov",
+   "pour": "le HuffPost",
+   "terrain": "9 au 15 décembre 2026",
+   "d": "2026-12-16",
+   "n": 1135,
+   "s": [
+    "yougov_huffpost_1612"
+   ],
+   "hyp": "Hypothèse principale, avec Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; enquête réalisée en partie avant le retrait de Marine Tondelier (13 décembre). Scores arrondis à l'unité : leur total peut faire 101 %",
+   "scores": {
+    "retailleau": 4,
+    "philippe": 5,
+    "zemmour": 3,
+    "roussel": 3,
+    "attal": 4,
+    "melenchon": 15,
+    "le-pen": 31,
+    "arthaud": 2,
+    "dupont-aignan": 3,
+    "glucksmann": 12,
+    "lisnard": 15,
+    "villepin": 2
+   },
+   "autres": [
+    [
+     "Marine Tondelier",
+     2
+    ]
+   ],
+   "hyps": [
+    {
+     "hyp": "Hypothèse avec Gabriel Attal et David Lisnard",
+     "scores": {
+      "zemmour": 4,
+      "roussel": 3,
+      "attal": 5,
+      "melenchon": 15,
+      "le-pen": 34,
+      "arthaud": 1,
+      "dupont-aignan": 2,
+      "glucksmann": 12,
+      "lisnard": 18,
+      "villepin": 3
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       3
+      ]
+     ]
+    },
+    {
+     "hyp": "Hypothèse avec Édouard Philippe et David Lisnard",
+     "scores": {
+      "zemmour": 4,
+      "roussel": 3,
+      "philippe": 7,
+      "melenchon": 14,
+      "le-pen": 33,
+      "arthaud": 2,
+      "dupont-aignan": 2,
+      "glucksmann": 12,
+      "lisnard": 17,
+      "villepin": 4
+     },
+     "autres": [
+      [
+       "Marine Tondelier",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "ipsos-eef-v4",
    "inst": "Ipsos bva-CESI",
    "pour": "le Cevipof, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
@@ -23745,138 +23904,6 @@
    ]
   },
   {
-   "id": "ifop-v8",
-   "inst": "Ifop-Fiducial",
-   "pour": "LCI, Le Figaro et Sud Radio",
-   "terrain": "27 au 30 novembre 2026",
-   "d": "2026-12-01",
-   "n": 1694,
-   "s": [
-    "ifop_v8"
-   ],
-   "hyp": "Hypothèse « offre élargie », avec Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ; enquête réalisée avant le retrait de Marine Tondelier",
-   "scores": {
-    "arthaud": 0.5,
-    "melenchon": 17,
-    "roussel": 1.5,
-    "glucksmann": 8,
-    "attal": 3,
-    "philippe": 8,
-    "villepin": 2,
-    "retailleau": 3,
-    "lisnard": 15,
-    "dupont-aignan": 1.5,
-    "le-pen": 34,
-    "zemmour": 2,
-    "polony": 1,
-    "riner": 1.5
-   },
-   "autres": [
-    [
-     "Marine Tondelier",
-     2
-    ]
-   ],
-   "hyps": [
-    {
-     "hyp": "Hypothèse avec quatre candidats de la droite et du centre",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 17.5,
-      "roussel": 2,
-      "glucksmann": 8,
-      "attal": 3.5,
-      "philippe": 8,
-      "villepin": 2,
-      "retailleau": 3,
-      "lisnard": 15,
-      "dupont-aignan": 1.5,
-      "le-pen": 35,
-      "zemmour": 2
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       2
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse avec Édouard Philippe et David Lisnard",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 17.5,
-      "roussel": 2,
-      "glucksmann": 9.5,
-      "philippe": 10,
-      "villepin": 2,
-      "lisnard": 16.5,
-      "dupont-aignan": 1.5,
-      "le-pen": 36,
-      "zemmour": 2
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       2.5
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse : Gabriel Attal candidat unique de la droite et du centre",
-     "scores": {
-      "arthaud": 1.5,
-      "melenchon": 20,
-      "roussel": 3.5,
-      "glucksmann": 16,
-      "attal": 13,
-      "dupont-aignan": 3,
-      "le-pen": 39,
-      "zemmour": 4
-     }
-    },
-    {
-     "hyp": "Hypothèse : Édouard Philippe candidat unique de la droite et du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 20,
-      "roussel": 3,
-      "glucksmann": 13,
-      "philippe": 19,
-      "dupont-aignan": 3.5,
-      "le-pen": 36,
-      "zemmour": 4.5
-     }
-    },
-    {
-     "hyp": "Hypothèse : Bruno Retailleau candidat unique de la droite et du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 21,
-      "roussel": 3.5,
-      "glucksmann": 17,
-      "retailleau": 13,
-      "dupont-aignan": 3.5,
-      "le-pen": 37,
-      "zemmour": 4
-     }
-    },
-    {
-     "hyp": "Hypothèse : David Lisnard candidat unique de la droite et du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 20,
-      "roussel": 3,
-      "glucksmann": 14,
-      "lisnard": 22,
-      "dupont-aignan": 2.5,
-      "le-pen": 34,
-      "zemmour": 3.5
-     }
-    }
-   ]
-  },
-  {
    "id": "harris-v9",
    "inst": "Toluna Harris Interactive",
    "pour": "M6 et RTL",
@@ -23991,125 +24018,25 @@
      2
     ]
    ]
-  },
-  {
-   "id": "ifop-lci-1103",
-   "inst": "Ifop",
-   "pour": "LCI",
-   "terrain": "27 au 29 octobre 2026",
-   "d": "2026-11-03",
-   "n": 1501,
-   "hyp": "Hypothèse 1 : Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard candidats",
-   "s": [
-    "ifop_lci_notice_1103"
-   ],
-   "scores": {
-    "arthaud": 0.5,
-    "melenchon": 18,
-    "roussel": 2,
-    "glucksmann": 10,
-    "attal": 5,
-    "philippe": 9.5,
-    "retailleau": 4,
-    "lisnard": 7,
-    "dupont-aignan": 1.5,
-    "le-pen": 35,
-    "zemmour": 4.5
-   },
-   "hyps": [
-    {
-     "hyp": "Hypothèse 2 : Gabriel Attal seul candidat du centre, avec Bruno Retailleau et David Lisnard",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 17.5,
-      "roussel": 2,
-      "glucksmann": 13,
-      "attal": 9,
-      "retailleau": 5,
-      "lisnard": 7.5,
-      "dupont-aignan": 2,
-      "le-pen": 36,
-      "zemmour": 4.5
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       3
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse 3 : Édouard Philippe seul candidat du centre, Bruno Retailleau seul candidat de droite",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 17.5,
-      "roussel": 1.5,
-      "glucksmann": 11.5,
-      "philippe": 15,
-      "retailleau": 7,
-      "dupont-aignan": 2,
-      "le-pen": 37,
-      "zemmour": 4
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       3.5
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse 4 : Édouard Philippe seul candidat du centre, David Lisnard seul candidat de droite",
-     "scores": {
-      "arthaud": 0.5,
-      "melenchon": 17.5,
-      "roussel": 2,
-      "glucksmann": 11,
-      "philippe": 15,
-      "lisnard": 9,
-      "dupont-aignan": 2,
-      "le-pen": 36,
-      "zemmour": 4
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       3
-      ]
-     ]
-    }
-   ],
-   "autres": [
-    [
-     "Marine Tondelier",
-     3
-    ]
-   ]
   }
  ],
  "duels": {
   "inst": "Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
-  "terrain": "27 au 30 novembre 2026",
-  "n": 1694,
-  "s": "ifop_v8",
+  "terrain": "14 au 16 décembre 2026",
+  "n": 1703,
+  "s": "ifop_v9",
   "list": [
    [
     "le-pen",
-    68,
+    66,
     "melenchon",
-    32
+    34
    ],
    [
     "le-pen",
-    59,
+    55,
     "glucksmann",
-    41
-   ],
-   [
-    "le-pen",
-    60,
-    "attal",
-    40
+    45
    ],
    [
     "le-pen",
@@ -24119,15 +24046,9 @@
    ],
    [
     "le-pen",
-    61,
-    "retailleau",
-    39
-   ],
-   [
-    "le-pen",
-    53,
+    51,
     "lisnard",
-    47
+    49
    ]
   ]
  },
