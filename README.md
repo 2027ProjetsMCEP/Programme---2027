@@ -2,7 +2,7 @@
 
 Une appli web, gratuite et sans compte, pour savoir ce que proposent les candidats à l'élection présidentielle de 2027, avec les sources.
 
-- **Accueil** : trois portes d'entrée (découvrir par sujet, comparer 2 ou 3 candidats, ce qui a changé), et d'où viennent les infos.
+- **Accueil** : trois portes d'entrée (découvrir par sujet, comparer 2 ou 3 candidats, découvrir le programme d'un candidat), les dernières nouveautés et d'où viennent les infos.
 - **Sujets** : pour chaque sujet, la situation aujourd'hui avec des sources officielles, puis les questions clés et la réponse de chaque candidat. Recherche dans toute l'appli, et fil des propositions.
 - **Comparer** : 2 ou 3 candidats côte à côte, question par question, sans étiquette qui dirait si leurs positions se ressemblent.
 - **Candidats** : une fiche par candidat déclaré, ses propositions résumées en une phrase et reliées à leur source, et ce qui a changé.

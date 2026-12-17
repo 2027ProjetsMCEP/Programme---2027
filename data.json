@@ -1,6 +1,6 @@
 {
  "maj": "2026-12-17",
- "version": 21,
+ "version": 22,
  "base": "2026-10-01",
  "themes": [
   [
@@ -4613,8 +4613,8 @@
     ],
     "auj": [
      [
-      "En septembre 2026, les prix de l'énergie ont augmenté de 21,2 % sur un an (estimation provisoire de l'Insee).",
-      "sujet_pouvoir_insee_ipc_sept"
+      "En novembre 2026, les prix de l'énergie ont augmenté de 18,6 % sur un an (Insee).",
+      "insee_ipc_nov_2026"
      ]
     ],
     "fin_cand": [
@@ -5222,8 +5222,8 @@
     ],
     "auj": [
      [
-      "En septembre 2026, les prix de l'énergie ont augmenté de 21,2 % sur un an (estimation provisoire).",
-      "sujet_pouvoir_insee_ipc_sept"
+      "En novembre 2026, les prix de l'énergie ont augmenté de 18,6 % sur un an (Insee).",
+      "insee_ipc_nov_2026"
      ],
      [
       "L'Union européenne impose un taux normal de TVA d'au moins 15 % ; chaque État fixe ses taux réduits dans ce cadre.",
@@ -6638,8 +6638,8 @@
     ],
     "auj": [
      [
-      "Au 2e trimestre 2026, le taux de chômage des 15-24 ans est de 21,6 %.",
-      "sujet_travail_insee_chomage"
+      "Au 3e trimestre 2026, le taux de chômage des 15-24 ans est de 21,0 %.",
+      "insee_chomage_t3_2026"
      ]
     ],
     "note": [
@@ -6728,8 +6728,8 @@
       "sujet_immigration_dgef_eloignements2025"
      ],
      [
-      "Au 1er août 2026, 89 668 personnes étaient détenues en France.",
-      "sujet_securite_justice_detention_202608"
+      "Au 1er novembre 2026, 91 511 personnes étaient détenues en France.",
+      "of_detenus_nov2026"
      ]
     ],
     "maj": "2026-11-16"
@@ -7275,8 +7275,8 @@
     ],
     "auj": [
      [
-      "Au 2e trimestre 2026, le taux de chômage des 15-24 ans est de 21,6 %.",
-      "sujet_travail_insee_chomage"
+      "Au 3e trimestre 2026, le taux de chômage des 15-24 ans est de 21,0 %.",
+      "insee_chomage_t3_2026"
      ]
     ],
     "maj": "2026-10-19"
@@ -9800,8 +9800,8 @@
     "detail": [],
     "auj": [
      [
-      "En septembre 2026, les prix de l'énergie ont augmenté de 21,2 % sur un an (estimation provisoire).",
-      "sujet_pouvoir_insee_ipc_sept"
+      "En novembre 2026, les prix de l'énergie ont augmenté de 18,6 % sur un an (Insee).",
+      "insee_ipc_nov_2026"
      ]
     ],
     "maj": "2026-10-19"
@@ -10136,8 +10136,8 @@
       "sujet_travail_sp_smic_dec"
      ],
      [
-      "Le taux de chômage est de 8,3 % au 2e trimestre 2026.",
-      "sujet_travail_insee_chomage"
+      "Le taux de chômage est de 8,2 % au 3e trimestre 2026.",
+      "insee_chomage_t3_2026"
      ]
     ],
     "fin_cand": [
@@ -11966,8 +11966,8 @@
       "sujet_retraites_sp_revalo"
      ],
      [
-      "Les prix ont augmenté de 3,0 % sur un an en septembre 2026 (estimation provisoire).",
-      "sujet_pouvoir_insee_ipc_sept"
+      "Les prix ont augmenté de 2,8 % sur un an en novembre 2026.",
+      "insee_ipc_nov_2026"
      ]
     ],
     "maj": "2026-10-19"
@@ -12110,8 +12110,8 @@
     ],
     "auj": [
      [
-      "Au 2e trimestre 2026, le taux de chômage des 15-24 ans est de 21,6 %.",
-      "sujet_travail_insee_chomage"
+      "Au 3e trimestre 2026, le taux de chômage des 15-24 ans est de 21,0 %.",
+      "insee_chomage_t3_2026"
      ]
     ],
     "maj": "2026-10-19"
@@ -12333,8 +12333,8 @@
     ],
     "auj": [
      [
-      "Au 1er août 2026, 89 668 personnes étaient détenues pour 63 303 places opérationnelles.",
-      "sujet_securite_justice_detention_202608"
+      "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places opérationnelles.",
+      "of_detenus_nov2026"
      ]
     ],
     "note": [
@@ -13683,8 +13683,8 @@
     ],
     "auj": [
      [
-      "Au 2e trimestre 2026, l'indice de référence des loyers progresse de 1,15 % sur un an.",
-      "sujet_pouvoir_insee_irl"
+      "Au 3e trimestre 2026, l'indice de référence des loyers progresse de 1,57 % sur un an.",
+      "insee_irl_t3_2026"
      ]
     ],
     "note": [
@@ -14225,8 +14225,8 @@
       "sujet_securite_justice_rsj2026_delais"
      ],
      [
-      "Au 1er août 2026, 89 668 personnes étaient détenues pour 63 303 places opérationnelles.",
-      "sujet_securite_justice_detention_202608"
+      "Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places opérationnelles.",
+      "of_detenus_nov2026"
      ]
     ],
     "note": [
@@ -14450,8 +14450,8 @@
     ],
     "auj": [
      [
-      "Le taux de chômage est de 8,3 % au 2e trimestre 2026.",
-      "sujet_travail_insee_chomage"
+      "Le taux de chômage est de 8,2 % au 3e trimestre 2026.",
+      "insee_chomage_t3_2026"
      ]
     ],
     "note": [
@@ -14758,8 +14758,8 @@
     ],
     "auj": [
      [
-      "En septembre 2026, les prix de l'énergie ont augmenté de 21,2 % sur un an (estimation provisoire).",
-      "sujet_pouvoir_insee_ipc_sept"
+      "En novembre 2026, les prix de l'énergie ont augmenté de 18,6 % sur un an (Insee).",
+      "insee_ipc_nov_2026"
      ]
     ],
     "note": [
@@ -22681,6 +22681,55 @@
    "d": "2026-12-14",
    "type": "presse",
    "u": "https://www.lagazettefrance.fr/article/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature"
+  },
+  "insee_chomage_t3_2026": {
+   "t": "Au troisième trimestre 2026, le taux de chômage s'établit à 8,2 %, en hausse de 0,4 point sur un an",
+   "p": "Insee, Informations rapides n° 270",
+   "d": "2026-11-10",
+   "type": "donnees",
+   "u": "https://www.insee.fr/fr/statistiques/9118603"
+  },
+  "insee_pib_t3_2026": {
+   "t": "Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %) et le pouvoir d'achat des ménages rebondit (+0,2 % par unité de consommation après -0,5 %)",
+   "p": "Insee, Informations rapides n° 292",
+   "d": "2026-11-27",
+   "type": "donnees",
+   "u": "https://www.insee.fr/fr/statistiques/9165918"
+  },
+  "insee_ipc_nov_2026": {
+   "t": "En novembre 2026, les prix à la consommation augmentent de 2,8 % sur un an",
+   "p": "Insee, Informations rapides n° 297",
+   "d": "2026-12-11",
+   "type": "donnees",
+   "u": "https://www.insee.fr/fr/statistiques/9189458"
+  },
+  "insee_irl_t3_2026": {
+   "t": "Au troisième trimestre 2026, l'indice de référence des loyers augmente de 1,57 % sur un an",
+   "p": "Insee, Informations rapides n° 246",
+   "d": "2026-10-15",
+   "type": "donnees",
+   "u": "https://www.insee.fr/fr/statistiques/9081853"
+  },
+  "of_detenus_nov2026": {
+   "t": "Avec 91 511 détenus dans ses prisons au 1er novembre, la France atteint un nouveau record de surpopulation carcérale",
+   "p": "Ouest-France (statistiques du ministère de la Justice)",
+   "d": "2026-12-01",
+   "type": "presse",
+   "u": "https://www.ouest-france.fr/societe/prison/infographie-avec-91-511-detenus-dans-ses-prisons-au-1er-novembre-la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-985a6ad6-ed72-11f1-abac-4b71c6510ef6"
+  },
+  "ici_detenus_nov2026": {
+   "t": "Prisons surpeuplées : 91.511 détenus en France au 1er novembre, un nouveau record",
+   "p": "ICI (statistiques du ministère de la Justice)",
+   "d": "2026-12-01",
+   "type": "presse",
+   "u": "https://www.ici.fr/infos/faits-divers-justice/prisons-surpeuplees-91-511-detenus-en-france-au-1er-novembre-un-nouveau-record-4978640"
+  },
+  "senat_plf2027_clair": {
+   "t": "Projet de loi de finances pour 2027 (la loi en clair)",
+   "p": "Sénat",
+   "d": "2026-12-16",
+   "type": "officiel",
+   "u": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
   }
  },
  "presse": [
@@ -24924,19 +24973,19 @@
      "src": "sujet_travail_sp_smic_dec"
     },
     {
-     "v": "8,3 %",
-     "l": "taux de chômage de la population active au 2e trimestre 2026 (+0,2 point sur un trimestre)",
-     "src": "sujet_travail_insee_chomage"
+     "v": "8,2 %",
+     "l": "taux de chômage de la population active au 3e trimestre 2026 (-0,1 point sur un trimestre, +0,4 point sur un an)",
+     "src": "insee_chomage_t3_2026"
     },
     {
-     "v": "21,6 %",
-     "l": "taux de chômage des 15-24 ans au 2e trimestre 2026 (+0,4 point sur un trimestre)",
-     "src": "sujet_travail_insee_chomage"
+     "v": "21,0 %",
+     "l": "taux de chômage des 15-24 ans au 3e trimestre 2026 (-0,5 point sur un trimestre, +1,6 point sur un an)",
+     "src": "insee_chomage_t3_2026"
     },
     {
-     "v": "69,0 %",
-     "l": "taux d'emploi des 15-64 ans au 2e trimestre 2026 (-0,3 point sur un trimestre)",
-     "src": "sujet_travail_insee_chomage"
+     "v": "69,1 %",
+     "l": "taux d'emploi des 15-64 ans au 3e trimestre 2026 (+0,1 point sur un trimestre)",
+     "src": "insee_chomage_t3_2026"
     },
     {
      "v": "2,2 millions",
@@ -25609,19 +25658,19 @@
   },
   "eco": {
    "trente": {
-    "txt": "En 2025, le PIB de la France a augmenté de 0,8 % ; il est resté stable au deuxième trimestre 2026. Les prix ont augmenté de 3,0 % sur un an en septembre 2026 (estimation provisoire de l'Insee). Les prélèvements obligatoires (impôts et cotisations) représentent 43,6 % du PIB en 2025.",
+    "txt": "En 2025, le PIB de la France a augmenté de 0,8 % ; il a reculé de 0,2 % au troisième trimestre 2026. Les prix ont augmenté de 2,8 % sur un an en novembre 2026. Les prélèvements obligatoires (impôts et cotisations) représentent 43,6 % du PIB en 2025.",
     "src": [
      "sujet_eco_insee_comptes_2025",
-     "sujet_eco_insee_pib_t2_2026",
-     "sujet_eco_insee_ipc_sept2026",
+     "insee_pib_t3_2026",
+     "insee_ipc_nov_2026",
      "sujet_eco_insee_apu_2025"
     ]
    },
    "chiffres": [
     {
-     "v": "0,0 %",
-     "l": "variation du PIB en volume au 2e trimestre 2026, après -0,2 % au 1er trimestre (acquis de croissance de +0,3 % pour 2026)",
-     "src": "sujet_eco_insee_pib_t2_2026"
+     "v": "-0,2 %",
+     "l": "variation du PIB en volume au 3e trimestre 2026, après 0,0 % au 2e trimestre",
+     "src": "insee_pib_t3_2026"
     },
     {
      "v": "+0,8 %",
@@ -25629,9 +25678,9 @@
      "src": "sujet_eco_insee_comptes_2025"
     },
     {
-     "v": "3,0 %",
-     "l": "hausse des prix à la consommation sur un an en septembre 2026 (estimation provisoire de l'Insee ; 2,4 % en août 2026)",
-     "src": "sujet_eco_insee_ipc_sept2026"
+     "v": "2,8 %",
+     "l": "hausse des prix à la consommation sur un an en novembre 2026 (3,4 % en octobre)",
+     "src": "insee_ipc_nov_2026"
     },
     {
      "v": "43,6 %",
@@ -25724,10 +25773,11 @@
   },
   "budget": {
    "trente": {
-    "txt": "La loi de finances définit chaque année les recettes et les dépenses de l'État ; le Parlement la vote. Le projet de budget pour 2027, présenté le 1er octobre 2026, prévoit de ramener le déficit public à 5 % du PIB (5,4 % attendu en 2026), avec un effort de redressement de 54 milliards d'euros. Il n'est pas encore adopté.",
+    "txt": "La loi de finances définit chaque année les recettes et les dépenses de l'État ; le Parlement la vote. Le projet de budget pour 2027, présenté le 1er octobre 2026, prévoit de ramener le déficit public à 5 % du PIB (5,4 % attendu en 2026), avec un effort de redressement de 54 milliards d'euros. Il n'est pas encore définitivement adopté : rejeté par l'Assemblée nationale en première lecture le 4 novembre, adopté par le Sénat le 9 décembre, il a de nouveau été rejeté par le Sénat le 16 décembre, après l'échec de la commission mixte paritaire.",
     "src": [
      "sujet_budget_ecogouv_plf2027",
-     "sujet_budget_an_plf2027"
+     "sujet_budget_an_plf2027",
+     "senat_plf2027_clair"
     ]
    },
    "chiffres": [
@@ -25758,6 +25808,12 @@
     }
    ],
    "recent": [
+    {
+     "date": "16 déc. 2026",
+     "txt": "Après l'échec de la commission mixte paritaire le 9 décembre, le Sénat rejette en nouvelle lecture le projet de loi de finances pour 2027, en adoptant une question préalable (185 voix contre 54).",
+     "src": "senat_plf2027_clair",
+     "iso": "2026-12-16"
+    },
     {
      "date": "1er oct. 2026",
      "txt": "Le projet de loi de finances pour 2027 est présenté et enregistré à l'Assemblée nationale. Il n'est pas encore adopté : le Parlement doit le voter. Il prévoit un déficit public de 5,0 % du PIB en 2027.",
@@ -25829,10 +25885,10 @@
   },
   "securite": {
    "trente": {
-    "txt": "En 2025, la police et la gendarmerie ont enregistré plus de violences physiques (+5 %) et de violences sexuelles (+8 %) qu'en 2024, et moins de cambriolages de logement (-3 %). Au 1er août 2026, 89 668 personnes étaient détenues pour 63 303 places opérationnelles. Le Parlement vote la loi pénale ; des juges indépendants jugent.",
+    "txt": "En 2025, la police et la gendarmerie ont enregistré plus de violences physiques (+5 %) et de violences sexuelles (+8 %) qu'en 2024, et moins de cambriolages de logement (-3 %). Au 1er novembre 2026, 91 511 personnes étaient détenues pour 63 434 places opérationnelles. Le Parlement vote la loi pénale ; des juges indépendants jugent.",
     "src": [
      "sujet_securite_ssmsi_bilan2025",
-     "sujet_securite_justice_detention_202608",
+     "of_detenus_nov2026",
      "sujet_securite_cc_constitution"
     ]
    },
@@ -25848,9 +25904,12 @@
      "src": "sujet_securite_ssmsi_bilan2025"
     },
     {
-     "v": "89 668",
-     "l": "personnes détenues au 1er août 2026 pour 63 303 places opérationnelles, soit une densité carcérale de 141,6 % (7 956 matelas au sol)",
-     "src": "sujet_securite_justice_detention_202608"
+     "v": "91 511",
+     "l": "personnes détenues au 1er novembre 2026 pour 63 434 places opérationnelles, soit une densité carcérale de 144,3 %",
+     "src": [
+      "of_detenus_nov2026",
+      "ici_detenus_nov2026"
+     ]
     },
     {
      "v": "environ 8 500",
@@ -26499,12 +26558,12 @@
   },
   "pouvoir": {
    "trente": {
-    "txt": "Le pouvoir d'achat, c'est le volume de biens et services qu'un revenu permet d'acheter : il dépend des revenus et des prix. Selon l'Insee, celui des ménages a reculé de 0,4 % en 2025 (-0,7 % par unité de consommation) et il baisse encore au 2e trimestre 2026, alors que l'inflation atteint 3,0 % en septembre.",
+    "txt": "Le pouvoir d'achat, c'est le volume de biens et services qu'un revenu permet d'acheter : il dépend des revenus et des prix. Selon l'Insee, celui des ménages a reculé de 0,4 % en 2025 (-0,7 % par unité de consommation). Il a encore baissé au 2e trimestre 2026, puis rebondi au 3e (+0,2 % par unité de consommation) ; l'inflation est de 2,8 % sur un an en novembre.",
     "src": [
      "sujet_pouvoir_insee_def",
      "sujet_pouvoir_insee_nation25",
-     "sujet_pouvoir_insee_t2",
-     "sujet_pouvoir_insee_ipc_sept"
+     "insee_pib_t3_2026",
+     "insee_ipc_nov_2026"
     ]
    },
    "chiffres": [
@@ -26514,29 +26573,29 @@
      "src": "sujet_pouvoir_insee_nation25"
     },
     {
-     "v": "-0,6 %",
-     "l": "pouvoir d'achat des ménages par unité de consommation au 2e trimestre 2026, sur un trimestre",
-     "src": "sujet_pouvoir_insee_t2"
+     "v": "+0,2 %",
+     "l": "pouvoir d'achat des ménages par unité de consommation au 3e trimestre 2026, sur un trimestre (après -0,5 % au 2e trimestre)",
+     "src": "insee_pib_t3_2026"
     },
     {
-     "v": "3,0 %",
-     "l": "inflation sur un an en septembre 2026, estimation provisoire (2,4 % en août), avec des prix de l'énergie en hausse de 21,2 %",
-     "src": "sujet_pouvoir_insee_ipc_sept"
+     "v": "2,8 %",
+     "l": "inflation sur un an en novembre 2026 (3,4 % en octobre), avec des prix de l'énergie en hausse de 18,6 %",
+     "src": "insee_ipc_nov_2026"
     },
     {
-     "v": "+1,5 %",
-     "l": "prix de l'alimentation sur un an en septembre 2026, estimation provisoire (+1,1 % en août)",
-     "src": "sujet_pouvoir_insee_ipc_sept"
+     "v": "+1,3 %",
+     "l": "prix de l'alimentation sur un an en novembre 2026 (+1,2 % en octobre)",
+     "src": "insee_ipc_nov_2026"
     },
     {
-     "v": "148,37",
-     "l": "indice de référence des loyers au 2e trimestre 2026, soit +1,15 % sur un an",
-     "src": "sujet_pouvoir_insee_irl"
+     "v": "148,06",
+     "l": "indice de référence des loyers au 3e trimestre 2026, soit +1,57 % sur un an",
+     "src": "insee_irl_t3_2026"
     },
     {
-     "v": "17,2 %",
-     "l": "taux d'épargne des ménages au 2e trimestre 2026, en fort repli sur le trimestre",
-     "src": "sujet_pouvoir_insee_t2"
+     "v": "17,4 %",
+     "l": "taux d'épargne des ménages au 3e trimestre 2026, stable sur le trimestre",
+     "src": "insee_pib_t3_2026"
     }
    ],
    "recent": [

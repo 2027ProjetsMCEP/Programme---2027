@@ -774,6 +774,7 @@ details.srcs.card { padding: 14px 16px; }
 .door:hover { border-color: var(--bleu-2); }
 .door .ic { width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--bleu-soft); color: var(--bleu); display: grid; place-items: center; }
 .door .ic svg { width: 22px; height: 22px; }
+.new-since { font-size: 0.86rem; color: var(--ink-2); display: flex; align-items: center; gap: 8px; }
 .door .t { flex: 1; min-width: 0; display: grid; gap: 4px; }
 .door small { font-size: 0.82rem; font-weight: 600; color: var(--ink-3); display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .door b { font-family: var(--f-display); font-size: 1.2rem; line-height: 1.2; }
@@ -1214,16 +1215,16 @@ function screenCandidat(id) {
     ${statut(c)}
     <p class="lead">${esc(c.statutTxt)}.</p>
     <div class="stats"><div><b>${ps.length}</b><span>propositions</span></div><div><b>${ps.filter(p => p.fin === "f" || p.fin === "c").length}</b><span>chiffrées</span></div>${R ? `<div><b>${rubs.length}<small>/${R.length}</small></b><span>thèmes</span></div>` : `<div><b>${themes.length}<small>/${DATA.themes.length}</small></b><span>sujets</span></div>`}</div>
-    <button type="button" class="cta" data-cmpwith="${c.id}">${uico("cols")}Comparer avec…</button>
     ${pc ? `<button class="jump" type="button" data-jump="parcours">Lire son parcours</button>` : ""}
     <p class="credit">${photoCredit(c)}</p>
   </section>
-  ${candJournal(id)}
   ${R ? `${rubNav(c, ps)}${rubs.map(([k, l]) => rubSection(c, ps, k, l)).join("")}${finEnsemble(c)}${progDocs(c)}`
   : `${themes.map(([k, l]) => `<section class="card"><h2 class="th-h">${svg(k)}${esc(l)}</h2><div class="props">${ps.filter(p => p.th === k).map(propItem).join("")}</div></section>`).join("")}
   ${silent.length ? `<p class="silent" style="padding-inline:4px">Aucune proposition relevée pour l'instant sur : ${silent.map(esc).join(", ")}.</p>` : ""}`}
   ${pc && !R ? parcoursHtml(pc, X) : ""}
   ${c.docs.length && !R ? `<section class="card"><h2>Ses documents</h2><div class="rows docs">${c.docs.map(d => { const s = SRC[d]; return `<a class="row" href="${esc(s.u)}" target="_blank" rel="noopener"><span class="txt"><b>${esc(s.t)}</b><span>${esc(s.p)} · ${esc(fmtDate(s.d))}</span></span>${EXT}</a>`; }).join("")}</div></section>` : ""}
+  ${candJournal(id)}
+  <button type="button" class="cta out" data-cmpwith="${c.id}">${uico("cols")}Comparer avec un autre candidat</button>
   ${c.faits.length ? `<section class="card"><h2>À savoir</h2><div class="prose">${c.faits.map(([t, s]) => `<p>${esc(t)} <span class="small">(${ext(SRC[s].u, esc(SRC[s].p))})</span></p>`).join("")}</div></section>` : ""}
   ${press.length ? `<section class="card"><h2>Dans l'actu</h2><div class="rows news">${press.map(p => { const s = SRC[p.s]; return `<a class="row" href="${esc(s.u)}" target="_blank" rel="noopener"><span class="txt"><b>${esc(p.txt)}</b><span><span class="src">${esc(s.p)}</span> · ${esc(fmtDate(p.d, true))}</span></span>${EXT}</a>`; }).join("")}</div></section>` : ""}
   ${pc && R ? parcoursHtml(pc, X) : ""}
@@ -1845,6 +1846,7 @@ const UICO = {
   compass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
   cols: '<rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/>',
   pulse: '<path d="M4 12h4l3-8 4 16 3-8h2"/>',
+  person: '<circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.4-3.8 4.3-5.8 7.5-5.8s6.1 2 7.5 5.8"/>',
   check: '<path d="M5 12l5 5 9-10"/>',
   play: '<path d="M8 5l11 7-11 7z"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
@@ -1931,9 +1933,9 @@ function screenHome() {
   <div class="sec-h"><h2>Par où veux-tu commencer ?</h2></div>
   ${door("#sujets", "compass", "Je ne sais pas par où commencer", "Découvrir par sujet", "Choisis tes sujets. Pour chaque question : la situation aujourd'hui, puis la réponse de chaque candidat.", "Choisir mes sujets")}
   ${door("#comparer", "cols", "J'hésite entre plusieurs candidats", "Comparer 2 ou 3 candidats", "Leurs réponses côte à côte, sur les questions que tu choisis. C'est toi qui compares.", "Choisir mes candidats")}
-  ${door("#changements", "pulse", "Je suis la campagne", "Ce qui a changé", "Nouvelles propositions, propositions modifiées, chiffrages, candidatures : ce qui a bougé depuis ta dernière visite.", "Voir les nouveautés", nNew ? `<span class="badge-new">+${pl(nNew, "proposition", "propositions")}</span>` : "")}
+  ${door("#candidats", "person", "Je veux connaître un candidat", "Découvrir un programme", "Ce que propose un candidat, thème par thème, avec ses documents et son parcours.", "Choisir un candidat")}
   ${last.length ? `<div class="sec-h"><h2>Dernières nouveautés</h2><a class="link" href="#changements">Tout voir</a></div>
-  <section class="card"><div class="rows">${last.map(e => `<a class="row" href="#changements"><span class="txt"><span class="hr-k">${esc(fmtJ(e.d))} · ${esc(jTags(e)[0])}</span><b>${frTypo(jLine(e, true))}</b></span></a>`).join("")}</div></section>` : ""}
+  <section class="card">${nNew ? `<p class="new-since"><span class="badge-new">+${pl(nNew, "proposition", "propositions")}</span> depuis ta dernière visite</p>` : ""}<div class="rows">${last.map(e => `<a class="row" href="#changements"><span class="txt"><span class="hr-k">${esc(fmtJ(e.d))} · ${esc(jTags(e)[0])}</span><b>${frTypo(jLine(e, true))}</b></span></a>`).join("")}</div></section>` : ""}
   <section class="trust">
     <h2>D'où viennent les infos ?</h2>
     <p class="ck">${uico("check")}<span>Des programmes officiels, des déclarations publiques et de la presse. Chaque phrase renvoie à sa source.</span></p>
