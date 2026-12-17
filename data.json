@@ -1,6 +1,6 @@
 {
  "maj": "2026-12-17",
- "version": 23,
+ "version": 24,
  "base": "2026-10-01",
  "themes": [
   [
@@ -190,7 +190,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "attal",
@@ -352,7 +353,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "dupont-aignan",
@@ -484,7 +486,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "glucksmann",
@@ -492,7 +495,7 @@
    "tri": "Glucksmann",
    "parti": "Place publique",
    "statut": "partiel",
-   "statutTxt": "Propositions annoncées par volets",
+   "statutTxt": "Propositions annoncées par volets ; programme complet annoncé pour le début de 2027",
    "faits": [
     [
      "Désigné candidat de la gauche sociale-démocrate à la présidentielle le 11 octobre 2026, après avoir remporté dès le premier tour la primaire « Choisir 2027 », avec 66,13 % des voix.",
@@ -635,7 +638,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "le-pen",
@@ -783,7 +787,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "melenchon",
@@ -980,7 +985,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "philippe",
@@ -1134,7 +1140,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "retailleau",
@@ -1284,7 +1291,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "roussel",
@@ -1425,7 +1433,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "zemmour",
@@ -1540,7 +1549,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "asselineau",
@@ -1671,7 +1681,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "batho",
@@ -1787,7 +1798,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "becht",
@@ -1931,7 +1943,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "bertrand",
@@ -2040,7 +2053,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "branco",
@@ -2171,7 +2185,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "cazeneuve",
@@ -2332,7 +2347,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "egger",
@@ -2444,7 +2460,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "kazib",
@@ -2570,7 +2587,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "labib",
@@ -2665,7 +2683,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "lalanne",
@@ -2775,7 +2794,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "lisnard",
@@ -2924,7 +2944,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "mikolajczak",
@@ -3012,7 +3033,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "philippot",
@@ -3119,15 +3141,16 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "villepin",
    "nom": "Dominique de Villepin",
    "tri": "Villepin",
    "parti": "La France humaniste",
-   "statut": "partiel",
-   "statutTxt": "Projet « France 2027 » publié par thèmes, dont 20 propositions économiques chiffrées",
+   "statut": "publie",
+   "statutTxt": "Programme « Réussir à nouveau » publié le 20 novembre 2026 : 258 propositions",
    "faits": [
     [
      "A officialisé sa candidature le 20 novembre 2026, lors d'une conférence de presse à Paris. Il exclut de participer à une primaire avec les héritiers du macronisme ou des alliés de l'extrême droite.",
@@ -3139,6 +3162,7 @@
     ]
    ],
    "docs": [
+    "lfh_reussir",
     "lfh_france2027",
     "lfh_economie"
    ],
@@ -3266,7 +3290,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "markovic",
@@ -3394,7 +3419,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "polony",
@@ -3473,7 +3499,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "mathieu",
@@ -3561,7 +3588,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "mlekuz",
@@ -3633,7 +3661,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   },
   {
    "id": "riner",
@@ -3641,7 +3670,7 @@
    "tri": "Riner",
    "parti": "Sans parti",
    "statut": "nonpublie",
-   "statutTxt": "Candidature annoncée le 9 novembre 2026, programme pas encore publié",
+   "statutTxt": "Programme pas encore publié ; dix engagements généraux sur son site de campagne",
    "faits": [
     [
      "A annoncé sa candidature le 9 novembre 2026, dans une vidéo sur les réseaux sociaux et un entretien au Parisien, avec le slogan « La France qu'on veut ».",
@@ -3653,7 +3682,9 @@
      "lcp_riner_annonce"
     ]
    ],
-   "docs": [],
+   "docs": [
+    "site_riner"
+   ],
    "parcours": {
     "chapo": [
      "Judoka, quintuple champion olympique, Teddy Riner se présente à l'élection présidentielle de 2027 en se disant « ni de droite, ni de gauche ». Il veut « relever la France » et être « le président qui réconcilie et qui fédère ».",
@@ -3727,7 +3758,8 @@
       ]
      ]
     }
-   }
+   },
+   "verif": "2026-12-17"
   }
  ],
  "propositions": [
@@ -8695,30 +8727,29 @@
   {
    "c": "villepin",
    "th": "etudes",
-   "t": "Supprimer Parcoursup",
-   "d": "Avec François Ruffin, il demande aussi un budget de l'éducation « sanctuarisé ».",
+   "t": "Faire de Parcoursup un outil d'aide à l'orientation",
+   "d": "Dans son programme, Parcoursup devient un outil d'aide à la décision pour les conseillers d'orientation.",
    "s": [
+    "lfh_rn_ch20",
     "afp_villepin_ruffin"
    ],
-   "aj": "2026-10-09",
    "fin": "s",
    "id": "p158",
    "plus": {
     "detail": [
      [
-      "Avec François Ruffin, il demande la fin de Parcoursup et un budget de l'éducation « sanctuarisé ».",
+      "Proposition 196 de son programme (20 novembre 2026) : découverte des métiers et des études dès le collège, orientation personnalisée, et Parcoursup recalibré comme outil d'aide à la décision pour les conseillers d'orientation.",
+      "lfh_rn_ch20"
+     ],
+     [
+      "En octobre 2026, avec François Ruffin, il avait appelé à la fin de Parcoursup et à un budget de l'éducation « sanctuarisé ».",
       "afp_villepin_ruffin"
      ]
     ],
-    "auj": [
-     [
-      "Au 11 juillet 2026, 576 749 lycéens avaient reçu au moins une proposition d'admission sur Parcoursup, sur 660 399 candidats lycéens.",
-      "sujet_etudes_parcoursup_tdb"
-     ]
-    ],
-    "maj": "2026-10-19"
+    "maj": "2026-12-17"
    },
-   "q": "parcoursup"
+   "q": "parcoursup",
+   "aj": "2026-10-09"
   },
   {
    "c": "villepin",
@@ -17303,6 +17334,955 @@
     ],
     "maj": "2026-12-15"
    }
+  },
+  {
+   "c": "villepin",
+   "th": "budget",
+   "t": "Une commission d'enquête sur la dégradation des comptes publics depuis dix ans",
+   "d": "Une commission d'enquête exceptionnelle sur les dix dernières années de finances publiques.",
+   "s": [
+    "lfh_rn_ch1",
+    "lcp_villepin_258"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p423",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 003 de son programme : une commission d'enquête exceptionnelle sur la dégradation des comptes publics au cours des dix dernières années.",
+      "lfh_rn_ch1",
+      "lcp_villepin_258"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "ecologie",
+   "t": "Un prix du carbone, avec un carburant encadré entre 1,75 € et 2,50 € le litre",
+   "d": "Fixer un prix du carbone en France et, si possible, au niveau international, en bornant le prix du carburant par les accises.",
+   "s": [
+    "lfh_rn_ch1"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p424",
+   "q": "fossiles",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 004 : un prix du carbone en France, et à l'international quand c'est possible.",
+      "lfh_rn_ch1"
+     ],
+     [
+      "Le prix du carburant serait encadré entre un plancher de 1,75 € et un plafond de 2,50 € le litre, en ajustant les accises ; le prix du gaz serait lui aussi encadré par rapport à celui de l'électricité.",
+      "lfh_rn_ch1"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "ecologie",
+   "t": "La neutralité carbone en 2050 inscrite dans la Constitution",
+   "d": "Inscrire dans la Charte de l'environnement la neutralité carbone en 2050 et une limite de 2 tonnes d'équivalent CO₂ par personne.",
+   "s": [
+    "lfh_rn_ch1"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p425",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 005 : inscrire dans la Constitution, en complétant la Charte de l'environnement, la neutralité carbone en 2050 et une limite de 2 tonnes d'équivalent CO₂ par personne.",
+      "lfh_rn_ch1"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "eco",
+   "t": "Pas de droits de succession jusqu'à 1 million d'euros en ligne directe, 50 à 60 % au-delà",
+   "d": "Exonérer les héritages en ligne directe jusqu'à 1 million d'euros, avec des taux de 50 à 60 % au-delà de 1 et 5 millions.",
+   "s": [
+    "lfh_rn_ch1"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p426",
+   "q": "heritage",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 009 : exonération des successions en ligne directe jusqu'à 1 million d'euros, puis des taux fortement progressifs, de 50 à 60 %, au-delà de 1 million et de 5 millions d'euros.",
+      "lfh_rn_ch1"
+     ],
+     [
+      "Les recettes supplémentaires alimenteraient un compte d'épargne bloqué pour chaque enfant né dans l'année.",
+      "lfh_rn_ch1"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "defense",
+   "t": "Viser 3,5 % du PIB pour la défense dans la prochaine loi de programmation",
+   "d": "Tenir l'effort de la loi de programmation militaire actuelle, puis préparer celle de 2031-2036 avec un objectif de 3,5 % du PIB.",
+   "s": [
+    "lfh_rn_ch6"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p427",
+   "q": "budget_armee",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 050 : maintenir l'effort de la loi de programmation militaire malgré les contraintes budgétaires, et préparer la loi 2031-2036 avec un objectif de dépenses de défense de 3,5 % du PIB, sous condition de croissance et d'état des comptes publics.",
+      "lfh_rn_ch6"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "defense",
+   "t": "Passer de 1 600 à 5 000 places de service militaire volontaire",
+   "d": "Développer les réserves et porter les places de service militaire volontaire de 1 600 à 5 000.",
+   "s": [
+    "lfh_rn_ch6"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p428",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 052 : renforcer le lien armées-nation en développant les réserves opérationnelles, avec les volontaires de la réserve citoyenne, et porter les places de service militaire volontaire de 1 600 à 5 000.",
+      "lfh_rn_ch6"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "immigration",
+   "t": "Négocier avec les pays d'origine pour faire appliquer les OQTF",
+   "d": "Une diplomatie migratoire pour obtenir des pays d'origine qu'ils reprennent les personnes sous obligation de quitter le territoire.",
+   "s": [
+    "lfh_rn_ch6"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p429",
+   "q": "irreguliers",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 053 : augmenter fortement les retours des personnes sous OQTF grâce à des traités bilatéraux, à la réciprocité sur les visas et aux documents consulaires, en priorité pour celles jugées dangereuses pour l'ordre public, avec des aides au retour volontaire.",
+      "lfh_rn_ch6"
+     ],
+     [
+      "Proposition 054 : la moitié des centres de rétention administrative serait réservée aux personnes sous OQTF jugées dangereuses.",
+      "lfh_rn_ch6"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "immigration",
+   "t": "Un Livre blanc puis une loi de programmation de l'immigration",
+   "d": "Après un an de concertation, une loi pluriannuelle fixant des objectifs annuels par catégorie d'immigration.",
+   "s": [
+    "lfh_rn_ch6",
+    "lcp_villepin_258"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p430",
+   "q": "immig_niveau",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 056 : un Livre blanc de l'immigration préparé pendant un an (conférence d'experts, conférence sociale, convention citoyenne, débat au Parlement), puis une loi de programmation pluriannuelle avec des objectifs annuels par catégorie.",
+      "lfh_rn_ch6",
+      "lcp_villepin_258"
+     ],
+     [
+      "Proposition 057 : une autorité indépendante d'information sur les migrations, rattachée à l'Insee et à la Dares.",
+      "lfh_rn_ch6"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "etat",
+   "t": "Rétablir l'ENA",
+   "d": "Rétablir l'École nationale d'administration, avec une formation commune des hauts fonctionnaires tout au long de la carrière.",
+   "s": [
+    "lfh_rn_ch6"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p431",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 060 : rétablir l'ENA, avec une formation commune tout au long de la vie pour les hauts fonctionnaires et un accès social élargi aux concours de catégorie A.",
+      "lfh_rn_ch6"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "etat",
+   "t": "Stabiliser le nombre de fonctionnaires et indexer leur point d'indice sur l'inflation",
+   "d": "Ne pas réduire les effectifs des trois fonctions publiques, et redéployer vers le terrain les postes libérés par l'IA et la simplification.",
+   "s": [
+    "lfh_rn_ch6"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p432",
+   "q": "fonctionnaires",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 063 : stabiliser le nombre d'agents dans les trois fonctions publiques, réindexer le point d'indice sur l'inflation, et redéployer vers les recrutements de terrain les capacités libérées par l'IA et la simplification.",
+      "lfh_rn_ch6"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "securite",
+   "t": "Une agence contre le narcotrafic sur le modèle de la DEA américaine",
+   "d": "Une agence de renseignement et d'enquête dédiée, pour viser les têtes de réseau et saisir leurs avoirs.",
+   "s": [
+    "lfh_rn_ch7"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p433",
+   "q": "narcotrafic",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 067 : une agence de renseignement anti-narcotrafic inspirée de la DEA américaine, qui réunirait enquêtes, renseignement financier et coopération internationale, pour démanteler les têtes de réseau et saisir les avoirs.",
+      "lfh_rn_ch7"
+     ],
+     [
+      "Proposition 066 : des unités spécialisées de police et de justice, dont environ 75 brigades spécialisées de terrain représentant 1 000 policiers expérimentés.",
+      "lfh_rn_ch7"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "securite",
+   "t": "3 milliards d'euros par an contre les violences faites aux femmes et aux enfants",
+   "d": "Une loi de programmation jusqu'en 2032, avec une protection sous 24 heures et un hébergement sous 72 heures.",
+   "s": [
+    "lfh_rn_ch7"
+   ],
+   "aj": "2026-12-17",
+   "fin": "c",
+   "id": "p434",
+   "a": {
+    "v": 3,
+    "nature": "cout",
+    "per": "an",
+    "h": "par an jusqu'en 2032, montant inscrit au programme"
+   },
+   "q": "violences",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 068 : une loi de programmation de 3 milliards d'euros par an jusqu'en 2032, avec une évaluation systématique du danger, une protection sous 24 heures et un hébergement sous 72 heures.",
+      "lfh_rn_ch7"
+     ],
+     [
+      "Proposition 069 : un parquet national dédié aux violences faites aux femmes et aux enfants.",
+      "lfh_rn_ch7"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "securite",
+   "t": "15 000 places en centres éducatifs fermés pour les primo-délinquants",
+   "d": "Une alternative à la prison pour les jeunes, gérée par la Justice et l'Éducation nationale.",
+   "s": [
+    "lfh_rn_ch7"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p435",
+   "q": "sanctions",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 072 : 15 000 places dans des établissements éducatifs fermés de nouvelle génération pour les primo-délinquants, sous la double tutelle de la Justice et de l'Éducation nationale.",
+      "lfh_rn_ch7"
+     ],
+     [
+      "Proposition 071 : 5 000 places de plus à l'Epide, pour prévenir le décrochage.",
+      "lfh_rn_ch7"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "travail",
+   "t": "Un euro pour les salariés pour deux euros de dividendes",
+   "d": "Étendre la participation aux entreprises de plus de 50 salariés et lier les dividendes au partage avec les salariés.",
+   "s": [
+    "lfh_rn_ch12"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p436",
+   "q": "salaires",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 105 : étendre la participation aux entreprises de plus de 50 salariés, avec des incitations dès 10 salariés ; pour deux euros de dividendes, un euro irait à la participation des salariés, dont la moitié pour la moitié la moins payée.",
+      "lfh_rn_ch12"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "travail",
+   "t": "30 % des sièges des conseils d'administration pour les salariés",
+   "d": "Dans les entreprises de plus de 1 000 salariés.",
+   "s": [
+    "lfh_rn_ch16"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p437",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 155 : réserver 30 % des sièges des conseils d'administration aux salariés dans les entreprises de plus de 1 000 salariés, et encourager les plus petites à faire de même.",
+      "lfh_rn_ch16"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "retraites",
+   "t": "Une retraite par points, à l'âge que l'on choisit, décidée par référendum en 2028",
+   "d": "Un régime de base par points géré par les partenaires sociaux, après un an de concertation et un référendum en avril 2028.",
+   "s": [
+    "lfh_rn_ch16",
+    "lcp_villepin_258"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p438",
+   "q": "age_retraite",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 161 : un an de concertation (commission d'experts et de citoyens, conférence sociale, convention citoyenne), un débat au Parlement jusqu'en avril 2028, puis un référendum.",
+      "lfh_rn_ch16",
+      "lcp_villepin_258"
+     ],
+     [
+      "Proposition 162 : trois étages obligatoires. Un minimum de pension garanti par l'État ; un régime principal par points et par répartition pour les salariés du privé, qui fusionnerait le régime général et l'Agirc-Arrco, géré par les partenaires sociaux ; une part de capitalisation publique à rendement fixe, avec 15 milliards d'euros par an versés sur des comptes individuels.",
+      "lfh_rn_ch16"
+     ],
+     [
+      "Chacun partirait à l'âge de son choix, avec une formule fondée sur ses points, la valeur du point et l'espérance de vie selon le métier ; la pénibilité donnerait des points en plus.",
+      "lfh_rn_ch16"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "logement",
+   "t": "Une garantie universelle contre les loyers impayés",
+   "d": "Les assureurs habitation couvriraient les propriétaires contre les impayés, quel que soit le locataire.",
+   "s": [
+    "lfh_rn_ch12"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p439",
+   "q": "loyers",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 111 : une garantie locative universelle, qui obligerait les assureurs habitation à couvrir les propriétaires contre les loyers impayés, quel que soit le locataire.",
+      "lfh_rn_ch12"
+     ],
+     [
+      "Proposition 107 : parmi les 500 000 logements par an, 100 000 logements sociaux par an.",
+      "lfh_rn_ch12"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "pouvoir",
+   "t": "Des cartes mobilité de 100 € dans les communes de moins de 3 500 habitants",
+   "d": "Distribuées par les maires selon les revenus et les besoins, utilisables dans les stations-service locales.",
+   "s": [
+    "lfh_rn_ch12"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p440",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 112 : les maires des communes de moins de 3 500 habitants distribueraient des cartes mobilité de 100 euros, selon les revenus et les besoins, utilisables dans les stations-service locales.",
+      "lfh_rn_ch12"
+     ],
+     [
+      "Proposition 113 : un service quotidien de transport public à prix unique au kilomètre entre préfectures, sous-préfectures, capitales régionales et métropoles.",
+      "lfh_rn_ch12"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "ecologie",
+   "t": "Des contrats longs entre agriculteurs, industriels et distributeurs, avec volumes et prix",
+   "d": "Étendre les contrats écrits Égalim aux céréales, fruits et légumes, et faire signer des contrats de filière sur plusieurs années.",
+   "s": [
+    "lfh_rn_ch12"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p441",
+   "q": "agriculture",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 119 : étendre les contrats écrits Égalim aux céréales, fruits et légumes, renforcer les contrôles de la DGCCRF et garantir le paiement des matières premières agricoles.",
+      "lfh_rn_ch12"
+     ],
+     [
+      "Proposition 120 : l'État réunirait producteurs, coopératives, industriels et distributeurs de chaque grande filière pour signer des contrats longs fixant volumes et prix.",
+      "lfh_rn_ch12"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "social",
+   "t": "Un plafond annuel de reste à charge en santé, selon les revenus",
+   "d": "Limiter chaque année ce que chacun paie de sa poche pour se soigner, et clarifier le rôle de la Sécurité sociale et des complémentaires.",
+   "s": [
+    "lfh_rn_ch13"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p442",
+   "q": "remboursement",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 126 : plafonner le reste à charge annuel de chaque assuré selon ses revenus, et clarifier les rôles respectifs de l'Assurance maladie et des complémentaires.",
+      "lfh_rn_ch13"
+     ],
+     [
+      "Proposition 124 : augmenter de 50 % les dépenses de prévention sur le quinquennat.",
+      "lfh_rn_ch13"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "etudes",
+   "t": "Des bourses de 400 € par mois pour les 18-25 ans, remboursables sans intérêt",
+   "d": "Des bourses pluriannuelles sur projet d'études ou d'entreprise, remboursées ensuite selon les revenus, par l'impôt.",
+   "s": [
+    "lfh_rn_ch15"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p443",
+   "q": "etudiants",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 147 : des bourses pluriannuelles de 400 euros par mois pour les 18-25 ans, attribuées sur un projet d'études ou d'entreprise, remboursables à taux zéro avec une condition de revenus appliquée ensuite par l'impôt sur le revenu.",
+      "lfh_rn_ch15"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "travail",
+   "t": "Un emploi ou une formation garantis aux 18-25 ans sans activité",
+   "d": "Pour les jeunes ni en emploi, ni en études, ni en formation, avec les collectivités, les associations et les missions locales.",
+   "s": [
+    "lfh_rn_ch15"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p444",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 148 : garantir un emploi ou une formation à tous les 18-25 ans ni en emploi, ni en formation, ni scolarisés, par des contrats avec les collectivités, les associations et les missions locales.",
+      "lfh_rn_ch15"
+     ],
+     [
+      "Proposition 145 : un plan de santé mentale pour la jeunesse, avec un rendez-vous annuel à des âges clés avec un psychologue.",
+      "lfh_rn_ch15"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "social",
+   "t": "100 000 places en Ehpad et en logements intermédiaires sur dix ans",
+   "d": "Pour le grand âge, avec au moins une unité de soins palliatifs par département d'ici 2030.",
+   "s": [
+    "lfh_rn_ch15"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p445",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 151 : construire 100 000 places en Ehpad et en logements intermédiaires pour le grand âge, programmées sur dix ans.",
+      "lfh_rn_ch15"
+     ],
+     [
+      "Proposition 152 : au moins une unité de soins palliatifs et une maison d'accompagnement par département d'ici 2030.",
+      "lfh_rn_ch15"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "numerique",
+   "t": "Soumettre à la CSG les jetons d'IA consommés par les entreprises",
+   "d": "Pour aider à financer la protection sociale.",
+   "s": [
+    "lfh_rn_ch16"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p446",
+   "q": "encadrer_ia",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 159 : soumettre à la CSG la consommation de jetons d'intelligence artificielle par les entreprises, pour contribuer au financement de la protection sociale.",
+      "lfh_rn_ch16"
+     ],
+     [
+      "Proposition 160 : dans les entreprises de plus de 50 salariés exposées à l'IA, des réunions régulières du comité social pour informer et consulter les salariés.",
+      "lfh_rn_ch16"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "education",
+   "t": "Les enseignants augmentés d'au moins 10 %",
+   "d": "Et une conférence sociale sur les carrières enseignantes.",
+   "s": [
+    "lfh_rn_ch20"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p447",
+   "q": "profs_salaire",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 189 : revaloriser d'au moins 10 % la rémunération des enseignants et réunir une conférence sociale sur leurs carrières.",
+      "lfh_rn_ch20"
+     ],
+     [
+      "Proposition 188 : protéger le budget de l'éducation en euros constants, pour viser environ 20 % de dépenses en plus par élève en dix ans.",
+      "lfh_rn_ch20"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "education",
+   "t": "Des objectifs de mixité sociale pour l'enseignement privé, liés à son financement public",
+   "d": "Des objectifs clairs et des chiffres publiés chaque année, avec un financement lié à l'origine sociale des élèves.",
+   "s": [
+    "lfh_rn_ch20"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p448",
+   "q": "mixite",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 194 : les écoles privées, largement financées par l'argent public, contribueraient à la mixité sociale avec des objectifs clairs, des chiffres publiés chaque année et un financement public lié à l'origine sociale des élèves.",
+      "lfh_rn_ch20"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "villepin",
+   "th": "education",
+   "t": "Interdire le portable à l'école et limiter l'exposition des enfants à l'IA",
+   "d": "Une exposition à l'IA encadrée par étapes selon l'âge et l'usage.",
+   "s": [
+    "lfh_rn_ch20"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p449",
+   "plus": {
+    "detail": [
+     [
+      "Proposition 193 : limiter par étapes, selon l'âge et l'usage, l'exposition des enfants à l'IA, interdire le téléphone portable dans l'enceinte des écoles et protéger des temps sans écran.",
+      "lfh_rn_ch20"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "glucksmann",
+   "th": "institutions",
+   "t": "La proportionnelle aux législatives, avant toute dissolution",
+   "d": "Instaurer la proportionnelle « sitôt élu président », « avant toute élection législative ».",
+   "s": [
+    "lcp_glucksmann_proportionnelle",
+    "ps_glucksmann_meeting"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p450",
+   "q": "elections",
+   "plus": {
+    "detail": [
+     [
+      "Il « instaurera la proportionnelle », « sitôt élu président », « avant toute élection législative ».",
+      "lcp_glucksmann_proportionnelle"
+     ],
+     [
+      "Il dissoudrait ensuite l'Assemblée nationale.",
+      "ps_glucksmann_meeting"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "glucksmann",
+   "th": "institutions",
+   "t": "Supprimer le 49.3",
+   "d": "La procédure qui permet de faire adopter un texte sans vote de l'Assemblée.",
+   "s": [
+    "ps_glucksmann_meeting"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p451",
+   "q": "constitution",
+   "plus": {
+    "detail": [
+     [
+      "Lors de son meeting du 6 décembre 2026, il « promet notamment de supprimer le 49.3 ».",
+      "ps_glucksmann_meeting"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "glucksmann",
+   "th": "travail",
+   "t": "85 à 150 € de plus pour les salariés sous 4 000 € nets par mois",
+   "d": "Une hausse des salaires annoncée lors de son premier grand meeting.",
+   "s": [
+    "ps_glucksmann_meeting"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p452",
+   "q": "salaires",
+   "plus": {
+    "detail": [
+     [
+      "« Une hausse des salaires de 85 à 150 euros pour les salariés touchant moins de 4 000 euros nets mensuels ».",
+      "ps_glucksmann_meeting"
+     ],
+     [
+      "L'article ne précise ni la fréquence de la hausse ni la façon de la mettre en œuvre. Il dit que chaque mesure sera financée dans une « trajectoire budgétaire sérieuse ».",
+      "ps_glucksmann_meeting"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "glucksmann",
+   "th": "etat",
+   "t": "Une loi pluriannuelle pour les finances des collectivités",
+   "d": "Donner aux communes, départements et régions une visibilité sur plusieurs années.",
+   "s": [
+    "ps_glucksmann_meeting"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p453",
+   "q": "territoires",
+   "plus": {
+    "detail": [
+     [
+      "Il veut « proposer une loi pluriannuelle des finances locales ».",
+      "ps_glucksmann_meeting"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "glucksmann",
+   "th": "eco",
+   "t": "Un « état d'urgence industriel »",
+   "d": "Annoncé lors de son premier grand meeting, sans détail à ce stade.",
+   "s": [
+    "ps_glucksmann_meeting"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p454",
+   "q": "industrie",
+   "plus": {
+    "detail": [
+     [
+      "Il veut « mettre en œuvre un état d'urgence industriel ».",
+      "ps_glucksmann_meeting"
+     ],
+     [
+      "Le programme complet doit être présenté en début d'année 2027.",
+      "ps_glucksmann_meeting"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "le-pen",
+   "th": "institutions",
+   "t": "Un référendum d'initiative populaire à partir de 2 millions de signatures",
+   "d": "Sur des propositions de loi, sans pouvoir modifier la Constitution.",
+   "s": [
+    "afp_lepen_rip"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p455",
+   "q": "ric",
+   "plus": {
+    "detail": [
+     [
+      "« Deux millions de signatures paraissent un seuil acceptable pour déclencher un référendum », dit-elle le 9 décembre 2026.",
+      "afp_lepen_rip"
+     ],
+     [
+      "Ce référendum porterait sur des propositions de loi et pourrait reprendre un texte censuré par le Conseil constitutionnel, mais ne pourrait pas modifier la Constitution.",
+      "afp_lepen_rip"
+     ],
+     [
+      "Elle défendait depuis 2012 un seuil de 500 000 signatures.",
+      "afp_lepen_rip"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "le-pen",
+   "th": "institutions",
+   "t": "Revenir au septennat",
+   "d": "Un mandat présidentiel de sept ans ; unique ou renouvelable, ce n'est pas encore tranché.",
+   "s": [
+    "afp_lepen_rip"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p456",
+   "q": "constitution",
+   "plus": {
+    "detail": [
+     [
+      "Elle propose un retour au septennat ; la question d'un mandat unique ou renouvelable n'est pas tranchée.",
+      "afp_lepen_rip"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "le-pen",
+   "th": "immigration",
+   "t": "Supprimer le droit du sol par une révision constitutionnelle soumise à référendum",
+   "d": "Avec la « priorité nationale », par la voie de l'article 11 de la Constitution.",
+   "s": [
+    "afp_lepen_rip",
+    "lcp_lepen_outremer"
+   ],
+   "aj": "2026-12-17",
+   "fin": "s",
+   "id": "p457",
+   "q": "droit_sol",
+   "plus": {
+    "detail": [
+     [
+      "Elle veut une réforme constitutionnelle incluant la « priorité nationale » et la fin du droit du sol, qu'elle soumettrait à référendum par l'article 11.",
+      "afp_lepen_rip"
+     ],
+     [
+      "Le RN veut aussi abroger le droit du sol dans les outre-mer, en citant la Guyane et Mayotte.",
+      "lcp_lepen_outremer"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "le-pen",
+   "th": "etat",
+   "t": "Une loi de programmation sur douze ans pour les outre-mer",
+   "d": "Votée dès les premiers mois du mandat, avec 10 % de plus pour l'effort de l'État outre-mer.",
+   "s": [
+    "lcp_lepen_outremer"
+   ],
+   "aj": "2026-12-17",
+   "fin": "c",
+   "id": "p458",
+   "a": {
+    "v": 3,
+    "nature": "cout",
+    "per": "total",
+    "h": "hausse de l'effort de l'État outre-mer sur le quinquennat, montant annoncé"
+   },
+   "plus": {
+    "detail": [
+     [
+      "Une loi sur douze ans avec des objectifs chiffrés, votée dès les premiers mois du mandat, pour bâtir l'« autonomie économique » et une « autosuffisance alimentaire et énergétique ».",
+      "lcp_lepen_outremer"
+     ],
+     [
+      "Une hausse de 10 % de l'effort de l'État outre-mer, soit près de trois milliards d'euros sur le quinquennat.",
+      "lcp_lepen_outremer"
+     ],
+     [
+      "Chaque résident aurait droit à un aller-retour annuel vers l'Hexagone à prix encadré ; une réforme de l'octroi de mer et un grand ministère des Outre-mer sont aussi prévus.",
+      "lcp_lepen_outremer"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "polony",
+   "th": "travail",
+   "t": "250 € nets de plus par mois jusqu'à 4 500 € bruts",
+   "d": "En transférant une partie des cotisations sociales vers la CSG.",
+   "s": [
+    "em_polony_250"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p459",
+   "q": "salaires",
+   "plus": {
+    "detail": [
+     [
+      "Elle propose 250 euros nets de plus par mois aux salariés payés jusqu'à 4 500 euros bruts, en transférant une partie des cotisations vers la CSG ; elle en a défendu le principe sur franceinfo le 12 décembre 2026.",
+      "em_polony_250"
+     ],
+     [
+      "Le barème et le coût complet restent à préciser.",
+      "em_polony_250"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
+  },
+  {
+   "c": "riner",
+   "th": "budget",
+   "t": "Financer la défense et l'industrie surtout par des emprunts auprès des Français",
+   "d": "Un des dix engagements de son site de campagne, sans montant.",
+   "s": [
+    "site_riner"
+   ],
+   "aj": "2026-12-17",
+   "fin": "n",
+   "id": "p460",
+   "plus": {
+    "detail": [
+     [
+      "Engagement « Souveraineté » : emprunter principalement auprès des citoyens français pour financer la défense, l'industrie, la cybersécurité et l'agriculture.",
+      "site_riner"
+     ]
+    ],
+    "maj": "2026-12-17"
+   }
   }
  ],
  "sources": {
@@ -22744,6 +23724,118 @@
    "d": "2026-12-16",
    "type": "sondage",
    "u": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf"
+  },
+  "lfh_reussir": {
+   "t": "Réussir à nouveau : le programme en 258 propositions",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+  },
+  "lcp_villepin_258": {
+   "t": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+   "p": "LCP",
+   "d": "2026-11-20",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+  },
+  "ps_glucksmann_meeting": {
+   "t": "« Jupiter c'est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+   "p": "Public Sénat",
+   "d": "2026-12-06",
+   "type": "presse",
+   "u": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+  },
+  "lcp_glucksmann_proportionnelle": {
+   "t": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l'Assemblée",
+   "p": "LCP",
+   "d": "2026-12-07",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
+  },
+  "afp_lepen_rip": {
+   "t": "Le Pen toujours pour le référendum d'initiative populaire, mais à partir de 2 millions de signatures",
+   "p": "La Gazette France (dépêche AFP)",
+   "d": "2026-12-09",
+   "type": "presse",
+   "u": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures"
+  },
+  "lcp_lepen_outremer": {
+   "t": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone: ce que promet Marine Le Pen aux outre-mer pour 2027",
+   "p": "LCP",
+   "d": "2026-11-27",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+  },
+  "em_polony_250": {
+   "t": "250 euros nets de plus : comment Natacha Polony veut financer la hausse des salaires",
+   "p": "Économie Matin",
+   "d": "2026-12-12",
+   "type": "presse",
+   "u": "https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg"
+  },
+  "site_riner": {
+   "t": "La France qu'on veut : dix engagements",
+   "p": "Site de campagne de Teddy Riner",
+   "d": "2026-12-17",
+   "type": "officiel",
+   "u": "https://riner2027.fr/"
+  },
+  "lfh_rn_ch1": {
+   "t": "Réussir à nouveau, chapitre 1 : Et si on se disait tout ?",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+  },
+  "lfh_rn_ch6": {
+   "t": "Réussir à nouveau, chapitre 6 : La République courageuse",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+  },
+  "lfh_rn_ch7": {
+   "t": "Réussir à nouveau, chapitre 7 : Mettre en sécurité et exercer l'autorité de l'État",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+  },
+  "lfh_rn_ch12": {
+   "t": "Réussir à nouveau, chapitre 12 : Rendre aux Français le pouvoir de vivre",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+  },
+  "lfh_rn_ch13": {
+   "t": "Réussir à nouveau, chapitre 13 : La santé en partage",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+  },
+  "lfh_rn_ch15": {
+   "t": "Réussir à nouveau, chapitre 15 : Une politique des âges de la vie et de la responsabilité personnelle",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+  },
+  "lfh_rn_ch16": {
+   "t": "Réussir à nouveau, chapitre 16 : La démocratie du travail",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+  },
+  "lfh_rn_ch20": {
+   "t": "Réussir à nouveau, chapitre 20 : Deuxième fondation de l'avenir",
+   "p": "La France humaniste (son mouvement)",
+   "d": "2026-11-20",
+   "type": "officiel",
+   "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
   }
  },
  "presse": [
@@ -27328,6 +28420,17 @@
  "journal": [
   {
    "aj": "2026-12-17",
+   "d": "2026-12-17",
+   "k": "nouv",
+   "c": "riner",
+   "id": "p460",
+   "t": "Financer la défense et l'industrie surtout par des emprunts auprès des Français",
+   "s": [
+    "site_riner"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
    "d": "2026-12-16",
    "k": "cand",
    "lab": "Justice",
@@ -27353,6 +28456,95 @@
   },
   {
    "aj": "2026-12-17",
+   "d": "2026-12-12",
+   "k": "nouv",
+   "c": "polony",
+   "id": "p459",
+   "t": "250 € nets de plus par mois jusqu'à 4 500 € bruts",
+   "s": [
+    "em_polony_250"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-09",
+   "k": "nouv",
+   "c": "le-pen",
+   "id": "p455",
+   "t": "Un référendum d'initiative populaire à partir de 2 millions de signatures",
+   "s": [
+    "afp_lepen_rip"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-09",
+   "k": "nouv",
+   "c": "le-pen",
+   "id": "p456",
+   "t": "Revenir au septennat",
+   "s": [
+    "afp_lepen_rip"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-06",
+   "k": "nouv",
+   "c": "glucksmann",
+   "id": "p450",
+   "t": "La proportionnelle aux législatives, avant toute dissolution",
+   "s": [
+    "lcp_glucksmann_proportionnelle",
+    "ps_glucksmann_meeting"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-06",
+   "k": "nouv",
+   "c": "glucksmann",
+   "id": "p451",
+   "t": "Supprimer le 49.3",
+   "s": [
+    "ps_glucksmann_meeting"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-06",
+   "k": "nouv",
+   "c": "glucksmann",
+   "id": "p452",
+   "t": "85 à 150 € de plus pour les salariés sous 4 000 € nets par mois",
+   "s": [
+    "ps_glucksmann_meeting"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-06",
+   "k": "nouv",
+   "c": "glucksmann",
+   "id": "p453",
+   "t": "Une loi pluriannuelle pour les finances des collectivités",
+   "s": [
+    "ps_glucksmann_meeting"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-12-06",
+   "k": "nouv",
+   "c": "glucksmann",
+   "id": "p454",
+   "t": "Un « état d'urgence industriel »",
+   "s": [
+    "ps_glucksmann_meeting"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
    "d": "2026-12-03",
    "k": "cand",
    "lab": "Retrait",
@@ -27365,6 +28557,35 @@
   },
   {
    "aj": "2026-12-17",
+   "d": "2026-11-27",
+   "k": "nouv",
+   "c": "le-pen",
+   "id": "p457",
+   "t": "Supprimer le droit du sol par une révision constitutionnelle soumise à référendum",
+   "s": [
+    "afp_lepen_rip",
+    "lcp_lepen_outremer"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-27",
+   "k": "nouv",
+   "c": "le-pen",
+   "id": "p458",
+   "t": "Une loi de programmation sur douze ans pour les outre-mer",
+   "s": [
+    "lcp_lepen_outremer"
+   ],
+   "a1": {
+    "v": 3,
+    "nature": "cout",
+    "per": "total",
+    "h": "hausse de l'effort de l'État outre-mer sur le quinquennat, montant annoncé"
+   }
+  },
+  {
+   "aj": "2026-12-17",
    "d": "2026-11-21",
    "k": "cand",
    "lab": "Retrait",
@@ -27374,6 +28595,337 @@
    "s": [
     "f24_ruffin_retrait",
     "of_ruffin_retrait"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "cand",
+   "lab": "Programme",
+   "c": "villepin",
+   "txt": "Dominique de Villepin a publié le 20 novembre 2026, le jour de sa déclaration de candidature, son programme « Réussir à nouveau » : 258 propositions en quatre parties.",
+   "court": "Dominique de Villepin publie son programme : 258 propositions",
+   "s": [
+    "lcp_villepin_258",
+    "lfh_reussir"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "modif",
+   "c": "villepin",
+   "id": "p158",
+   "avant": "Supprimer Parcoursup",
+   "apres": "Faire de Parcoursup un outil d'aide à l'orientation",
+   "s": [
+    "lfh_rn_ch20"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p423",
+   "t": "Une commission d'enquête sur la dégradation des comptes publics depuis dix ans",
+   "s": [
+    "lfh_rn_ch1",
+    "lcp_villepin_258"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p424",
+   "t": "Un prix du carbone, avec un carburant encadré entre 1,75 € et 2,50 € le litre",
+   "s": [
+    "lfh_rn_ch1"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p425",
+   "t": "La neutralité carbone en 2050 inscrite dans la Constitution",
+   "s": [
+    "lfh_rn_ch1"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p426",
+   "t": "Pas de droits de succession jusqu'à 1 million d'euros en ligne directe, 50 à 60 % au-delà",
+   "s": [
+    "lfh_rn_ch1"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p427",
+   "t": "Viser 3,5 % du PIB pour la défense dans la prochaine loi de programmation",
+   "s": [
+    "lfh_rn_ch6"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p428",
+   "t": "Passer de 1 600 à 5 000 places de service militaire volontaire",
+   "s": [
+    "lfh_rn_ch6"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p429",
+   "t": "Négocier avec les pays d'origine pour faire appliquer les OQTF",
+   "s": [
+    "lfh_rn_ch6"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p430",
+   "t": "Un Livre blanc puis une loi de programmation de l'immigration",
+   "s": [
+    "lfh_rn_ch6",
+    "lcp_villepin_258"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p431",
+   "t": "Rétablir l'ENA",
+   "s": [
+    "lfh_rn_ch6"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p432",
+   "t": "Stabiliser le nombre de fonctionnaires et indexer leur point d'indice sur l'inflation",
+   "s": [
+    "lfh_rn_ch6"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p433",
+   "t": "Une agence contre le narcotrafic sur le modèle de la DEA américaine",
+   "s": [
+    "lfh_rn_ch7"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p434",
+   "t": "3 milliards d'euros par an contre les violences faites aux femmes et aux enfants",
+   "s": [
+    "lfh_rn_ch7"
+   ],
+   "a1": {
+    "v": 3,
+    "nature": "cout",
+    "per": "an",
+    "h": "par an jusqu'en 2032, montant inscrit au programme"
+   }
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p435",
+   "t": "15 000 places en centres éducatifs fermés pour les primo-délinquants",
+   "s": [
+    "lfh_rn_ch7"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p436",
+   "t": "Un euro pour les salariés pour deux euros de dividendes",
+   "s": [
+    "lfh_rn_ch12"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p437",
+   "t": "30 % des sièges des conseils d'administration pour les salariés",
+   "s": [
+    "lfh_rn_ch16"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p438",
+   "t": "Une retraite par points, à l'âge que l'on choisit, décidée par référendum en 2028",
+   "s": [
+    "lfh_rn_ch16",
+    "lcp_villepin_258"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p439",
+   "t": "Une garantie universelle contre les loyers impayés",
+   "s": [
+    "lfh_rn_ch12"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p440",
+   "t": "Des cartes mobilité de 100 € dans les communes de moins de 3 500 habitants",
+   "s": [
+    "lfh_rn_ch12"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p441",
+   "t": "Des contrats longs entre agriculteurs, industriels et distributeurs, avec volumes et prix",
+   "s": [
+    "lfh_rn_ch12"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p442",
+   "t": "Un plafond annuel de reste à charge en santé, selon les revenus",
+   "s": [
+    "lfh_rn_ch13"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p443",
+   "t": "Des bourses de 400 € par mois pour les 18-25 ans, remboursables sans intérêt",
+   "s": [
+    "lfh_rn_ch15"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p444",
+   "t": "Un emploi ou une formation garantis aux 18-25 ans sans activité",
+   "s": [
+    "lfh_rn_ch15"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p445",
+   "t": "100 000 places en Ehpad et en logements intermédiaires sur dix ans",
+   "s": [
+    "lfh_rn_ch15"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p446",
+   "t": "Soumettre à la CSG les jetons d'IA consommés par les entreprises",
+   "s": [
+    "lfh_rn_ch16"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p447",
+   "t": "Les enseignants augmentés d'au moins 10 %",
+   "s": [
+    "lfh_rn_ch20"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p448",
+   "t": "Des objectifs de mixité sociale pour l'enseignement privé, liés à son financement public",
+   "s": [
+    "lfh_rn_ch20"
+   ]
+  },
+  {
+   "aj": "2026-12-17",
+   "d": "2026-11-20",
+   "k": "nouv",
+   "c": "villepin",
+   "id": "p449",
+   "t": "Interdire le portable à l'école et limiter l'exposition des enfants à l'IA",
+   "s": [
+    "lfh_rn_ch20"
    ]
   },
   {

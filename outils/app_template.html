@@ -24,7 +24,7 @@
 </script>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}</style>
 <title>Programmes 2027</title>
-<meta name="description" content="Comprendre les propositions, comparer les candidats, te faire ton propre avis : les programmes de la présidentielle 2027, sujet par sujet, avec leurs sources.">
+<meta name="description" content="Découvre les grands enjeux, comprends les propositions et compare les candidats de la présidentielle 2027 sur les sujets qui comptent pour toi, avec leurs sources.">
 
 <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -219,6 +219,11 @@ a.cand-h:hover b { color: var(--bleu); }
 .profile h1 { font-size: 1.7rem; }
 .profile .party { color: var(--ink-2); font-size: 0.92rem; }
 .stats { display: flex; gap: 10px; width: 100%; }
+.etat { width: 100%; display: grid; gap: 6px; padding-top: 12px; border-top: 1px solid var(--line); }
+.etat-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
+.etat-h h2 { font-size: 1rem; margin: 0; }
+.etat p { margin: 0; color: var(--ink-2); }
+.etat p b { color: var(--ink); }
 .stats div { flex: 1; background: var(--chip); border-radius: 12px; padding: 10px 12px; display: grid; align-content: start; }
 .stats b { font-family: var(--f-display); font-size: 1.5rem; line-height: 1.1; }
 .stats span { font-size: 0.78rem; color: var(--ink-2); }
@@ -1199,6 +1204,16 @@ function candJournal(id) {
   if (!list.length) return "";
   return `<section class="card"><h2>Ce qui a changé <a href="#changements">Tout voir</a></h2><div class="rows">${list.map(e => `<div class="row"><span class="txt"><span class="hr-k">${esc(fmtJ(e.d))} · ${esc(jTags(e)[0])}</span><b>${frTypo(jLine(e, false))}</b></span></div>`).join("")}</div></section>`;
 }
+/* État du programme : où en est la publication, ce que l'appli recense, et quand nous avons vérifié pour la dernière fois */
+function etatProg(c, ps, nT, totT, rub) {
+  const nC = ps.filter(p => p.fin === "f" || p.fin === "c").length;
+  const grp = rub ? "grandes thématiques" : "sujets";
+  const cov = nT === totT ? `sur les ${totT} ${grp}` : `sur ${nT} des ${totT} ${grp}`;
+  return `<div class="etat"><div class="etat-h"><h2>État du programme</h2>${statut(c)}</div>
+    <p>${esc(c.statutTxt)}.</p>
+    <p><b>${pl(ps.length, "proposition recensée", "propositions recensées")}</b> ${cov}${nC ? `, dont ${nC} chiffrée${nC > 1 ? "s" : ""}` : ""}.</p>
+    ${c.verif ? `<p class="small">Dernière vérification le ${esc(fmtDate(c.verif))}.</p>` : ""}</div>`;
+}
 function screenCandidat(id) {
   const c = CAND[id]; if (!c) return screenCandidats();
   const ps = propsOf(id);
@@ -1212,9 +1227,7 @@ function screenCandidat(id) {
   <section class="card profile">
     <div class="who">${mono(id, "l")}<div><h1>${esc(c.nom)}</h1><div class="party">${esc(c.parti)}</div></div></div>
     ${pc ? `<p class="chapo">${esc(pc.chapo[0])}${pc.chapo[1].map(X.ref).join("")}${R ? "" : " " + esc(themeLine(ps))}</p>` : ""}
-    ${statut(c)}
-    <p class="lead">${esc(c.statutTxt)}.</p>
-    <div class="stats"><div><b>${ps.length}</b><span>propositions</span></div><div><b>${ps.filter(p => p.fin === "f" || p.fin === "c").length}</b><span>chiffrées</span></div>${R ? `<div><b>${rubs.length}<small>/${R.length}</small></b><span>thèmes</span></div>` : `<div><b>${themes.length}<small>/${DATA.themes.length}</small></b><span>sujets</span></div>`}</div>
+    ${etatProg(c, ps, R ? rubs.length : themes.length, R ? R.length : DATA.themes.length, !!R)}
     ${pc ? `<button class="jump" type="button" data-jump="parcours">Lire son parcours</button>` : ""}
     <p class="credit">${photoCredit(c)}</p>
   </section>
@@ -1638,6 +1651,7 @@ function screenMethode() {
   <section class="card prose">
     <p><b>Les candidats.</b> Toutes les personnes qui ont annoncé publiquement leur candidature, avec le même traitement pour chacune. Celles qui renoncent, ou qui perdent une primaire, sont retirées de la liste : elles restent mentionnées en bas de l'onglet Candidats, avec la date et la raison. À partir de mars 2027, l'appli suivra la liste officielle publiée par le Conseil constitutionnel.</p>
     <p><b>Les propositions.</b> Uniquement des propositions rendues publiques pour 2027. Chacune est résumée en une phrase, avec un lien vers le document ou l'article d'origine. Le texte complet reste chez le candidat ou le média cité. Quand la seule source trouvée est un comparateur, la proposition porte la mention « À confirmer » : elle doit encore être confirmée par un document du candidat ou un média.</p>
+    <p><b>État du programme.</b> La page de chaque candidat indique où en est la publication de son programme, combien de propositions l'appli recense, combien des 11 grandes thématiques elles couvrent, et la date de notre dernière vérification. Vérifier, c'est rechercher ce que le candidat a annoncé depuis la vérification précédente (presse, programme, site de campagne), puis mettre à jour l'appli à partir des sources trouvées.</p>
     <p><b>Comparer.</b> Dans chaque thème, les propositions sont rangées sous des questions clés communes, formulées de la même façon pour tous (par exemple « À quel âge partir à la retraite ? »). Une proposition n'est rangée sous une question que si elle y répond directement ; les autres restent visibles à part. « Pas de position trouvée » veut dire que nous n'avons trouvé aucune proposition publique du candidat sur cette question, pas qu'il n'en a pas. L'appli ne dit jamais si deux positions sont proches ou opposées : elle montre la réponse de chacun, avec sa source, et c'est toi qui compares. On peut comparer deux ou trois candidats à la fois.</p>
     <p><b>Aller plus loin.</b> Chaque proposition a sa fiche : le détail, le coût et le financement, et toutes les sources.${DATA.propositions.some(p => p.plus && p.plus.detail) ? " Quand elle est complète, la fiche donne aussi l'objectif affiché, les arguments du candidat cités tels quels, la situation actuelle avec un chiffre officiel daté, et les chiffrages du candidat comme ceux d'autres organismes." : ""}</p>
     <p><b>Les photos.</b> Uniquement des photos libres de droits publiées sur Wikimedia Commons, recadrées de la même façon pour tous, avec le nom de l'auteur, l'année et la licence. Quand aucune photo libre n'existe, les initiales s'affichent à la place.</p>
@@ -1926,8 +1940,8 @@ function screenHome() {
   return `
   <section class="home-hero">
     <span class="kick-h">Présidentielle · 18 avril et 2 mai 2027</span>
-    <h1><span>Comprendre les propositions.</span><span>Comparer les candidats.</span><span class="b">Te faire ton propre avis.</span></h1>
-    <p class="lead">Découvre ce que chaque candidat propose pour 2027, sujet par sujet, avec des explications claires et des sources vérifiables.</p>
+    <h1><span>Découvre les grands enjeux.</span><span>Comprends les propositions.</span><span class="b">Compare les candidats.</span></h1>
+    <p class="lead">Sur les sujets qui comptent pour toi, avec des explications claires et des sources vérifiables.</p>
     <div class="stat-chips"><span>${pl(DATA.candidats.length, "candidat", "candidats")}</span><span>${pl(DATA.propositions.length, "proposition", "propositions")}</span><span>${pl(Object.keys(SRC).length, "source", "sources")}</span></div>
   </section>
   <div class="sec-h"><h2>Par où veux-tu commencer ?</h2></div>
