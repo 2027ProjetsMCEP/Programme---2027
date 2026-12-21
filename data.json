@@ -522,7 +522,6 @@
     "chapo": [
      "Député européen depuis 2019, Raphaël Glucksmann a fondé le mouvement Place publique en novembre 2018.",
      [
-      "bio_glucksmann_pp",
       "ps_place_publique_2018",
       "bio_glucksmann_lcp"
      ]
@@ -557,7 +556,7 @@
         "bio_glucksmann_sud"
        ],
        [
-        "Selon un communiqué de Place publique d'avril 2025, il co-préside le mouvement avec Aurore Lalucq.",
+        "En mars 2025, il a été reconduit à la tête de Place publique comme co-président, avec l'eurodéputée Aurore Lalucq.",
         "bio_glucksmann_pp"
        ]
       ]
@@ -18903,11 +18902,11 @@
    "u": "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares"
   },
   "bio_glucksmann_pp": {
-   "t": "Nominations - Place publique renouvelle ses instances dirigeantes en vue des prochains rendez-vous électoraux",
-   "p": "Place publique (communiqué de presse)",
-   "d": "2025-04-02",
-   "type": "officiel",
-   "u": "https://place-publique.eu/wp-content/uploads/2025/04/20250402_CP_Place-publique_Nouvelle-Commission-Politique.pdf"
+   "t": "Municipales, présidentielle… Raphaël Glucksmann se dit prêt à peser sur les prochaines élections",
+   "p": "Ouest-France",
+   "d": "2025-03-16",
+   "type": "presse",
+   "u": "https://www.ouest-france.fr/politique/raphael-glucksmann/municipales-presidentielle-raphael-glucksmann-se-dit-pret-a-peser-sur-les-prochaines-elections-f9a547fa-0289-11f0-b813-760796e3e8a4"
   },
   "bio_dupont-aignan_jdy": {
    "t": "Journal des Yerrois n° 42 (juillet-août 2026)",
@@ -23376,11 +23375,11 @@
    "u": "https://melenchon.fr/2026/11/07/grand-meeting-du-bourget-notre-programme-de-gouvernement/"
   },
   "afp_larcher": {
-   "t": "Présidentielle : Larcher veut réunir les candidats de la droite et du centre, la pression monte sur Philippe",
-   "p": "Boursorama (dépêche AFP)",
+   "t": "Présidentielle: Larcher veut réunir les candidats de la droite et du centre, la pression monte sur Philippe",
+   "p": "La Gazette France (dépêche AFP)",
    "d": "2026-11-14",
    "type": "presse",
-   "u": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-larcher-veut-reunir-les-candidats-de-la-droite-et-du-centre-la-pression-monte-sur-philippe-c0a73dc48120a2eb7fcbc3a048411956"
+   "u": "https://www.lagazettefrance.fr/article/presidentielle-larcher-veut-reunir-les-candidats-de-la-droite-et-du-centre-la-pression-monte-sur-philippe"
   },
   "yahoo_retailleau_dates": {
    "t": "Présidentielle: Bruno Retailleau propose une primaire les 31 janvier et 7 février",
