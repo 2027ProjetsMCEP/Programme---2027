@@ -11188,7 +11188,7 @@
     ],
     "auj": [
      [
-      "Le réseau France services compte plus de 2 840 espaces, qui ont traité près de neuf millions de démarches en 2023, selon la Cour des comptes.",
+      "Selon la Cour des comptes, le réseau France services compte 2 840 points de contact, et le nombre de demandes traitées par ses espaces est passé de 1,17 million en 2020 à près de 9 millions à la fin de l'année 2023.",
       "bdt_france_services"
      ]
     ],
@@ -22346,11 +22346,11 @@
    "u": "https://www.publicsenat.fr/actualites/international/dissuasion-nucleaire-emmanuel-macron-annonce-une-evolution-majeure-en-lui-donnant-une-dimension-europeenne"
   },
   "bdt_france_services": {
-   "t": "Le réseau France services « participe à la réduction des fractures territoriales », estime la Cour des comptes",
-   "p": "Banque des Territoires",
-   "d": "2024-09-04",
+   "t": "La Cour des comptes juge le programme France services « hautement positif »",
+   "p": "Maire-info",
+   "d": "2024-09-05",
    "type": "presse",
-   "u": "https://www.banquedesterritoires.fr/le-reseau-france-services-participe-la-reduction-des-fractures-territoriales-estime-la-cour-des"
+   "u": "https://www.maire-info.com/services-publics/la-cour-des-comptes-juge-le-programme-france-services-hautement-positif-art26-28867"
   },
   "infogouv_jeunes": {
    "t": "Quelles sont les aides à l'emploi pour les jeunes en 2026 ?",
@@ -27815,7 +27815,7 @@
     },
     {
      "v": "2 840",
-     "l": "espaces France services, ou plus, pour aider aux démarches administratives (près de 9 millions de démarches en 2023, selon la Cour des comptes)",
+     "l": "points de contact France services (près de 9 millions de demandes traitées à la fin de l'année 2023, selon la Cour des comptes)",
      "src": "bdt_france_services"
     }
    ],
