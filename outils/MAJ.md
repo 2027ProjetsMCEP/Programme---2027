@@ -1,6 +1,6 @@
 # Mettre à jour Programmes 2027 : règles et formats
 
-Ce guide sert à toute mise à jour, à la main ou par la tâche planifiée du lundi.
+Ce guide sert à toute mise à jour, à la main ou par une tâche planifiée.
 
 ## Règles éditoriales (non négociables)
 
