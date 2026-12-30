@@ -25,7 +25,7 @@ Chaque proposition porte un statut de chiffrage : coût et financement annoncés
 - `data.json` : toutes les données (candidats, propositions, sources, actu, sondages). Une mise à jour ne modifie que ce fichier.
 - `sw.js` et `manifest.webmanifest` : installation sur l'écran d'accueil et lecture hors connexion.
 
-Chaque mise à jour est relue avant publication. Les textes des propositions sont des résumés : le texte d'origine reste accessible par le lien vers la source.
+Chaque mise à jour est vérifiée source par source et testée avant publication. Les textes des propositions sont des résumés : le texte d'origine reste accessible par le lien vers la source.
 
 ## Signaler une erreur
 
@@ -42,3 +42,5 @@ Chaque lundi matin, une action GitHub (`.github/workflows/verif-sources.yml`) te
 3. `node outils/build.js` reconstruit `index.html`.
 4. `python3 -m http.server 8790 &` puis `node outils/test_app.js` : aucune erreur, aucun débordement à 320 et 390 px.
 5. Changer le numéro de cache dans `sw.js` pour que les téléphones récupèrent la nouvelle version.
+
+Les règles éditoriales et le format complet de `data.json` sont dans `outils/MAJ.md`. Chaque lundi, une tâche planifiée corrige les liens cassés, vérifie les annonces des candidats et publie la mise à jour si tous les contrôles passent.
