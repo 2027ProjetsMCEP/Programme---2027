@@ -794,6 +794,12 @@ details.srcs.card { padding: 14px 16px; }
 .trust .ck svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: #9FB0FF; }
 .trust .lnk { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 2px; }
 .trust .lnk a { color: inherit; font-weight: 700; }
+.insc { display: flex; gap: 14px; align-items: center; background: var(--bleu-soft); border-radius: 16px; padding: 14px 16px; text-decoration: none; color: inherit; min-width: 0; }
+.insc .n { flex: none; min-width: 64px; text-align: center; font-weight: 800; font-size: 1.25rem; color: var(--bleu); }
+.insc .t { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.insc .t b { font-size: 0.98rem; line-height: 1.3; }
+.insc .t span { font-size: 0.86rem; color: var(--ink-2); }
+.ics { margin-top: 14px; }
 .row-card { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: inherit; min-width: 0; }
 .row-card .txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
 .row-card .txt b { font-weight: 700; line-height: 1.3; }
@@ -1864,9 +1870,32 @@ const UICO = {
   check: '<path d="M5 12l5 5 9-10"/>',
   play: '<path d="M8 5l11 7-11 7z"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
-  feed: '<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10.5 9l3.5 3-3.5 3z"/>'
+  feed: '<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10.5 9l3.5 3-3.5 3z"/>',
+  cal: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v4M10 15h4"/>'
 };
 const uico = (k, cls = "") => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">${UICO[k]}</svg>`;
+const dayDiff = d => Math.round((dt(d) - dt(todayIso())) / 86400000);
+/* Rappel d'inscription : affiché jusqu'au dernier jour, puis masqué */
+function inscBanner() {
+  const R = DATA.rappels; if (!R || !R.inscription) return "";
+  const n = dayDiff(R.inscription); if (n < 0) return "";
+  const jour = `${fmtWDM.format(dt(R.inscription))} ${dt(R.inscription).getFullYear()}`;
+  return `<a class="insc" href="#kit-inscription"><span class="n">${n ? "J−" + n : "Dernier jour"}</span><span class="t"><b>${n ? "Dernier jour pour t'inscrire sur les listes électorales : " + esc(jour) : "C'est aujourd'hui le dernier jour pour t'inscrire sur les listes électorales"}</b><span>Sans inscription, pas de vote à la présidentielle. Vérifie la tienne</span></span>${CHEV}</a>`;
+}
+/* Fichier agenda (.ics) : les dates clés, journée entière, rappel deux jours avant. Aucune donnée envoyée. */
+function icsLink() {
+  const R = DATA.rappels; if (!R || !(R.ics || []).length) return "";
+  const t0 = todayIso(), ev = R.ics.filter(([d]) => d >= t0); if (!ev.length) return "";
+  const x = s => s.replace(/\\/g, "\\\\").replace(/([,;])/g, "\\$1");
+  const nd = d => { const y = dt(d); y.setDate(y.getDate() + 1); return `${y.getFullYear()}${String(y.getMonth() + 1).padStart(2, "0")}${String(y.getDate()).padStart(2, "0")}`; };
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Programmes 2027//FR", "CALSCALE:GREGORIAN"];
+  ev.forEach(([d, t, desc]) => L.push("BEGIN:VEVENT", `UID:p27-${d}@programmes2027`, "DTSTAMP:20261230T000000Z", `DTSTART;VALUE=DATE:${d.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${nd(d)}`, `SUMMARY:${x(t)}`, `DESCRIPTION:${x(desc)}`, "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${x(t)}`, "TRIGGER:-P2D", "END:VALARM", "END:VEVENT"));
+  L.push("END:VCALENDAR");
+  const fold = l => l.length > 60 ? l.match(/.{1,60}/gu).join("\r\n ") : l;
+  L.splice(0, L.length, ...L.map(fold));
+  const lst = andList(ev.map(([d]) => fmtDL.format(dt(d))));
+  return `<a class="cta out ics" download="presidentielle-2027.ics" href="data:text/calendar;charset=utf-8,${encodeURIComponent(L.join("\r\n") + "\r\n")}">${uico("cal")}Ajouter ces dates à mon agenda</a><p class="small">${esc(cap(lst))}, avec un rappel deux jours avant. Le fichier s'ouvre dans l'agenda de ton téléphone ; rien n'est envoyé.</p>`;
+}
 function leafD(d) { const x = dt(d.length === 7 ? d + "-15" : d); return `<span class="leaf"><small>${esc(new Intl.DateTimeFormat("fr-FR", { month: "short" }).format(x).replace(".", ""))} ${x.getFullYear() % 100}</small><b>${d.length === 7 ? "–" : x.getDate()}</b></span>`; }
 
 /* Les questions clés d'un sujet : celles de son thème auxquelles répond au moins une proposition du sujet, avec le nombre de candidats */
@@ -1944,6 +1973,7 @@ function screenHome() {
     <p class="lead">Sur les sujets qui comptent pour toi, avec des explications claires et des sources vérifiables.</p>
     <div class="stat-chips"><span>${pl(DATA.candidats.length, "candidat", "candidats")}</span><span>${pl(DATA.propositions.length, "proposition", "propositions")}</span><span>${pl(Object.keys(SRC).length, "source", "sources")}</span></div>
   </section>
+  ${inscBanner()}
   <div class="sec-h"><h2>Par où veux-tu commencer ?</h2></div>
   ${door("#sujets", "compass", "Je ne sais pas par où commencer", "Découvrir par sujet", "Choisis tes sujets. Pour chaque question : la situation aujourd'hui, puis la réponse de chaque candidat.", "Choisir mes sujets")}
   ${door("#comparer", "cols", "J'hésite entre plusieurs candidats", "Comparer 2 ou 3 candidats", "Leurs réponses côte à côte, sur les questions que tu choisis. C'est toi qui compares.", "Choisir mes candidats")}
@@ -1966,7 +1996,7 @@ function screenVoter() {
   const kit = DATA.kit || [], vote = DATA.agenda.filter(a => a[2] === "vote");
   return `
   <div class="page-h"><h1>Voter en 2027</h1><p class="lead">Les dates du vote et les fiches pratiques, avec leurs sources officielles.</p></div>
-  ${vote.length ? `<section class="card"><h2>Les dates du vote</h2><div class="agenda">${vote.map(([d, t]) => `<div class="it">${leafD(d)}<span>${esc(t)}</span></div>`).join("")}</div></section>` : ""}
+  ${vote.length ? `<section class="card"><h2>Les dates du vote</h2><div class="agenda">${vote.map(([d, t]) => `<div class="it">${leafD(d)}<span>${esc(t)}</span></div>`).join("")}</div>${icsLink()}</section>` : ""}
   ${kit.length ? `<section class="card"><h2>Les fiches pratiques</h2><div class="rows">${kit.map(f => `<a class="row" href="#kit-${f.id}"><span class="ic-s">${kico(f.id, 18)}</span><span class="txt"><b>${esc(f.titre)}</b><span>${esc(f.sous || "")}</span></span>${CHEV}</a>`).join("")}</div></section>` : ""}`;
 }
 

@@ -1,6 +1,6 @@
 {
  "maj": "2026-12-30",
- "version": 25,
+ "version": 26,
  "base": "2026-10-01",
  "themes": [
   [
@@ -24530,7 +24530,7 @@
   ],
   [
    "2027-03-05",
-   "Dernier jour pour t'inscrire sur les listes électorales, et pour le dépôt des parrainages des candidats (18 h)",
+   "Dernier jour pour t'inscrire sur les listes électorales, et pour le dépôt des parrainages des candidats (18 h)",
    "vote"
   ],
   [
@@ -28695,5 +28695,29 @@
    }
   }
  ],
- "journalDebut": "2026-11-16"
+ "journalDebut": "2026-11-16",
+ "rappels": {
+  "inscription": "2027-03-05",
+  "src": [
+   "te_calendrier_2027",
+   "kit_sp_a18967"
+  ],
+  "ics": [
+   [
+    "2027-03-05",
+    "Dernier jour pour s'inscrire sur les listes électorales",
+    "Présidentielle 2027 : inscription en ligne, en mairie ou par courrier, au plus tard ce vendredi. Comment faire : https://2027projetsmcep.github.io/Programme---2027/#kit-inscription"
+   ],
+   [
+    "2027-04-11",
+    "Présidentielle 2027 : premier tour",
+    "Le vote a lieu ce dimanche ; dans plusieurs collectivités d'outre-mer, la veille. Les dates et les fiches pratiques : https://2027projetsmcep.github.io/Programme---2027/#voter"
+   ],
+   [
+    "2027-04-25",
+    "Présidentielle 2027 : second tour",
+    "Le vote a lieu ce dimanche ; dans plusieurs collectivités d'outre-mer, la veille. Les dates et les fiches pratiques : https://2027projetsmcep.github.io/Programme---2027/#voter"
+   ]
+  ]
+ }
 }
