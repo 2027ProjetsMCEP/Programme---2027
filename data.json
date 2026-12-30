@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-17",
- "version": 24,
+ "maj": "2026-12-30",
+ "version": 25,
  "base": "2026-10-01",
  "themes": [
   [
@@ -354,7 +354,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "dupont-aignan",
@@ -638,7 +638,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "le-pen",
@@ -787,7 +787,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "melenchon",
@@ -985,7 +985,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "philippe",
@@ -1140,7 +1140,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "retailleau",
@@ -1291,7 +1291,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "roussel",
@@ -2053,7 +2053,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "branco",
@@ -2175,168 +2175,6 @@
       [
        "Nous n'avons pas trouvé de chiffrage de son programme.",
        null
-      ]
-     ],
-     "ind": [
-      [
-       "Nous n'avons pas trouvé de chiffrage extérieur de ses propositions.",
-       null
-      ]
-     ]
-    }
-   },
-   "verif": "2026-12-17"
-  },
-  {
-   "id": "cazeneuve",
-   "nom": "Bernard Cazeneuve",
-   "tri": "Cazeneuve",
-   "parti": "La Convention",
-   "statut": "publie",
-   "statutTxt": "Lettre-programme de 86 pages et 30 propositions publiées",
-   "faits": [
-    [
-     "Il a présenté sa candidature le 16 juillet 2026 avec une lettre aux Français : « C'est donc par un contrat qui me lie aux Français que je présente ma candidature ».",
-     "lcp_cazeneuve_candidature"
-    ],
-    [
-     "Il refuse de participer à la primaire de la gauche : « Je pense que le risque que représente le RN appelle un large rassemblement ».",
-     "lcp_cazeneuve_candidature"
-    ]
-   ],
-   "docs": [
-    "caz_synthese",
-    "caz_lettre"
-   ],
-   "photo": {
-    "a": "Jérémy Barande / École polytechnique",
-    "y": "2018",
-    "l": "CC BY-SA 2.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/2.0",
-    "u": "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg"
-   },
-   "parcours": {
-    "chapo": [
-     "Ancien Premier ministre (2016-2017) et ancien ministre de l'Intérieur, Bernard Cazeneuve est président du mouvement La Convention, qu'il a créé en 2022.",
-     [
-      "bio_cazeneuve_gouv",
-      "bio_cazeneuve_sud",
-      "bio_cazeneuve_lcp"
-     ]
-    ],
-    "paras": [
-     [
-      "Origines et formation",
-      [
-       [
-        "Bernard Cazeneuve est né en 1963 à Senlis (Oise).",
-        "bio_cazeneuve_gouv"
-       ],
-       [
-        "Il a mené une carrière de juriste avant d'intégrer différents cabinets ministériels au début des années 1990.",
-        "bio_cazeneuve_gouv"
-       ]
-      ]
-     ],
-     [
-      "Parcours",
-      [
-       [
-        "Élu conseiller général de la Manche en 1994, il est devenu maire de Cherbourg-Octeville, puis député de la Manche en 1997.",
-        "bio_cazeneuve_gouv"
-       ],
-       [
-        "Il a été ministre délégué aux Affaires européennes dans le gouvernement de Jean-Marc Ayrault, puis ministre délégué au Budget en mars 2013.",
-        "bio_cazeneuve_tendance"
-       ],
-       [
-        "En 2014, il a été nommé ministre de l'Intérieur dans le gouvernement de Manuel Valls.",
-        "bio_cazeneuve_gouv"
-       ],
-       [
-        "Il a été Premier ministre de décembre 2016 à mai 2017.",
-        "bio_cazeneuve_gouv"
-       ]
-      ]
-     ],
-     [
-      "Aujourd'hui",
-      [
-       [
-        "Il préside le mouvement La Convention.",
-        "bio_cazeneuve_sud"
-       ],
-       [
-        "Ce mouvement a été créé en 2022.",
-        "bio_cazeneuve_lcp"
-       ]
-      ]
-     ]
-    ]
-   },
-   "oeil": {
-    "etat": [
-     [
-      "Il a publié en juillet 2026 une lettre-programme aux Français et une synthèse de 30 propositions, en trois parties.",
-      "caz_synthese",
-      "caz_lettre"
-     ]
-    ],
-    "parties": [
-     [
-      "Trois parties : « Protéger les vies », « Remettre l'État en état » et « Rebâtir les souverainetés ».",
-      "caz_synthese"
-     ]
-    ],
-    "phares": {
-     "travail": [
-      "p084",
-      "p087",
-      "p286"
-     ],
-     "finances": [
-      "p085",
-      "p089",
-      "p292"
-     ],
-     "education": [
-      "p086",
-      "p288"
-     ],
-     "gouvernance": [
-      "p088",
-      "p289"
-     ],
-     "social": [
-      "p090",
-      "p285"
-     ],
-     "europe": [
-      "p091"
-     ],
-     "defense": [
-      "p281"
-     ],
-     "interieur": [
-      "p283",
-      "p282",
-      "p284"
-     ],
-     "environnement": [
-      "p287"
-     ],
-     "etat": [
-      "p290"
-     ],
-     "numerique": [
-      "p291"
-     ]
-    },
-    "fin": {
-     "cand": [
-      [
-       "Sa synthèse ne chiffre pas ses mesures. Il annonce « vérité budgétaire et maîtrise de la dette » et une baisse des impôts de production financée par moins d'aides fiscales.",
-       "caz_synthese"
       ]
      ],
      "ind": [
@@ -2944,7 +2782,7 @@
      ]
     }
    },
-   "verif": "2026-12-17"
+   "verif": "2026-12-30"
   },
   {
    "id": "mikolajczak",
@@ -5574,10 +5412,10 @@
    ],
    "aj": "2026-10-01",
    "a": {
-    "v": 647,
+    "v": 654,
     "nature": "dette",
     "per": "total",
-    "h": "calcul du site : 18 % de la dette publique de fin juin 2026"
+    "h": "calcul du site : 18 % de la dette publique de fin septembre 2026"
    },
    "fin": "n",
    "id": "p037",
@@ -5626,7 +5464,7 @@
     ],
     "auj": [
      [
-      "La dette publique atteint 3 595,5 milliards d'euros fin juin 2026, soit 119,0 % du PIB.",
+      "La dette publique atteint 3 631,2 milliards d'euros fin septembre 2026, soit 119,6 % du PIB.",
       "insee_dette"
      ]
     ],
@@ -5636,7 +5474,7 @@
       "ps_dette_melenchon"
      ]
     ],
-    "maj": "2026-11-07"
+    "maj": "2026-12-30"
    },
    "q": "deficit"
   },
@@ -7175,285 +7013,6 @@
     "maj": "2026-10-19"
    },
    "q": "sanctions"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "retraites",
-   "t": "Réformer les retraites par la durée de travail plutôt que par l'âge",
-   "d": "Faire de la durée de cotisation le levier principal plutôt que le recul de l'âge légal, rétablir la pénibilité avec un droit au départ anticipé, et combler l'écart d'emploi des seniors avec les meilleurs pays européens.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "id": "p084",
-   "plus": {
-    "detail": [
-     [
-      "Il pose quatre principes, dont la « durée de cotisation plutôt que recul de l'âge légal », en reprenant « la trajectoire d'allongement de 2014 ».",
-      "caz_synthese"
-     ],
-     [
-      "« Pénibilité rétablie (postures contraignantes, port de charges, vibrations, risques chimiques) », avec un droit au départ anticipé.",
-      "caz_synthese"
-     ],
-     [
-      "Il prévoit aussi la « liberté de travailler plus longtemps pour qui le souhaite » et une politique pour l'emploi des seniors, « gisement de huit cent mille emplois ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "Depuis le 1er septembre 2026, l'âge légal va de 62 ans et 9 mois (nés en 1964) à 64 ans (nés à partir de 1969), avec 170 à 172 trimestres requis pour les générations 1964 à 1968.",
-      "sujet_retraites_sp_suspension"
-     ],
-     [
-      "La loi de financement de la sécurité sociale pour 2026 a suspendu jusqu'en 2028 le relèvement de l'âge légal prévu par la réforme de 2023.",
-      "sujet_retraites_sp_suspension"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "age_retraite"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "budget",
-   "t": "Une « règle d'or sociale » pour équilibrer la Sécurité sociale",
-   "d": "Équilibre des branches maladie, vieillesse et autonomie sur un cycle de cinq ans (dix en cas de crise), et chaque exonération de cotisations compensée à l'euro près.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "s",
-   "id": "p085",
-   "plus": {
-    "detail": [
-     [
-      "Il veut le « rétablissement plein et entier de la loi Veil » « à titre rétroactif depuis 2019 » : « toute exonération compensée à l'euro près, indexée sur les salaires ».",
-      "caz_synthese"
-     ],
-     [
-      "L'équilibre des comptes serait « apprécié sur un cycle de cinq ans » (dix ans au plus en cas de crise majeure), pour les branches maladie, vieillesse et autonomie.",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, la branche maladie de la Sécurité sociale est en déficit de 15,9 milliards d'euros.",
-      "sujet_sante_senat_cf_comptes2025"
-     ],
-     [
-      "Le Parlement vote chaque année la loi de financement de la sécurité sociale, qui fixe ses objectifs de dépenses.",
-      "sujet_sante_an_fiche54"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "deficit"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "etudes",
-   "t": "Au moins 2 000 € d'aide en plus pour les étudiants boursiers",
-   "d": "Une aide supplémentaire d'au moins 2 000 € pour les étudiants boursiers pendant leurs deux premières années.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "id": "p086",
-   "plus": {
-    "detail": [
-     [
-      "« Au moins 2 000 € d'aide supplémentaire pour chaque étudiant boursier au cours de ses deux premières années ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, 668 284 étudiants recevaient une bourse sur critères sociaux (2,41 milliards d'euros versés).",
-      "sujet_etudes_crous_bourses"
-     ]
-    ],
-    "fin_cand": [
-     [
-      "Nous n'avons pas trouvé de coût dans sa synthèse.",
-      null
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "etudiants"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "travail",
-   "t": "Une avance de 3 000 € pour les 18-24 ans sans diplôme ni emploi",
-   "d": "Une « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi, sous conditions.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "id": "p087",
-   "plus": {
-    "detail": [
-     [
-      "Nous n'avons pas trouvé si cette avance serait à rembourser.",
-      null
-     ]
-    ],
-    "auj": [
-     [
-      "Au 3e trimestre 2026, le taux de chômage des 15-24 ans est de 21,0 %.",
-      "insee_chomage_t3_2026"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "institutions",
-   "t": "Rétablir le septennat et une dose de proportionnelle",
-   "d": "Rétablir le mandat présidentiel de sept ans, introduire une dose de proportionnelle aux législatives et encadrer le recours au 49.3.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "s",
-   "id": "p088",
-   "plus": {
-    "detail": [
-     [
-      "Il veut le « rétablissement du septennat » et une « dose de proportionnelle aux législatives ».",
-      "caz_synthese"
-     ],
-     [
-      "Il demande une « discipline sur le 49.3, les ordonnances et les procédures accélérées ».",
-      "caz_synthese"
-     ],
-     [
-      "Nous n'avons pas trouvé si le septennat serait renouvelable.",
-      null
-     ]
-    ],
-    "auj": [
-     [
-      "Le mandat présidentiel est de cinq ans (article 6 de la Constitution). Le 49.3 permet au Gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée.",
-      "sujet_institutions_cc_constitution",
-      "sujet_institutions_info_budget493"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "elections"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "eco",
-   "t": "Taxer réellement les grandes fortunes et les plus hauts revenus",
-   "d": "Taxer réellement les grandes fortunes et les plus hauts revenus, rééquilibrer la fiscalité entre travail et capital, et baisser les impôts de production en réduisant les aides fiscales.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "finTxt": "La baisse des impôts de production serait financée par moins d'aides fiscales aux entreprises",
-   "id": "p089",
-   "plus": {
-    "detail": [
-     [
-      "Il veut imposer réellement les très grandes fortunes et les rentes, et rééquilibrer la fiscalité entre travail et capital.",
-      "caz_synthese"
-     ],
-     [
-      "La « baisse des impôts de production » serait « financée par une réduction des aides fiscales ».",
-      "caz_synthese"
-     ],
-     [
-      "Sa méthode : « vérité budgétaire et maîtrise de la dette » et « le politique d'abord, l'expert ensuite », avec plus de cent cinquante experts.",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, les prélèvements obligatoires représentent 43,6 % du PIB.",
-      "sujet_eco_insee_apu_2025"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "fortunes"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "logement",
-   "t": "Un grand plan de construction et de rénovation de logements sociaux",
-   "d": "Un grand plan de construction et de rénovation de logements, à la fois social et écologique, pour faire baisser les prix, avec des mécanismes nouveaux d'accession à la propriété.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "id": "p090",
-   "plus": {
-    "detail": [
-     [
-      "« Pour faire baisser les prix, grand plan de constructions et de rénovations, à la fois social et écologique ».",
-      "caz_synthese"
-     ],
-     [
-      "Le plan serait soutenu par des mécanismes nouveaux d'accession à la propriété. Nous n'avons pas trouvé d'objectif chiffré.",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, 274 611 logements ont été mis en chantier, 21,3 % de moins que la moyenne des cinq années précédentes.",
-      "sujet_logement_sdes_construction2025"
-     ],
-     [
-      "2,8 millions de ménages attendent un logement social en 2025.",
-      "sujet_logement_senat_avis819"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "logements"
-  },
-  {
-   "aj": "2026-10-03",
-   "c": "cazeneuve",
-   "th": "europe",
-   "t": "Passer à la majorité au lieu de l'unanimité dans l'Union européenne",
-   "d": "Mettre fin à la règle de l'unanimité au profit de décisions à la majorité dans l'Union européenne, avec une réforme budgétaire et une politique industrielle commune.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "id": "p091",
-   "plus": {
-    "detail": [
-     [
-      "Il demande la « fin de la règle de l'unanimité au profit des décisions à la majorité ».",
-      "caz_synthese"
-     ],
-     [
-      "Il veut aussi une réforme budgétaire de l'Union et une politique industrielle commune.",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "Au Conseil de l'Union européenne, la politique étrangère et de sécurité commune se décide à l'unanimité, sauf exceptions.",
-      "sujet_europe_consilium_unanimity"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "changer_ue"
   },
   {
    "aj": "2026-10-03",
@@ -11587,7 +11146,7 @@
       "aft_bm_aout2026"
      ],
      [
-      "La dette publique atteint 3 595,5 milliards d'euros fin juin 2026, soit 119,0 % du PIB.",
+      "La dette publique atteint 3 631,2 milliards d'euros fin septembre 2026, soit 119,6 % du PIB.",
       "insee_dette"
      ]
     ],
@@ -13036,385 +12595,6 @@
     "maj": "2026-10-19"
    },
    "q": "regroupement"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p281",
-   "k": "defense",
-   "aj": "2026-10-19",
-   "th": "defense",
-   "t": "Réarmer à proportion de la menace, en restant dans l'OTAN",
-   "d": "Réarmer à proportion de la menace, consolider l'industrie de défense, rester dans l'OTAN sans rien y abdiquer et réfléchir à l'apport de la dissuasion à la sécurité européenne.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Réarmement à proportion de la menace, moyens rendus aux forces ; industrie de défense consolidée ».",
-      "caz_synthese"
-     ],
-     [
-      "La France resterait « dans l'OTAN sans rien y abdiquer, pour l'Europe de la défense sans prétendre s'y substituer ».",
-      "caz_synthese"
-     ],
-     [
-      "Il propose une réflexion sur « l'apport de la dissuasion, y compris avec le Royaume-Uni », une réserve citoyenne élargie et une protection antimissile coordonnée en Europe.",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2026, la mission Défense dispose de 56,9 milliards d'euros hors pensions. La loi d'août 2026 prévoit 436 milliards d'euros sur 2024-2030.",
-      "sujet_europe_def_chiffres2026",
-      "sujet_europe_senat_loi_lpm"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": [
-    "budget_armee",
-    "otan"
-   ]
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p282",
-   "k": "enfance",
-   "aj": "2026-10-19",
-   "th": "securite",
-   "t": "Aucune plainte pour violences sur un enfant sans réponse",
-   "d": "Traiter toutes les plaintes pour violences sur des enfants, en rappelant des magistrats retraités volontaires pour reprendre les dossiers en attente.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Aucune plainte pour violences faites à un enfant ne restera sans réponse ».",
-      "caz_synthese"
-     ],
-     [
-      "« Rappel des magistrats retraités volontaires, autant qu'il le faudra, pour reprendre les dossiers en souffrance ».",
-      "caz_synthese"
-     ],
-     [
-      "Pour la petite enfance : « nul ne peut être au contact d'enfants sans compétences vérifiées ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "Le projet de budget 2026 prévoyait 13,1 milliards d'euros pour la Justice et 1 600 emplois supplémentaires.",
-      "sujet_securite_senat_justice_plf2026"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "violences"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p283",
-   "k": "narcotrafic",
-   "aj": "2026-10-19",
-   "th": "securite",
-   "t": "Contre le narcotrafic : unités spécialisées et Parquet européen renforcé",
-   "d": "Lutter contre le narcotrafic avec des unités spécialisées, des peines réellement exécutées, un Parquet européen aux compétences élargies et le gel des avoirs.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Unités spécialisées, peines réellement exécutées, coopération européenne renforcée ».",
-      "caz_synthese"
-     ],
-     [
-      "« Parquet européen aux compétences élargies, gel des avoirs, traque des financements ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "La loi « visant à sortir la France du piège du narcotrafic » a été promulguée en juin 2025.",
-      "sujet_securite_senat_narcotrafic_loi"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "narcotrafic"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p284",
-   "k": "immigration",
-   "aj": "2026-10-19",
-   "th": "immigration",
-   "t": "Une politique d'immigration « humanité, intégration, fermeté »",
-   "d": "Fonder la politique migratoire sur trois principes : le droit d'asile, l'intégration (apprendre le français, respecter l'égalité entre les femmes et les hommes) et la fermeté contre l'immigration irrégulière.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Humanité : le droit d'asile, engagement de civilisation ».",
-      "caz_synthese"
-     ],
-     [
-      "Intégration : apprendre le français et respecter l'égalité entre les femmes et les hommes.",
-      "caz_synthese"
-     ],
-     [
-      "« Fermeté : lutte sans faiblesse contre l'immigration irrégulière et démantèlement des filières criminelles ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, l'Ofpra a enregistré 145 210 demandes d'asile, et 23 549 éloignements d'étrangers en situation irrégulière ont été mis en œuvre (données provisoires).",
-      "sujet_immigration_ofpra_bilan2025",
-      "sujet_immigration_dgef_eloignements2025"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "immig_niveau"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p285",
-   "k": "sante_mentale",
-   "aj": "2026-10-19",
-   "th": "social",
-   "t": "La santé mentale des jeunes, grande cause nationale",
-   "d": "Faire de la santé mentale des jeunes une grande cause nationale, avec la formation des personnels de santé et de l'éducation.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« La santé mentale, épreuve silencieuse de la jeunesse, érigée en grande cause nationale », « avec formation des personnels de santé et de l'éducation ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "Avec « Mon soutien psy », l'Assurance maladie rembourse jusqu'à 12 séances par an chez un psychologue conventionné, dès 3 ans, en cas de souffrance psychique légère à modérée, sans passer d'abord par un médecin.",
-      "sujet_sante_ameli_soutienpsy"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p286",
-   "k": "apprentissage",
-   "aj": "2026-10-19",
-   "th": "travail",
-   "t": "L'apprentissage dès la licence et le CDI comme norme pour les jeunes",
-   "d": "Généraliser l'apprentissage dès le premier cycle universitaire, encadrer les abus de stages, refaire du CDI la norme pour les jeunes et développer l'emploi des seniors.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Apprentissage généralisé dès le premier cycle universitaire ; encadrement du recours abusif aux stages ; »",
-      "caz_synthese"
-     ],
-     [
-      "« CDI redevenu la norme pour les jeunes ; » et une politique pour l'emploi des seniors, « gisement de huit cent mille emplois ».",
-      "caz_synthese"
-     ]
-    ],
-    "maj": "2026-10-19"
-   }
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p287",
-   "k": "ecole_climat",
-   "aj": "2026-10-19",
-   "th": "ecologie",
-   "t": "Un plan École-Climat-Solidarité sur dix ans",
-   "d": "Rénover les établissements scolaires sur dix ans dans un plan École-Climat-Solidarité, piloté par une « DATAR du climat » rattachée au Premier ministre.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Un Plan École-Climat-Solidarité : « un engagement sur dix ans pour des établissements scolaires rénovés ».",
-      "caz_synthese"
-     ],
-     [
-      "Il serait piloté par « une DATAR du climat rattachée au Premier ministre ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "Les communes, les départements et les régions sont chargés de la construction et de la rénovation des écoles, collèges et lycées.",
-      "sujet_education_men_collectivites"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "canicules"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p288",
-   "k": "philo",
-   "aj": "2026-10-19",
-   "th": "education",
-   "t": "La philosophie dès la seconde et des enseignants mieux payés",
-   "d": "Mieux former et mieux payer les enseignants, enseigner l'esprit critique dès le collège et la philosophie dès la seconde, et lutter contre la ségrégation scolaire.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "Des enseignants mieux formés et mieux payés, l'esprit critique dès le collège et la « philosophie dès la Seconde ».",
-      "caz_synthese"
-     ],
-     [
-      "Il veut un « retour aux Humanités et effort égal pour les sciences et les mathématiques », et lutter contre la ségrégation scolaire.",
-      "caz_synthese"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "profs_salaire"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p289",
-   "k": "medias",
-   "aj": "2026-10-19",
-   "th": "institutions",
-   "t": "Limiter par la loi la concentration des médias",
-   "d": "Fixer par la loi des limites à la concentration capitalistique des médias.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "Il veut des « limites fixées par la loi à la concentration capitalistique » des médias.",
-      "caz_synthese"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "medias"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p290",
-   "k": "normes",
-   "aj": "2026-10-19",
-   "th": "etat",
-   "t": "Deux normes supprimées pour chaque norme créée",
-   "d": "Revoir systématiquement les normes, avec l'obligation d'en supprimer deux pour chaque norme créée.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "« Revue systématique des normes, avec obligation de compensation : deux normes supprimées pour une norme créée. »",
-      "caz_synthese"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "normes"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p291",
-   "k": "ia",
-   "aj": "2026-10-19",
-   "th": "numerique",
-   "t": "Un agent humain pour tout refus décidé avec l'IA",
-   "d": "Garantir qu'aucun refus d'aide, de place ou de titre ne soit décidé sans examen par un agent, stocker les données des Français en Europe et donner un pouvoir contraignant à l'autorité de contrôle de l'IA.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "s",
-   "plus": {
-    "detail": [
-     [
-      "« Aucun refus d'aide, de place ou de titre sans qu'un agent l'examine ».",
-      "caz_synthese"
-     ],
-     [
-      "« Les données des Français stockées en Europe, sous notre loi », et l'INESIA, l'institut public d'évaluation de l'IA, transformée en autorité au pouvoir contraignant.",
-      "caz_synthese"
-     ],
-     [
-      "Il donne la « priorité aux usages qui ne se vendent pas (l'hôpital, l'école, l'État) ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "Le règlement européen sur l'IA s'applique de façon générale depuis le 2 août 2026, avec des exceptions.",
-      "sujet_numerique_ec_ai_act"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "encadrer_ia"
-  },
-  {
-   "c": "cazeneuve",
-   "id": "p292",
-   "k": "reindus",
-   "aj": "2026-10-19",
-   "th": "eco",
-   "t": "Un plan de réindustrialisation sur dix ans",
-   "d": "Lancer un plan de réindustrialisation sur dix ans, avec des filières stratégiques sécurisées par l'État et un renouvellement planifié du parc nucléaire.",
-   "s": [
-    "caz_synthese"
-   ],
-   "fin": "n",
-   "plus": {
-    "detail": [
-     [
-      "« Plan de réindustrialisation sur dix ans : filières stratégiques sécurisées par l'État, règles stables ».",
-      "caz_synthese"
-     ],
-     [
-      "« Énergie : filière électronucléaire assumée, renouvellement du parc planifié ».",
-      "caz_synthese"
-     ]
-    ],
-    "auj": [
-     [
-      "En 2025, la France a importé 58,0 milliards d'euros de biens de plus qu'elle n'en a exporté.",
-      "sujet_eco_bdf_bdp2025"
-     ]
-    ],
-    "maj": "2026-10-19"
-   },
-   "q": "industrie"
   },
   {
    "c": "dupont-aignan",
@@ -18282,6 +17462,97 @@
     ],
     "maj": "2026-12-17"
    }
+  },
+  {
+   "c": "lisnard",
+   "th": "institutions",
+   "t": "Revenir au septennat, renouvelable une fois",
+   "d": "Le mandat du président passerait de cinq à sept ans, « renouvelable une fois ».",
+   "s": [
+    "lcp_lisnard_gc"
+   ],
+   "fin": "s",
+   "q": "constitution",
+   "plus": {
+    "detail": [
+     [
+      "Il l'a dit le 28 décembre 2026 dans un entretien au Grand Continent, en jugeant que le quinquennat a dénaturé la présidence.",
+      "lcp_lisnard_gc"
+     ]
+    ],
+    "maj": "2026-12-30"
+   },
+   "aj": "2026-12-30",
+   "id": "p461"
+  },
+  {
+   "c": "lisnard",
+   "th": "institutions",
+   "t": "Gouverner largement par ordonnances dès l'été 2027",
+   "d": "« Je gouvernerai largement par ordonnances » : pour les comptes publics et pour supprimer des contraintes juridiques, administratives et financières.",
+   "s": [
+    "lcp_lisnard_gc"
+   ],
+   "fin": "s",
+   "plus": {
+    "detail": [
+     [
+      "Le Parlement aurait pour mission de produire moins de lois, et de meilleures lois.",
+      "lcp_lisnard_gc"
+     ],
+     [
+      "Il n'exclut pas d'utiliser les autres outils de la Constitution, dont l'article 49.3.",
+      "lcp_lisnard_gc"
+     ]
+    ],
+    "maj": "2026-12-30"
+   },
+   "aj": "2026-12-30",
+   "id": "p462"
+  },
+  {
+   "c": "lisnard",
+   "th": "institutions",
+   "t": "Ouvrir le référendum de l'article 11 à toutes les lois",
+   "d": "Réviser l'article 11 de la Constitution pour que n'importe quelle loi puisse être soumise au référendum.",
+   "s": [
+    "lcp_lisnard_gc"
+   ],
+   "fin": "s",
+   "q": "referendums",
+   "plus": {
+    "detail": [
+     [
+      "Il se dit aussi favorable au référendum d'initiative citoyenne.",
+      "lcp_lisnard_gc"
+     ]
+    ],
+    "maj": "2026-12-30"
+   },
+   "aj": "2026-12-30",
+   "id": "p463"
+  },
+  {
+   "c": "glucksmann",
+   "th": "institutions",
+   "t": "Supprimer les articles 16 et 40 de la Constitution",
+   "d": "Supprimer l'article 16, qui donne des pouvoirs exceptionnels au président en période de crise, et l'article 40, pour renforcer le pouvoir d'initiative et d'amendement du Parlement.",
+   "s": [
+    "ap_glucksmann_etat"
+   ],
+   "fin": "s",
+   "q": "constitution",
+   "plus": {
+    "detail": [
+     [
+      "L'article 40 interdit aux parlementaires les propositions et les amendements qui diminueraient les ressources publiques ou qui créeraient ou aggraveraient une charge publique.",
+      "kit_cc_constitution"
+     ]
+    ],
+    "maj": "2026-12-30"
+   },
+   "aj": "2026-12-30",
+   "id": "p464"
   }
  ],
  "sources": {
@@ -18538,11 +17809,11 @@
    "u": "https://repere2027.fr/candidats/"
   },
   "insee_dette": {
-   "t": "À la fin du deuxième trimestre 2026, le ratio de dette publique s'établit à 119,0 % du PIB",
-   "p": "Insee, Informations rapides n° 239",
-   "d": "2026-09-29",
+   "t": "À la fin du troisième trimestre 2026, le ratio de dette publique s'établit à 119,6 % du PIB",
+   "p": "Insee, Informations rapides n° 312",
+   "d": "2026-12-18",
    "type": "donnees",
-   "u": "https://www.insee.fr/fr/statistiques/9053525"
+   "u": "https://www.insee.fr/fr/statistiques/9203481"
   },
   "insee_apu": {
    "t": "En 2025, le déficit public s'élève à 5,1 % du PIB, la dette publique à 115,6 % du PIB",
@@ -20955,7 +20226,7 @@
   "sujet_institutions_info_pdr2027": {
    "t": "Présidentielle 2027 : dates à retenir et informations clés",
    "p": "info.gouv.fr (Gouvernement)",
-   "d": "2026-09-02",
+   "d": "2026-12-23",
    "type": "donnees",
    "u": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
   },
@@ -23835,6 +23106,62 @@
    "d": "2026-11-20",
    "type": "officiel",
    "u": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+  },
+  "pm_cazeneuve_soutien": {
+   "t": "Présidentielle française : Raphaël Glucksmann reçoit le soutien de l'ancien Premier ministre Bernard Cazeneuve",
+   "p": "Paris Match Belgique (avec l'AFP)",
+   "d": "2026-12-18",
+   "type": "presse",
+   "u": "https://www.parismatch.be/actualites/monde/2026/12/18/presidentielle-francaise-raphael-glucksmann-recoit-le-soutien-de-lancien-premier-ministre-bernard-cazeneuve-5PX2RMVBJFEEJJRQJ63KB6VGGA/"
+  },
+  "elysee_dates_2027": {
+   "t": "Communiqué de presse du 23 décembre 2026 (dates de l'élection présidentielle)",
+   "p": "Présidence de la République (elysee.fr)",
+   "d": "2026-12-23",
+   "type": "officiel",
+   "u": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+  },
+  "te_calendrier_2027": {
+   "t": "Présidentielle 2027 : fin des incertitudes sur le calendrier, le scrutin se tiendra les 11 et 25 avril",
+   "p": "Toute l'Europe",
+   "d": "2026-12-23",
+   "type": "presse",
+   "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/"
+  },
+  "lcp_lisnard_gc": {
+   "t": "« Moins de lois », recours « large » aux ordonnances : David Lisnard précise sa vision de l'exercice du pouvoir",
+   "p": "LCP",
+   "d": "2026-12-28",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
+  },
+  "ap_glucksmann_etat": {
+   "t": "Raphaël Glucksmann veut que le maire ne soit plus « l'obligé du préfet »",
+   "p": "Acteurs publics",
+   "d": "2026-12-10",
+   "type": "presse",
+   "u": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/"
+  },
+  "toluna_v12": {
+   "t": "Baromètre d'intentions de vote pour l'élection présidentielle 2027, vague 12 (rapport complet)",
+   "p": "Toluna Harris Interactive pour M6, RTL et L'Express",
+   "d": "2026-12-21",
+   "type": "sondage",
+   "u": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-12-M6-RTL-LExpress-21-decembre-2026.pdf"
+  },
+  "lcp_budget_adopte": {
+   "t": "Budgets de l'État et de la Sécu : les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
+   "p": "LCP",
+   "d": "2026-12-18",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d"
+  },
+  "lcp_cc_budget2027": {
+   "t": "Budgets de l'État et de la Sécu : le Conseil constitutionnel valide l'essentiel des deux textes, la « taxe lapin » censurée",
+   "p": "LCP",
+   "d": "2026-12-30",
+   "type": "presse",
+   "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
   }
  },
  "presse": [
@@ -24726,6 +24053,69 @@
  ],
  "sondages": [
   {
+   "id": "harris-v12",
+   "inst": "Toluna Harris Interactive",
+   "pour": "M6, RTL et L'Express",
+   "terrain": "15 au 17 décembre 2026",
+   "d": "2026-12-21",
+   "n": 2059,
+   "s": [
+    "toluna_v12"
+   ],
+   "hyp": "Hypothèse avec Gabriel Attal et Édouard Philippe candidats ; enquête réalisée après le retrait de Marine Tondelier",
+   "scores": {
+    "arthaud": 1,
+    "melenchon": 19,
+    "roussel": 1,
+    "glucksmann": 10,
+    "attal": 5,
+    "philippe": 6,
+    "villepin": 2,
+    "lisnard": 17,
+    "retailleau": 3,
+    "dupont-aignan": 1,
+    "le-pen": 31,
+    "zemmour": 3,
+    "riner": 1
+   },
+   "hyps": [
+    {
+     "hyp": "Hypothèse avec Édouard Philippe seul candidat du centre",
+     "scores": {
+      "arthaud": 1,
+      "melenchon": 19,
+      "roussel": 2,
+      "glucksmann": 10,
+      "philippe": 8,
+      "villepin": 2,
+      "lisnard": 18,
+      "retailleau": 3,
+      "dupont-aignan": 1,
+      "le-pen": 31,
+      "zemmour": 4,
+      "riner": 1
+     }
+    },
+    {
+     "hyp": "Hypothèse avec Gabriel Attal seul candidat du centre",
+     "scores": {
+      "arthaud": 1,
+      "melenchon": 18,
+      "roussel": 2,
+      "glucksmann": 11,
+      "attal": 6,
+      "villepin": 2,
+      "lisnard": 18,
+      "retailleau": 4,
+      "dupont-aignan": 1,
+      "le-pen": 32,
+      "zemmour": 4,
+      "riner": 1
+     }
+    }
+   ]
+  },
+  {
    "id": "ifop-v9",
    "inst": "Ifop-Fiducial",
    "pour": "LCI, Le Figaro et Sud Radio",
@@ -24993,122 +24383,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "harris-v9",
-   "inst": "Toluna Harris Interactive",
-   "pour": "M6 et RTL",
-   "terrain": "3 au 5 novembre 2026",
-   "d": "2026-11-09",
-   "n": 2101,
-   "hyp": "Hypothèse 1 : Édouard Philippe, Dominique de Villepin et David Lisnard candidats",
-   "s": [
-    "toluna_v9"
-   ],
-   "scores": {
-    "arthaud": 1,
-    "melenchon": 19,
-    "roussel": 1,
-    "glucksmann": 11,
-    "philippe": 12,
-    "villepin": 2,
-    "lisnard": 9,
-    "retailleau": 5,
-    "dupont-aignan": 1,
-    "le-pen": 34,
-    "zemmour": 3
-   },
-   "hyps": [
-    {
-     "hyp": "Hypothèse 2 : Gabriel Attal, Dominique de Villepin et David Lisnard candidats",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 19,
-      "roussel": 1,
-      "glucksmann": 12,
-      "attal": 9,
-      "villepin": 2,
-      "lisnard": 9,
-      "retailleau": 6,
-      "dupont-aignan": 1,
-      "le-pen": 35,
-      "zemmour": 3
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       2
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse 3 : Gabriel Attal et Édouard Philippe candidats",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 18,
-      "roussel": 2,
-      "glucksmann": 11,
-      "attal": 6,
-      "philippe": 11,
-      "retailleau": 7,
-      "dupont-aignan": 2,
-      "le-pen": 36,
-      "zemmour": 4
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       2
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse 4 : Édouard Philippe seul candidat du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 19,
-      "roussel": 2,
-      "glucksmann": 12,
-      "philippe": 14,
-      "retailleau": 8,
-      "dupont-aignan": 2,
-      "le-pen": 36,
-      "zemmour": 4
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       2
-      ]
-     ]
-    },
-    {
-     "hyp": "Hypothèse 5 : Gabriel Attal seul candidat du centre",
-     "scores": {
-      "arthaud": 1,
-      "melenchon": 19,
-      "roussel": 2,
-      "glucksmann": 13,
-      "attal": 10,
-      "retailleau": 10,
-      "dupont-aignan": 2,
-      "le-pen": 36,
-      "zemmour": 4
-     },
-     "autres": [
-      [
-       "Marine Tondelier",
-       3
-      ]
-     ]
-    }
-   ],
-   "autres": [
-    [
-     "Marine Tondelier",
-     2
-    ]
-   ]
   }
  ],
  "duels": {
@@ -25145,9 +24419,9 @@
  },
  "reperes": {
   "dette": {
-   "v": 3595.5,
-   "pct": "119 % du PIB",
-   "quand": "fin juin 2026",
+   "v": 3631.2,
+   "pct": "119,6 % du PIB",
+   "quand": "fin septembre 2026",
    "s": "insee_dette"
   },
   "deficit": {
@@ -25242,30 +24516,51 @@
  },
  "agenda": [
   [
-   "2026-12-16",
-   "La Cour de cassation examine les questions de constitutionnalité posées par la défense de Marine Le Pen et de ses coprévenus"
-  ],
-  [
    "2027-01-12",
    "Débat proposé par 187 parlementaires entre les candidats de la droite et du centre, accepté par Gabriel Attal, Édouard Philippe et Bruno Retailleau"
+  ],
+  [
+   "2027-01-31",
+   "Au plus tard : publication du décret qui convoque les électeurs. Le recueil des parrainages commence le lendemain",
+   "vote"
   ],
   [
    "2027-03-04",
    "Examen du pourvoi de Marine Le Pen par la Cour de cassation ; décision attendue dans les quatre semaines"
   ],
   [
-   "2027-03",
-   "Liste officielle des candidats, publiée par le Conseil constitutionnel",
+   "2027-03-05",
+   "Dernier jour pour t'inscrire sur les listes électorales, et pour le dépôt des parrainages des candidats (18 h)",
    "vote"
   ],
   [
-   "2027-04-18",
-   "Premier tour",
+   "2027-03-09",
+   "Publication attendue de la liste officielle des candidats par le Conseil constitutionnel",
    "vote"
   ],
   [
-   "2027-05-02",
-   "Second tour",
+   "2027-03-29",
+   "Ouverture de la campagne officielle",
+   "vote"
+  ],
+  [
+   "2027-04-09",
+   "Date limite pour faire une procuration pour le premier tour",
+   "vote"
+  ],
+  [
+   "2027-04-11",
+   "Premier tour (la veille, samedi 10 avril, dans plusieurs collectivités d'outre-mer)",
+   "vote"
+  ],
+  [
+   "2027-04-23",
+   "Date limite pour faire une procuration pour le second tour",
+   "vote"
+  ],
+  [
+   "2027-04-25",
+   "Second tour (la veille, samedi 24 avril, dans plusieurs collectivités d'outre-mer)",
    "vote"
   ]
  ],
@@ -25283,8 +24578,11 @@
     },
     {
      "h": "La date limite",
-     "txt": "À partir du 1er juillet 2026, la date limite pour s'inscrire est le 6e vendredi précédant le scrutin, que la démarche se fasse en ligne ou en mairie. Avant cette date, la limite en ligne était le 6e mercredi.",
-     "src": "kit_sp_a18967"
+     "txt": "À partir du 1er juillet 2026, la date limite pour s'inscrire est le 6e vendredi précédant le scrutin, que la démarche se fasse en ligne ou en mairie. Avant cette date, la limite en ligne était le 6e mercredi. Pour la présidentielle de 2027, c'est le vendredi 5 mars 2027.",
+     "src": [
+      "kit_sp_a18967",
+      "te_calendrier_2027"
+     ]
     },
     {
      "h": "À 18 ans : l'inscription automatique et ses limites",
@@ -25338,7 +24636,7 @@
   {
    "id": "election",
    "titre": "Comment se passe la présidentielle",
-   "en_bref": "Le président de la République est élu pour cinq ans au suffrage universel direct. Le premier tour de la prochaine élection est fixé au 18 avril 2027, et le second tour, s'il est nécessaire, au 2 mai 2027.",
+   "en_bref": "Le président de la République est élu pour cinq ans au suffrage universel direct. Le premier tour de la prochaine élection aura lieu le dimanche 11 avril 2027, et le second tour, s'il est nécessaire, le dimanche 25 avril 2027.",
    "blocs": [
     {
      "h": "Candidats : 500 parrainages",
@@ -25352,8 +24650,8 @@
     },
     {
      "h": "Les dates de 2027",
-     "txt": "Le Conseil des ministres du 1er juillet 2026 a statué : premier tour le dimanche 18 avril 2027, second tour le dimanche 2 mai 2027. Dans certains territoires d'outre-mer, dont la Guadeloupe, le vote a lieu le samedi (17 avril et 1er mai).",
-     "src": "kit_sp_dates2027"
+     "txt": "Le 23 décembre 2026, après une nouvelle consultation des forces politiques, l'Élysée a retenu le dimanche 11 avril 2027 pour le premier tour et le dimanche 25 avril 2027 pour le second. Ces dates remplacent celles annoncées en juillet (18 avril et 2 mai). En Guadeloupe, en Martinique, en Guyane, à Saint-Pierre-et-Miquelon, à Saint-Barthélemy, à Saint-Martin et en Polynésie française, on vote la veille, le samedi, à cause du décalage horaire.",
+     "src": "elysee_dates_2027"
     },
     {
      "h": "Temps de parole : l'exemple de 2022",
@@ -25956,7 +25254,6 @@
       "p056",
       "p074",
       "p075",
-      "p084",
       "p128",
       "p294",
       "p341",
@@ -25964,7 +25261,8 @@
       "p388",
       "p414",
       "p417",
-      "p420"
+      "p420",
+      "p438"
      ]
     }
    }
@@ -26429,10 +25727,10 @@
        "c": [
         "attal",
         "becht",
-        "cazeneuve",
         "glucksmann",
         "lisnard",
-        "philippe"
+        "philippe",
+        "villepin"
        ]
       },
       {
@@ -26444,7 +25742,7 @@
        ]
       }
      ],
-     "aussi": "Et aussi : repas gratuits, écoles rénovées, fin de la carte scolaire, chèque-éducation, IA dans les programmes, philosophie dès la seconde, structures pour élèves perturbateurs, groupes de niveau, uniforme, bac pro en 4 ans, gestion locale des profs, autonomie des écoles, lecture dès la maternelle.",
+     "aussi": "Et aussi : repas gratuits, écoles rénovées, fin de la carte scolaire, chèque-éducation, IA dans les programmes, structures pour élèves perturbateurs, groupes de niveau, uniforme, bac pro en 4 ans, gestion locale des profs, autonomie des écoles, lecture dès la maternelle, mixité sociale dans le privé, portable interdit à l'école.",
      "ids": [
       "p011",
       "p012",
@@ -26461,14 +25759,16 @@
       "p249",
       "p250",
       "p263",
-      "p288",
       "p300",
       "p317",
       "p318",
       "p407",
       "p408",
       "p409",
-      "p415"
+      "p415",
+      "p447",
+      "p448",
+      "p449"
      ]
     }
    }
@@ -26713,7 +26013,7 @@
    "recent": [
     {
      "date": "1er oct. 2026",
-     "txt": "Le projet de loi de finances pour 2027 est présenté. Il n'est pas encore adopté : le Parlement doit le voter. Il prévoit de ne pas augmenter de manière générale les principaux impôts, d'indexer le barème de l'impôt sur le revenu sur l'inflation et de réduire de 30 % la surtaxe d'impôt sur les sociétés applicable aux grandes entreprises.",
+     "txt": "Le projet de loi de finances pour 2027 est présenté. Il prévoit de ne pas augmenter de manière générale les principaux impôts, d'indexer le barème de l'impôt sur le revenu sur l'inflation et de réduire de 30 % la surtaxe d'impôt sur les sociétés applicable aux grandes entreprises.",
      "src": "sujet_eco_ecogouv_plf2027",
      "iso": "2026-10-01"
     },
@@ -26785,11 +26085,13 @@
   },
   "budget": {
    "trente": {
-    "txt": "La loi de finances définit chaque année les recettes et les dépenses de l'État ; le Parlement la vote. Le projet de budget pour 2027, présenté le 1er octobre 2026, prévoit de ramener le déficit public à 5 % du PIB (5,4 % attendu en 2026), avec un effort de redressement de 54 milliards d'euros. Il n'est pas encore définitivement adopté : rejeté par l'Assemblée nationale en première lecture le 4 novembre, adopté par le Sénat le 9 décembre, il a de nouveau été rejeté par le Sénat le 16 décembre, après l'échec de la commission mixte paritaire.",
+    "txt": "La loi de finances définit chaque année les recettes et les dépenses de l'État ; le Parlement la vote. Le projet de budget pour 2027, présenté le 1er octobre 2026, prévoit de ramener le déficit public à 5 % du PIB (5,4 % attendu en 2026), avec un effort de redressement de 54 milliards d'euros. Rejeté par l'Assemblée nationale en première lecture le 4 novembre, adopté par le Sénat le 9 décembre puis rejeté par lui en nouvelle lecture le 16 décembre, il a été définitivement adopté le 18 décembre, après le recours à l'article 49.3 et le rejet des motions de censure. Le 30 décembre, le Conseil constitutionnel en a validé l'essentiel.",
     "src": [
      "sujet_budget_ecogouv_plf2027",
      "sujet_budget_an_plf2027",
-     "senat_plf2027_clair"
+     "senat_plf2027_clair",
+     "lcp_budget_adopte",
+     "lcp_cc_budget2027"
     ]
    },
    "chiffres": [
@@ -26821,6 +26123,18 @@
    ],
    "recent": [
     {
+     "date": "30 déc. 2026",
+     "txt": "Le Conseil constitutionnel valide l'essentiel de la loi de finances pour 2027 et ne censure que quelques dispositions. Il valide aussi l'essentiel du budget de la Sécurité sociale, mais censure la pénalité pour les rendez-vous médicaux non honorés, dite « taxe lapin ». Les deux textes peuvent désormais être promulgués.",
+     "src": "lcp_cc_budget2027",
+     "iso": "2026-12-30"
+    },
+    {
+     "date": "18 déc. 2026",
+     "txt": "Les motions de censure déposées après le recours à l'article 49.3 sont rejetées : le budget de l'État et celui de la Sécurité sociale pour 2027 sont considérés comme définitivement adoptés.",
+     "src": "lcp_budget_adopte",
+     "iso": "2026-12-18"
+    },
+    {
      "date": "16 déc. 2026",
      "txt": "Après l'échec de la commission mixte paritaire le 9 décembre, le Sénat rejette en nouvelle lecture le projet de loi de finances pour 2027, en adoptant une question préalable (185 voix contre 54).",
      "src": "senat_plf2027_clair",
@@ -26828,7 +26142,7 @@
     },
     {
      "date": "1er oct. 2026",
-     "txt": "Le projet de loi de finances pour 2027 est présenté et enregistré à l'Assemblée nationale. Il n'est pas encore adopté : le Parlement doit le voter. Il prévoit un déficit public de 5,0 % du PIB en 2027.",
+     "txt": "Le projet de loi de finances pour 2027 est présenté et enregistré à l'Assemblée nationale. Il prévoit un déficit public de 5,0 % du PIB en 2027.",
      "src": "sujet_budget_ecogouv_plf2027",
      "iso": "2026-10-01"
     },
@@ -27135,7 +26449,7 @@
   },
   "institutions": {
    "trente": {
-    "txt": "Les institutions françaises reposent sur la Constitution du 4 octobre 1958 : les députés sont élus au suffrage direct, les sénateurs au suffrage indirect. Le Conseil constitutionnel veille à la régularité de l'élection du Président de la République, prévue les 18 avril et 2 mai 2027. Depuis la dissolution de juin 2024, plusieurs Premiers ministres se sont succédé.",
+    "txt": "Les institutions françaises reposent sur la Constitution du 4 octobre 1958 : les députés sont élus au suffrage direct, les sénateurs au suffrage indirect. Le Conseil constitutionnel veille à la régularité de l'élection du Président de la République, prévue les 11 et 25 avril 2027. Depuis la dissolution de juin 2024, plusieurs Premiers ministres se sont succédé.",
     "src": [
      "sujet_institutions_cc_constitution",
      "sujet_institutions_info_pdr2027",
@@ -27224,8 +26538,11 @@
      "src": "sujet_institutions_senat_ppl948"
     },
     {
-     "txt": "Présidentielle 2027 : 1er tour le dimanche 18 avril, 2nd tour le dimanche 2 mai 2027. Pour voter, il faut être inscrit sur les listes électorales. Pour être candidat, il faut obtenir la signature de 500 élus habilités, représentant au moins 30 départements ou collectivités d'outre-mer différents.",
-     "src": "sujet_institutions_info_pdr2027"
+     "txt": "Présidentielle 2027 : 1er tour le dimanche 11 avril, 2nd tour le dimanche 25 avril 2027. Pour voter, il faut être inscrit sur les listes électorales, au plus tard le vendredi 5 mars 2027. Pour être candidat, il faut obtenir la signature de 500 élus habilités, représentant au moins 30 départements ou collectivités d'outre-mer différents.",
+     "src": [
+      "sujet_institutions_info_pdr2027",
+      "te_calendrier_2027"
+     ]
     }
    ],
    "questions": [
@@ -27860,112 +27177,62 @@
   }
  },
  "semaine": {
-  "d": "2026-12-15",
+  "d": "2026-12-30",
   "titre": [
-   "Marine Tondelier se retire,",
-   "Philippe et Attal publient leurs programmes,",
+   "L'élection avancée d'une semaine,",
+   "Bernard Cazeneuve ne se présente plus,",
    "{n} propositions ajoutées."
   ],
   "ecrans": [
    {
+    "k": "Calendrier",
+    "t": "Premier tour le 11 avril, second tour le 25 avril",
+    "txt": "Le 23 décembre, l'Élysée a avancé l'élection d'une semaine. Pour voter, inscris-toi sur les listes électorales au plus tard le vendredi 5 mars 2027. Les dates à venir sont dans « Voter en 2027 ».",
+    "src": [
+     "elysee_dates_2027",
+     "te_calendrier_2027"
+    ]
+   },
+   {
     "k": "Candidatures",
-    "t": "Marine Tondelier se retire au profit de Jean-Luc Mélenchon",
-    "txt": "Le 13 décembre, 67 % des adhérents des Écologistes ont approuvé l'accord avec La France insoumise : les deux partis feront campagne pour Jean-Luc Mélenchon. Marine Tondelier apparaît désormais dans « Ils ne sont plus candidats », en bas de l'onglet Candidats.",
+    "t": "Bernard Cazeneuve soutient Raphaël Glucksmann",
+    "txt": "Le 18 décembre, l'ancien Premier ministre a apporté son soutien à Raphaël Glucksmann. Il apparaît désormais dans « Ils ne sont plus candidats », en bas de l'onglet Candidats.",
     "c": [
-     "melenchon"
+     "glucksmann"
     ],
     "cl": "Sa fiche",
-    "src": [
-     "ps_ecolos_accord",
-     "lcp_ecolos_accord"
-    ]
+    "src": "pm_cazeneuve_soutien"
    },
    {
-    "k": "Programmes",
-    "t": "Édouard Philippe publie 142 propositions",
-    "txt": "Le 18 novembre, il a présenté le « volume 1 » de son programme : retour sur les 35 heures, 250 000 postes de fonctionnaires en moins, peines plancher, autonomie des écoles, sélection à l'université. Les principales sont ajoutées à sa fiche.",
-    "c": [
-     "philippe"
-    ],
-    "cl": "Sa fiche mise à jour",
-    "src": [
-     "lcp_philippe_v1",
-     "ps_philippe_v1"
-    ]
-   },
-   {
-    "k": "Programmes",
-    "t": "Gabriel Attal présente 74 engagements",
-    "txt": "Le 2 décembre : suppression de la CSG sur les revenus du travail, 1 000 € à la naissance sur un compte épargne retraite, apprentissage de la lecture dès la maternelle, 150 milliards d'euros d'économies sur le quinquennat.",
-    "c": [
-     "attal"
-    ],
-    "cl": "Sa fiche mise à jour",
-    "src": [
-     "afp_attal_projet",
-     "pp_attal_programme"
-    ]
-   },
-   {
-    "k": "Retraites",
-    "t": "Marine Le Pen détaille sa réforme des retraites",
-    "txt": "Le 17 novembre : un départ entre 60 et 62 ans selon l'âge du premier emploi, et une capitalisation obligatoire pour les actifs de moins de 52 ans. Pour comparer, voir le thème Travail & Retraites, question « À quel âge partir à la retraite ? ».",
-    "c": [
-     "le-pen"
-    ],
-    "cl": "Sa fiche mise à jour",
-    "src": [
-     "ps_lepen_retraites",
-     "lcp_lepen_capi"
-    ]
-   },
-   {
-    "k": "Programmes",
-    "t": "David Lisnard précise ses mesures",
-    "txt": "Le 10 décembre sur France 2 : un contrat de travail unique, le choix d'un assureur privé à la place de la Sécurité sociale, 450 000 postes publics en moins, la fin de la carte scolaire en ville.",
+    "k": "Institutions",
+    "t": "David Lisnard veut un septennat renouvelable une fois",
+    "txt": "Le 28 décembre, dans un entretien au Grand Continent : un mandat de sept ans renouvelable une fois, un recours large aux ordonnances, un référendum ouvert à toutes les lois.",
     "c": [
      "lisnard"
     ],
     "cl": "Sa fiche mise à jour",
-    "src": "afp_lisnard_hdv"
+    "src": "lcp_lisnard_gc"
    },
    {
-    "k": "Centre et droite",
-    "t": "Un débat proposé le 12 janvier",
-    "txt": "187 parlementaires proposent un débat entre les candidats de la droite et du centre. Gabriel Attal, Édouard Philippe et Bruno Retailleau ont accepté. David Lisnard refuse un débat sans vote et juge la primaire « moins probable » chaque jour ; Édouard Philippe refuse toujours une primaire.",
-    "c": [
-     "attal",
-     "lisnard",
-     "philippe",
-     "retailleau"
-    ],
-    "cl": "Les candidats concernés",
+    "k": "Budget",
+    "t": "Le budget 2027 validé pour l'essentiel",
+    "txt": "Adoptés le 18 décembre après le recours au 49.3, les budgets de l'État et de la Sécurité sociale ont été validés pour l'essentiel par le Conseil constitutionnel le 30 décembre. Il a censuré la « taxe lapin » sur les rendez-vous médicaux non honorés.",
     "src": [
-     "ps_187_debat",
-     "pp_lisnard_primaire"
+     "lcp_budget_adopte",
+     "lcp_cc_budget2027"
     ]
    },
    {
-    "k": "Candidatures",
-    "t": "Dominique de Villepin officiellement candidat",
-    "txt": "Il a officialisé sa candidature le 20 novembre, lors d'une conférence de presse à Paris.",
+    "k": "Programmes",
+    "t": "Dominique de Villepin : son programme ajouté",
+    "txt": "Le 17 décembre, l'appli a ajouté 27 propositions de son programme « Réussir à nouveau », publié le 20 novembre : 39 au total sur sa fiche.",
     "c": [
      "villepin"
     ],
-    "cl": "Sa fiche",
-    "src": "lcp_villepin_officiel"
-   },
-   {
-    "k": "Justice",
-    "t": "Marine Le Pen : une étape à la Cour de cassation le 16 décembre",
-    "txt": "La Cour examine les questions de constitutionnalité posées par la défense. Si elles ne sont pas transmises au Conseil constitutionnel, le pourvoi « devrait » être examiné le 4 mars 2027.",
-    "c": [
-     "le-pen"
-    ],
-    "cl": "Sa fiche",
+    "cl": "Sa fiche mise à jour",
     "src": [
-     "euronews_cassation",
-     "lcp_cassation_1211"
+     "lcp_villepin_258",
+     "lfh_reussir"
     ]
    }
   ]
@@ -28413,10 +27680,101 @@
    "s": [
     "ps_bouamrane_retrait"
    ]
+  },
+  {
+   "nom": "Bernard Cazeneuve",
+   "tri": "Cazeneuve",
+   "id": "cazeneuve",
+   "parti": "La Convention",
+   "d": "2026-12-18",
+   "txt": "Le 18 décembre 2026, il a apporté son soutien à Raphaël Glucksmann ; il ne se présente plus.",
+   "s": [
+    "pm_cazeneuve_soutien"
+   ]
   }
  ],
  "contact": "signaler.programmes2027@gmail.com",
  "journal": [
+  {
+   "aj": "2026-12-30",
+   "d": "2026-12-28",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p461",
+   "t": "Revenir au septennat, renouvelable une fois",
+   "s": [
+    "lcp_lisnard_gc"
+   ]
+  },
+  {
+   "aj": "2026-12-30",
+   "d": "2026-12-28",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p462",
+   "t": "Gouverner largement par ordonnances dès l'été 2027",
+   "s": [
+    "lcp_lisnard_gc"
+   ]
+  },
+  {
+   "aj": "2026-12-30",
+   "d": "2026-12-28",
+   "k": "nouv",
+   "c": "lisnard",
+   "id": "p463",
+   "t": "Ouvrir le référendum de l'article 11 à toutes les lois",
+   "s": [
+    "lcp_lisnard_gc"
+   ]
+  },
+  {
+   "aj": "2026-12-30",
+   "d": "2026-12-18",
+   "k": "cand",
+   "lab": "Retrait",
+   "c": "cazeneuve",
+   "txt": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann ; il ne se présente plus.",
+   "court": "Bernard Cazeneuve soutient Raphaël Glucksmann et ne se présente plus",
+   "s": [
+    "pm_cazeneuve_soutien"
+   ]
+  },
+  {
+   "aj": "2026-12-30",
+   "d": "2026-12-10",
+   "k": "nouv",
+   "c": "glucksmann",
+   "id": "p464",
+   "t": "Supprimer les articles 16 et 40 de la Constitution",
+   "s": [
+    "ap_glucksmann_etat"
+   ]
+  },
+  {
+   "aj": "2026-12-30",
+   "d": "2026-10-14",
+   "k": "modif",
+   "c": "melenchon",
+   "id": "p037",
+   "avant": "Que la BCE gèle ou annule la dette publique qu'elle détient",
+   "apres": "Que la BCE gèle ou annule la dette publique qu'elle détient",
+   "s": [
+    "aec27_budget"
+   ],
+   "a1": {
+    "v": 654,
+    "nature": "dette",
+    "per": "total",
+    "h": "calcul du site : 18 % de la dette publique de fin septembre 2026"
+   },
+   "a0": {
+    "v": 647,
+    "nature": "dette",
+    "per": "total",
+    "h": "calcul du site : 18 % de la dette publique de fin juin 2026"
+   }
+  },
   {
    "aj": "2026-12-17",
    "d": "2026-12-17",

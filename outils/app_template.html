@@ -1939,7 +1939,7 @@ function screenHome() {
   const door = (href, icon, who, title, txt, go, extra = "") => `<a class="door" href="${href}"><span class="ic">${uico(icon)}</span><span class="t"><small><span>${who}</span>${extra}</small><b>${title}</b><span class="d">${txt}</span><em>${go} ${ARW}</em></span></a>`;
   return `
   <section class="home-hero">
-    <span class="kick-h">Présidentielle · 18 avril et 2 mai 2027</span>
+    <span class="kick-h">Présidentielle · 11 et 25 avril 2027</span>
     <h1><span>Découvre les grands enjeux.</span><span>Comprends les propositions.</span><span class="b">Compare les candidats.</span></h1>
     <p class="lead">Sur les sujets qui comptent pour toi, avec des explications claires et des sources vérifiables.</p>
     <div class="stat-chips"><span>${pl(DATA.candidats.length, "candidat", "candidats")}</span><span>${pl(DATA.propositions.length, "proposition", "propositions")}</span><span>${pl(Object.keys(SRC).length, "source", "sources")}</span></div>
@@ -2252,7 +2252,7 @@ app.addEventListener("input", e => {
 
 function boot() {
   prep();
-  $("#jx").textContent = "J−" + daysTo("2027-04-18");
+  $("#jx").textContent = "J−" + daysTo("2027-04-11");
   route();
   fetch("data.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
     if (d && d.maj && d.propositions && (d.maj > DATA.maj || d.version > DATA.version)) { DATA = d; prep(); ui.feed = null; rerender(); }
